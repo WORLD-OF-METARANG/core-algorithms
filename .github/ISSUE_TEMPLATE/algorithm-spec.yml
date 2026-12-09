@@ -1,0 +1,46 @@
+name: Algorithm Specification / ثبت و مستندسازی الگوریتم
+description: ثبت، اصلاح یا شفاف‌سازی یک الگوریتم رسمی در اکوسیستم متارنگ
+title: "[ALG-XX] عنوان الگوریتم"
+labels: ["algorithm", "triage"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: حوزه الگوریتم (Domain)
+      options:
+        - ALG-01 | Tokenomics & Economy
+        - ALG-02 | Real Estate & VOD Pricing
+        - ALG-03 | Governance & Had-e-Tasar
+        - ALG-04 | Citizen Levels & Reputation
+        - ALG-05 | Family Dynasty & Minors
+        - ALG-06 | AI, NPC & Automation
+        - ALG-07 | Security & Compliance
+        - ALG-08 | Spatial & 3D Ecosystem
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: هدف و شرح دقیق الگوریتم
+      placeholder: این الگوریتم چه مسئله‌ای را حل می‌کند و خروجی آن چیست؟
+    validations:
+      required: true
+  - type: textarea
+    id: formula
+    attributes:
+      label: ورودی‌ها، فرمول ریاضی و منطق گام‌به‌گام
+      placeholder: متغیرها، محدوده مقادیر، فرمول‌ها و شبه‌کد (Pseudocode) را بنویسید.
+    validations:
+      required: true
+  - type: textarea
+    id: security
+    attributes:
+      label: حالات مرزی (Edge Cases) و تحلیل امنیتی / ضدتقلب
+      placeholder: ریسک‌های تبانی، سوءاستفاده مالی، سرریز عددی یا دور زدن محدودیت‌ها.
+    validations:
+      required: true
+  - type: input
+    id: impacted_repos
+    attributes:
+      label: مخازن درگیر و لینک تسک در task-hub
+      placeholder: "مثال: core-microservices, token-psc, WORLD-OF-METARANG/task-hub#12"
