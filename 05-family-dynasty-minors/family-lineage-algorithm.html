@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الگوریتم دودمان خانوادگی و تاثیر آن | متارنگ</title>
+  <style>
+    :root {
+      --bg: #060a13;
+      --card: rgba(15, 23, 42, 0.78);
+      --border: rgba(168, 85, 247, 0.28);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --purple: #c084fc;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(168, 85, 247, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(56, 189, 248, 0.14), transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.12), transparent 50%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      padding: 36px 20px 72px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(59, 7, 100, 0.65));
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(168, 85, 247, 0.16);
+      border: 1px solid rgba(168, 85, 247, 0.4);
+      color: #e9d5ff;
+    }
+    .pill.c { background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.35); color: #7dd3fc; }
+    .pill.e { background: rgba(16, 185, 129, 0.16); border-color: rgba(16, 185, 129, 0.4); color: #6ee7b7; }
+    h1 {
+      font-size: 27px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #ffffff, #e9d5ff, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lead { color: var(--muted); font-size: 15px; }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .stat-k { font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+    .stat-v { font-size: 20px; font-weight: 800; color: var(--purple); font-family: "DejaVu Sans Mono", monospace; direction: ltr; text-align: right; }
+    .stat-s { font-size: 12px; color: #cbd5e1; margin-top: 6px; }
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
+    }
+    .card h2 { font-size: 19px; margin-bottom: 14px; color: #f3e8ff; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+    }
+    th, td {
+      padding: 11px 12px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      text-align: right;
+    }
+    th { background: rgba(168, 85, 247, 0.16); color: #f3e8ff; font-weight: 700; }
+    .diagram-box {
+      background: #040812;
+      border: 1px solid rgba(192, 132, 252, 0.25);
+      border-radius: 18px;
+      padding: 16px;
+      overflow-x: auto;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .inp label { display: block; font-size: 13px; color: #cbd5e1; margin-bottom: 6px; }
+    .inp input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: #060c19;
+      color: #fff;
+      font-family: "DejaVu Sans Mono", monospace;
+      font-size: 14px;
+    }
+    .out-grid {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+    .out-box {
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+    }
+    .mono { font-family: "DejaVu Sans Mono", monospace; direction: ltr; display: inline-block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="pill-row">
+        <span class="pill">05-family-dynasty-minors</span>
+        <span class="pill c">الگوریتم دودمان خانوادگی</span>
+        <span class="pill e">۶ نقش خانوادگی</span>
+      </div>
+      <h1>الگوریتم دودمان خانوادگی و تاثیر آن — اکوسیستم متارنگ</h1>
+      <p class="lead">
+        نمایش گرافیکی، دیاگرام اثرگذاری، جدول پارامترهای اعضای خانواده و شبیه‌ساز زنده برای محاسبه
+        پاداش معرفی PSD، ذخیره دیتا، ذخیره سرمایه انباشته، افزایش سود پاداش معرفی PSD و خشنودی.
+      </p>
+    </section>
+
+    <div class="grid-4">
+      <div class="stat">
+        <div class="stat-k">بیشترین پاداش معرفی PSD</div>
+        <div class="stat-v">3,000,000</div>
+        <div class="stat-s">پدر، مادر و همسر (فرزند: 2.5M، خواهر/برادر: 2M)</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">بیشترین ذخیره دیتا و سرمایه</div>
+        <div class="stat-v">10</div>
+        <div class="stat-s">همسر در هر دو و فرزند در ذخیره سرمایه</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">بیشترین افزایش سود معرفی PSD</div>
+        <div class="stat-v">4</div>
+        <div class="stat-s">فرزند (پدر/مادر/خواهر/برادر: 3، همسر: 2)</div>
+      </div>
+      <div class="stat">
+        <div class="stat-k">بیشترین خشنودی هر عضو</div>
+        <div class="stat-v">0.3</div>
+        <div class="stat-s">خواهر و برادر (سایر اعضا: 0.2)</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📊 جدول پارامترهای اعضای خانواده در فایل مرجع</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>اعضای خانواده</th>
+            <th>پاداش معرفی هر عضو (PSD)</th>
+            <th>ذخیره دیتا</th>
+            <th>ذخیره سرمایه انباشته</th>
+            <th>افزایش سود پاداش معرفی PSD</th>
+            <th>خشنودی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>پدر</strong></td><td class="mono">3,000,000</td><td class="mono">7</td><td class="mono">7</td><td class="mono">3</td><td class="mono">0.2</td></tr>
+          <tr><td><strong>مادر</strong></td><td class="mono">3,000,000</td><td class="mono">7</td><td class="mono">7</td><td class="mono">3</td><td class="mono">0.2</td></tr>
+          <tr><td><strong>همسر</strong></td><td class="mono">3,000,000</td><td class="mono">10</td><td class="mono">10</td><td class="mono">2</td><td class="mono">0.2</td></tr>
+          <tr><td><strong>خواهر</strong></td><td class="mono">2,000,000</td><td class="mono">4</td><td class="mono">4</td><td class="mono">3</td><td class="mono">0.3</td></tr>
+          <tr><td><strong>برادر</strong></td><td class="mono">2,000,000</td><td class="mono">4</td><td class="mono">4</td><td class="mono">3</td><td class="mono">0.3</td></tr>
+          <tr><td><strong>فرزند</strong></td><td class="mono">2,500,000</td><td class="mono">8</td><td class="mono">10</td><td class="mono">4</td><td class="mono">0.2</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>🔀 دیاگرام اثرگذاری دودمان خانوادگی بر شاخص‌های سیستم</h2>
+      <div class="diagram-box">
+        <svg viewBox="0 0 1040 270" width="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="gFam1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+              <stop offset="100%" stop-color="#6366f1" stop-opacity="0.22"/>
+            </linearGradient>
+            <linearGradient id="gFam2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+              <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+            </linearGradient>
+            <marker id="arrFam" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#c084fc"/>
+            </marker>
+          </defs>
+
+          <rect x="20" y="25" width="300" height="220" rx="16" fill="url(#gFam1)" stroke="#c084fc" stroke-width="1.5"/>
+          <text x="170" y="58" fill="#f3e8ff" font-size="14" font-weight="bold" text-anchor="middle">۱. اعضای معرفی‌شده در خانواده</text>
+          <text x="170" y="92" fill="#e2e8f0" font-size="12.5" text-anchor="middle">پدر (3M PSD) • مادر (3M PSD)</text>
+          <text x="170" y="124" fill="#e2e8f0" font-size="12.5" text-anchor="middle">همسر (3M PSD • دیتا 10 • سرمایه 10)</text>
+          <text x="170" y="156" fill="#e2e8f0" font-size="12.5" text-anchor="middle">خواهر و برادر (2M PSD • خشنودی 0.3)</text>
+          <text x="170" y="188" fill="#e2e8f0" font-size="12.5" text-anchor="middle">فرزند (2.5M PSD • رشد سود 4)</text>
+
+          <line x1="320" y1="135" x2="390" y2="135" stroke="#c084fc" stroke-width="2" marker-end="url(#arrFam)"/>
+
+          <rect x="395" y="45" width="250" height="180" rx="16" fill="url(#gFam1)" stroke="#38bdf8" stroke-width="1.5"/>
+          <text x="520" y="82" fill="#e0f2fe" font-size="14" font-weight="bold" text-anchor="middle">۲. جمع و تجمیع اثر اعضا</text>
+          <text x="520" y="118" fill="#cbd5e1" font-size="12" text-anchor="middle">تعداد هر عضو × مقادیر جدول مرجع</text>
+          <text x="520" y="150" fill="#cbd5e1" font-size="12" text-anchor="middle">پاداش PSD، دیتا، سرمایه، سود و خشنودی</text>
+          <text x="520" y="186" fill="#fde68a" font-size="11.5" text-anchor="middle">قابلیت توسعه برای سقف و خردسالان</text>
+
+          <line x1="645" y1="135" x2="715" y2="135" stroke="#c084fc" stroke-width="2" marker-end="url(#arrFam)"/>
+
+          <rect x="720" y="35" width="300" height="200" rx="16" fill="url(#gFam2)" stroke="#34d399" stroke-width="1.5"/>
+          <text x="870" y="70" fill="#d1fae5" font-size="14" font-weight="bold" text-anchor="middle">۳. خروجی‌های پنج‌گانه دودمان</text>
+          <text x="870" y="102" fill="#a7f3d0" font-size="12" text-anchor="middle">• کل پاداش معرفی (PSD)</text>
+          <text x="870" y="128" fill="#a7f3d0" font-size="12" text-anchor="middle">• کل ذخیره دیتا و ذخیره سرمایه انباشته</text>
+          <text x="870" y="154" fill="#a7f3d0" font-size="12" text-anchor="middle">• کل افزایش سود پاداش معرفی PSD</text>
+          <text x="870" y="180" fill="#a7f3d0" font-size="12" text-anchor="middle">• کل خشنودی حاصل از اعضا</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🧮 شبیه‌ساز زنده اثرگذاری اعضای خانواده</h2>
+      <div class="sim-grid">
+        <div class="inp"><label>تعداد پدر</label><input id="m_father" type="number" value="1" min="0" oninput="calcFam()" /></div>
+        <div class="inp"><label>تعداد مادر</label><input id="m_mother" type="number" value="1" min="0" oninput="calcFam()" /></div>
+        <div class="inp"><label>تعداد همسر</label><input id="m_spouse" type="number" value="1" min="0" oninput="calcFam()" /></div>
+        <div class="inp"><label>تعداد خواهر</label><input id="m_sister" type="number" value="1" min="0" oninput="calcFam()" /></div>
+        <div class="inp"><label>تعداد برادر</label><input id="m_brother" type="number" value="1" min="0" oninput="calcFam()" /></div>
+        <div class="inp"><label>تعداد فرزند</label><input id="m_child" type="number" value="1" min="0" oninput="calcFam()" /></div>
+      </div>
+      <div class="out-grid" id="famOut"></div>
+    </div>
+  </div>
+
+  <script>
+    const SPECS = {
+      father:  { psd: 3000000, data: 7,  cap: 7,  boost: 3, happ: 0.2 },
+      mother:  { psd: 3000000, data: 7,  cap: 7,  boost: 3, happ: 0.2 },
+      spouse:  { psd: 3000000, data: 10, cap: 10, boost: 2, happ: 0.2 },
+      sister:  { psd: 2000000, data: 4,  cap: 4,  boost: 3, happ: 0.3 },
+      brother: { psd: 2000000, data: 4,  cap: 4,  boost: 3, happ: 0.3 },
+      child:   { psd: 2500000, data: 8,  cap: 10, boost: 4, happ: 0.2 }
+    };
+
+    function calcFam() {
+      let psd = 0, data = 0, cap = 0, boost = 0, happ10 = 0;
+      for (const k of Object.keys(SPECS)) {
+        const c = Math.max(0, Number(document.getElementById("m_" + k).value || 0));
+        psd += c * SPECS[k].psd;
+        data += c * SPECS[k].data;
+        cap += c * SPECS[k].cap;
+        boost += c * SPECS[k].boost;
+        happ10 += Math.round(c * SPECS[k].happ * 10);
+      }
+      const happ = happ10 / 10;
+      document.getElementById("famOut").innerHTML = `
+        <div class="out-box">
+          <div style="font-size:12px; color:#cbd5e1;">پاداش معرفی (PSD)</div>
+          <div class="mono" style="font-size:18px; font-weight:800; color:#6ee7b7;">${psd.toLocaleString()}</div>
+        </div>
+        <div class="out-box">
+          <div style="font-size:12px; color:#cbd5e1;">ذخیره دیتا</div>
+          <div class="mono" style="font-size:18px; font-weight:800; color:#7dd3fc;">${data.toLocaleString()}</div>
+        </div>
+        <div class="out-box">
+          <div style="font-size:12px; color:#cbd5e1;">ذخیره سرمایه انباشته</div>
+          <div class="mono" style="font-size:18px; font-weight:800; color:#e9d5ff;">${cap.toLocaleString()}</div>
+        </div>
+        <div class="out-box">
+          <div style="font-size:12px; color:#cbd5e1;">افزایش سود پاداش معرفی PSD</div>
+          <div class="mono" style="font-size:18px; font-weight:800; color:#fde68a;">${boost.toLocaleString()}</div>
+        </div>
+        <div class="out-box">
+          <div style="font-size:12px; color:#cbd5e1;">خشنودی کل</div>
+          <div class="mono" style="font-size:18px; font-weight:800; color:#6ee7b7;">${happ}</div>
+        </div>
+      `;
+    }
+    calcFam();
+  </script>
+</body>
+</html>
