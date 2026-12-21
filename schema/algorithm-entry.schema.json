@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/WORLD-OF-METARANG/core-algorithms/main/schema/algorithm-entry.schema.json",
+  "title": "WORLD-OF-METARANG Core Algorithm Registry Entry",
+  "description": "Schema validating each extracted algorithm entry in WORLD-OF-METARANG/core-algorithms/catalog/algorithms-registry.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "algo_id",
+    "category",
+    "title_en",
+    "title_fa",
+    "source_repo",
+    "file_path",
+    "symbol_name",
+    "start_line",
+    "end_line",
+    "permalink",
+    "language",
+    "invariants",
+    "time_complexity",
+    "space_complexity",
+    "invariant_locked",
+    "sha256_ast_fingerprint",
+    "test_coverage_status",
+    "verified_at_utc"
+  ],
+  "properties": {
+    "algo_id": {
+      "type": "string",
+      "pattern": "^ALG-[A-Z0-9]+-[0-9]{2,3}$"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "consensus-and-dao",
+        "tokenomics-and-defi",
+        "meritocracy-and-xp",
+        "compilers-iot-and-parallelism",
+        "spatial-3d-and-gis",
+        "security-crypto-and-networking",
+        "ai-graph-and-observability"
+      ]
+    },
+    "title_en": { "type": "string", "minLength": 5 },
+    "title_fa": { "type": "string", "minLength": 5 },
+    "source_repo": { "type": "string", "minLength": 1 },
+    "file_path": { "type": "string", "minLength": 1 },
+    "symbol_name": { "type": "string", "minLength": 1 },
+    "start_line": { "type": "integer", "minimum": 1 },
+    "end_line": { "type": "integer", "minimum": 1 },
+    "permalink": {
+      "type": "string",
+      "pattern": "^https://github\\.com/WORLD-OF-METARANG/[^/]+/blob/main/.+#L[0-9]+-L[0-9]+$"
+    },
+    "language": { "type": "string", "minLength": 2 },
+    "invariants": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 5 }
+    },
+    "time_complexity": { "type": "string", "minLength": 2 },
+    "space_complexity": { "type": "string", "minLength": 2 },
+    "invariant_locked": { "type": "boolean" },
+    "sha256_ast_fingerprint": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "test_coverage_status": {
+      "type": "string",
+      "enum": ["covered", "partial", "uncovered"]
+    },
+    "test_files": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verified_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

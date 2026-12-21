@@ -3,6 +3,14 @@
 > **Audit Release:** `AUDIT-v2026.12.19-R3` · **Baseline Commit:** `126e54228b8edb656e26012802c41fe26980580c`  
 > **Forensic Vault Reference:** `WORLD-OF-METARANG/audit-engine/catalog/architecture-topology/core-algorithms/FORENSIC_DOSSIER.md`
 
+## 0. Autonomous Preflight Bootloader (Self-Discovering Governance Context)
+Before designing, editing, or opening Pull Requests in any `WORLD-OF-METARANG` repository, autonomous AI agents (Antigravity / Gemini CLI) MUST extract live governance laws, contract boundaries, active `TH-04` leases, forensic dossiers, and registered algorithms directly from the repositories instead of relying on static prompt memory:
+- **Local CLI Preflight:** `python3 ../task-hub/scripts/metarang_preflight.py --repos core-algorithms`
+- **Edge MCP Tool (`/mcp/dev`):** `metarang_get_live_governance_context({ "repos": ["core-algorithms"] })`
+- **Living Constitution:** `WORLD-OF-METARANG/executive-specs/constitution/governance-constitution.json`
+- **Algorithm Registry:** [`catalog/algorithms-registry.json`](./catalog/algorithms-registry.json) · Index: [`catalog/README.md`](./catalog/README.md)
+
+
 ## 1. Repository Identity, 4D Taxonomy & Blast Radius
 - **Repository:** `WORLD-OF-METARANG/core-algorithms` (`REPO-005` (Operational alias `REPO-015`)) · License `AGPL-3.0-only (LICENSE file missing on origin/main — finding SEC-CA-04)`
 - **Science Branch:** `architecture-topology`
