@@ -1,0 +1,1100 @@
+{
+  "schema_version": "1.0.0",
+  "categories": [
+    {
+      "slug": "consensus-and-dao",
+      "title_en": "Consensus, Had-e-Tasar DAO & Multi-Arbiter Governance",
+      "title_fa": "اجماع، دائوی حد تأثیر و شورای داوری چندگانه"
+    },
+    {
+      "slug": "tokenomics-and-defi",
+      "title_en": "Tokenomics, DeFi Liquidity & Sovereign Real Estate Pricing",
+      "title_fa": "توکنومیکس، نقدینگی دیفای و قیمت‌گذاری املاک حاکمیتی"
+    },
+    {
+      "slug": "meritocracy-and-xp",
+      "title_en": "Meritocracy Ledger, Proportional XP & Accountability Scoring",
+      "title_fa": "شایسته‌سالاری، امتیاز XP نسبی و پاسخ‌گویی"
+    },
+    {
+      "slug": "compilers-iot-and-parallelism",
+      "title_en": "MFL Compilers, IoT Framing, Contract Parity & Parallel Scheduling",
+      "title_fa": "کامپایلر MFL، فریم‌بندی اینترنت اشیا و زمان‌بندی موازی"
+    },
+    {
+      "slug": "spatial-3d-and-gis",
+      "title_en": "Spatial 3D World, GIS Tile Pyramids, LOD & Kinematics",
+      "title_fa": "دنیای سه‌بعدی، نقشه GIS، سطوح جزئیات LOD و کینماتیک"
+    },
+    {
+      "slug": "security-crypto-and-networking",
+      "title_en": "Security, Cryptography, Zero-Trust Auth & Edge Quota Shields",
+      "title_fa": "امنیت، رمزنگاری، احراز هویت و سپرهای لبه"
+    },
+    {
+      "slug": "ai-graph-and-observability",
+      "title_en": "AST Code Graph, 10-Layer Forensics, AI NPC & GEO Observability",
+      "title_fa": "گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری"
+    }
+  ],
+  "algorithms": [
+    {
+      "algo_id": "ALG-DAO-01",
+      "category": "consensus-and-dao",
+      "title_en": "Had-e-Tasar 13-Tier Intrinsic Influence Recharge & Progressive Vote Decay",
+      "title_fa": "بازشارژ ظرفیت ذاتی ۱۳ سطحی حد تأثیر و میرایی تصاعدی رأی",
+      "source_repo": "dao-governance",
+      "file_path": "workers/index.ts",
+      "symbol_anchor": "computeProgressiveVoteImpact",
+      "language": "TypeScript",
+      "invariants": [
+        "Effective vote power decays progressively with burn penalty to prevent whale dominance.",
+        "Citizen intrinsic recharge capacity is bounded deterministically by verified 13-tier citizenship level."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-02",
+      "category": "consensus-and-dao",
+      "title_en": "DAO Anti-Collusion & Sybil Risk Evaluator",
+      "title_fa": "ارزیاب ریسک تبانی و ضدسیبل دائو",
+      "source_repo": "dao-governance",
+      "file_path": "workers/index.ts",
+      "symbol_anchor": "evaluateCollusionRiskScore",
+      "language": "TypeScript",
+      "invariants": [
+        "Collusion risk score stays within [0, 1] and flags coordinated cluster voting for quorum veto review.",
+        "Deterministic tie-breaking with zero floating-point non-determinism across isolates."
+      ],
+      "time_complexity": "O(V)",
+      "space_complexity": "O(V)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-03",
+      "category": "consensus-and-dao",
+      "title_en": "On-Chain Citizen Level Progression & SBT Reward Minting",
+      "title_fa": "ارتقای سطح شهروندی روی زنجیره و صدور کلید سطح SBT",
+      "source_repo": "contracts-citizen-levels",
+      "file_path": "ProductionLevelSystem.sol",
+      "symbol_anchor": "advanceStep",
+      "language": "Solidity",
+      "invariants": [
+        "Levels advance strictly monotonically (+1 step) with Ownable2Step governance protection.",
+        "Reward NFT minting is idempotent per (citizen, level) pair."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-04",
+      "category": "consensus-and-dao",
+      "title_en": "5-Vault Arbitration Council & TH-04 Deterministic Priority-Lease Ranking (Worker)",
+      "title_fa": "شورای ۵ داور حاکمیتی و صف اولویت‌دار قطعی TH-04 در ورکر",
+      "source_repo": "task-hub",
+      "file_path": "worker/src/arbitration-council.js",
+      "symbol_anchor": "resolveTh04PriorityLease",
+      "language": "JavaScript",
+      "invariants": [
+        "Exactly one LEASE_HOLDER per overlapping file group; zero symmetric TH-04 deadlocks.",
+        "Append-only chronological PR comments (0 PATCH edits on prior governance comments)."
+      ],
+      "time_complexity": "O(P * F)",
+      "space_complexity": "O(P + F)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-05",
+      "category": "consensus-and-dao",
+      "title_en": "Cross-Repo Consumer Contract Arbiter & LOCKSTEP Parallel Merge Gate",
+      "title_fa": "داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP",
+      "source_repo": "task-hub",
+      "file_path": "worker/src/cross-repo-consumer-arbiter.js",
+      "symbol_anchor": "evaluateConsumerContractArbiters",
+      "language": "JavaScript",
+      "invariants": [
+        "Breaking upstream REST/DTO/Proto/ABI/Header deltas require backward adapter or green LOCKSTEP companion PRs.",
+        "Idempotent [MR-SYNC-...] issue spawning per (upstream, consumer, PR)."
+      ],
+      "time_complexity": "O(F * C)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-06",
+      "category": "consensus-and-dao",
+      "title_en": "CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator",
+      "title_fa": "گیت داوری CI، اجاره اولویت‌دار TH-04 و ارزیاب CG-ALGO-01",
+      "source_repo": "ci-actions",
+      "file_path": "scripts/arbitration_quorum_gate.py",
+      "symbol_anchor": "evaluate_arbitration_quorum",
+      "language": "Python",
+      "invariants": [
+        "Enforces 100% rule parity with task-hub Worker arbitration-council.js.",
+        "Vetoes uncovered invariant-locked algorithm edits under CG-ALGO-01."
+      ],
+      "time_complexity": "O(P * F)",
+      "space_complexity": "O(P + F)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-DAO-07",
+      "category": "consensus-and-dao",
+      "title_en": "Organization-Wide Repository Standards & Branch Protection Reconciler",
+      "title_fa": "تنظیم‌کننده استانداردهای مخازن و حفاظت شاخه در سطح سازمان",
+      "source_repo": ".github",
+      "file_path": "scripts/configure_repo_standards.py",
+      "symbol_anchor": "configure_one",
+      "language": "Python",
+      "invariants": [
+        "Applies uniform required status checks and branch protection across organization repositories."
+      ],
+      "time_complexity": "O(R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-TOK-01",
+      "category": "tokenomics-and-defi",
+      "title_en": "PSC 10% Annual Exponential Decay Treasury Release Schedule",
+      "title_fa": "برنامه آزادسازی خزانه PSC با میرایی نمایی ۱۰٪ سالانه",
+      "source_repo": "token-psc",
+      "file_path": "src/PSCTreasury.sol",
+      "symbol_anchor": "releaseAnnual",
+      "language": "Solidity",
+      "invariants": [
+        "Annual release equals 10% of remaining treasury balance using integer fixed-point arithmetic (zero IEEE-754 drift).",
+        "Protected by ReentrancyGuard and AccessControl EXECUTOR_ROLE with 365-day epoch spacing."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-02",
+      "category": "tokenomics-and-defi",
+      "title_en": "PSC Merkle Proof Vested Airdrop & Timelock Clawback",
+      "title_fa": "ایردراپ زمان‌بندی‌شده با اثبات مرکل و بازپس‌گیری تایم‌لاک PSC",
+      "source_repo": "token-psc",
+      "file_path": "src/MerkleAirdrop.sol",
+      "symbol_anchor": "claimAirdrop",
+      "language": "Solidity",
+      "invariants": [
+        "Every claim verifies a keccak256 Merkle proof and prevents double-claim via per-address state.",
+        "Clawback is strictly gated behind TIMELOCK_ROLE after deadline."
+      ],
+      "time_complexity": "O(log N)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-03",
+      "category": "tokenomics-and-defi",
+      "title_en": "PSD Sovereign Stable Token Mint & Linear Vesting Release",
+      "title_fa": "ضرب توکن PSD و آزادسازی خطی وستینگ",
+      "source_repo": "token-psd",
+      "file_path": "PSD.sol",
+      "symbol_anchor": "releasableAmount",
+      "language": "Solidity",
+      "invariants": [
+        "Releasable balance increases monotonically linearly from start to cliff+duration and never exceeds total allocation.",
+        "Release transfers are guarded by ReentrancyGuard."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-04",
+      "category": "tokenomics-and-defi",
+      "title_en": "Uniswap V3 Q64.96 Fixed-Point Price Sqrt & Pool Tick Encoder",
+      "title_fa": "کدگذاری جذر قیمت Q64.96 و تیک استخر یونی‌سواپ نسخه ۳",
+      "source_repo": "defi-uniswap-liquidity",
+      "file_path": "deploy-uniswap-pool.js",
+      "symbol_anchor": "encodePriceSqrt",
+      "language": "JavaScript",
+      "invariants": [
+        "Uses exact BigInt Newton-Raphson integer square root (sqrtBigInt) scaled by 2^96 to prevent floating-point slippage distortion.",
+        "Pool initialization price stays strictly within Uniswap V3 MIN_SQRT_RATIO..MAX_SQRT_RATIO."
+      ],
+      "time_complexity": "O(log B)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-05",
+      "category": "tokenomics-and-defi",
+      "title_en": "Sovereign 3D Real-Estate Collection Registry & NFT Ownership",
+      "title_fa": "رجیستری املاک حاکمیتی سه‌بعدی و مالکیت NFT برج آریانا",
+      "source_repo": "contracts-sovereign-assets",
+      "file_path": "Ariyana tower/AriyanaTower.sol",
+      "symbol_anchor": "addCollection",
+      "language": "Solidity",
+      "invariants": [
+        "Every floor/unit NFT collection maps uniquely to a verified sovereign real-estate contract address."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-06",
+      "category": "tokenomics-and-defi",
+      "title_en": "VOD Sovereign Land Feature Pricing & Valuation Engine",
+      "title_fa": "موتور قیمت‌گذاری و ارزش‌گذاری املاک مجازی VOD",
+      "source_repo": "core-microservices",
+      "file_path": "services/features-service/internal/service/feature_pricing_service.go",
+      "symbol_anchor": "UpdateFeaturePricing",
+      "language": "Go",
+      "invariants": [
+        "Feature pricing updates enforce ownership, non-negative bounds, and atomic persistence before trade execution."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-TOK-07",
+      "category": "tokenomics-and-defi",
+      "title_en": "Commercial Citizen Income & Spending Bucket Aggregator",
+      "title_fa": "محاسبه‌گر دسته‌ای درآمد و هزینه تجاری شهروندان",
+      "source_repo": "core-microservices",
+      "file_path": "services/commercial-service/internal/service/income_spending_calculator.go",
+      "symbol_anchor": "CalcIncomeBuckets",
+      "language": "Go",
+      "invariants": [
+        "Bucket totals sum deterministically to total wallet transaction deltas without double-counting."
+      ],
+      "time_complexity": "O(T)",
+      "space_complexity": "O(B)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-TOK-08",
+      "category": "tokenomics-and-defi",
+      "title_en": "3D Marketplace Cart Pricing & Checkout Orchestration",
+      "title_fa": "محاسبه سبد خرید و تسویه حساب فروشگاه سه‌بعدی",
+      "source_repo": "shop-3d-api",
+      "file_path": "app/Services/CheckoutService.php",
+      "symbol_anchor": "class CheckoutService",
+      "language": "PHP",
+      "invariants": [
+        "Order total is recomputed server-side from authoritative catalog prices before payment dispatch."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(I)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-TOK-09",
+      "category": "tokenomics-and-defi",
+      "title_en": "Frontend 3D Store Multi-Step Checkout State Machine",
+      "title_fa": "ماشین حالت چندمرحله‌ای تسویه حساب فروشگاه سه‌بعدی",
+      "source_repo": "shop-3d-web",
+      "file_path": "components/checkout/CheckoutFlow.tsx",
+      "symbol_anchor": "CheckoutFlow",
+      "language": "TypeScript",
+      "invariants": [
+        "Prevents duplicate order submission via deterministic checkout step transitions."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(I)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-TOK-10",
+      "category": "tokenomics-and-defi",
+      "title_en": "Arbitrum ABI Registry Compiler & SHA-256 Parity Digester",
+      "title_fa": "کامپایلر رجیستری ABI آربیتروم و اثرانگشت SHA-256",
+      "source_repo": "blockchain-abi",
+      "file_path": "scripts/build-abi-registry.mjs",
+      "symbol_anchor": "compileRegistry",
+      "language": "JavaScript",
+      "invariants": [
+        "Produces deterministic SHA-256 checksums for every compiled Arbitrum contract ABI."
+      ],
+      "time_complexity": "O(A)",
+      "space_complexity": "O(A)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-XP-01",
+      "category": "meritocracy-and-xp",
+      "title_en": "Meritocracy Ledger: Multi-Author Proportional Split, +20% Supervisor Credit & Flat Profiles",
+      "title_fa": "دفترکل شایسته‌سالاری: تقسیم نسبی نویسندگان، پاداش ۲۰٪ ناظر و پروفایل یکتا",
+      "source_repo": "task-hub",
+      "file_path": "scripts/rebuild_ledgers.py",
+      "symbol_anchor": "filter_verified_appeals_for_owner",
+      "language": "Python",
+      "invariants": [
+        "Maintains strict 1-account-1-profile flat files under contributors/profiles/ with Evolves-From: HT-* lineage.",
+        "Awards +20% defect-free supervisor review credit and splits multi-author PR XP proportionally."
+      ],
+      "time_complexity": "O(E log E)",
+      "space_complexity": "O(E + U)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-XP-02",
+      "category": "meritocracy-and-xp",
+      "title_en": "75% Self-Remediated Penalty Forgiveness & Regression Verification Engine",
+      "title_fa": "موتور بخشش ۷۵٪ خوداصلاحی و راستی‌آزمایی تست رگرسیون",
+      "source_repo": "task-hub",
+      "file_path": "worker/src/self-remediation.js",
+      "symbol_anchor": "didCiCheckRunsPass",
+      "language": "JavaScript",
+      "invariants": [
+        "Grants 75% penalty forgiveness strictly when the original author merges a CI-green PR containing a regression test.",
+        "Deduplicates superseded cancelled check runs before verifying CI pass state."
+      ],
+      "time_complexity": "O(C + F)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-XP-03",
+      "category": "meritocracy-and-xp",
+      "title_en": "Owner-Authenticated Accountability Defense Appeal Verifier",
+      "title_fa": "راستی‌آزمای احرازهویت‌شده اعتراض و دفاعیه پاسخ‌گویی",
+      "source_repo": "task-hub",
+      "file_path": "worker/src/accountability-appeals.js",
+      "symbol_anchor": "isAccountabilityAppealIssue",
+      "language": "JavaScript",
+      "invariants": [
+        "Only the verified incident owner (matching GitHub login / Citizen-ID) can submit or activate [APPEAL-DEFENSE]."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-XP-04",
+      "category": "meritocracy-and-xp",
+      "title_en": "Chronological Fault Escalation Multiplier (1.0x -> 1.5x -> 2.25x -> 3.5x)",
+      "title_fa": "ضریب تشدید خطای تکرارشونده زمانی (1.0x -> 1.5x -> 2.25x -> 3.5x)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/mfl_parallel_engine.py",
+      "symbol_anchor": "repeat_multiplier",
+      "language": "Python",
+      "invariants": [
+        "Escalates repeated defect penalties strictly monotonically along [1.0, 1.5, 2.25, 3.5] capped at 3.5x."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-XP-05",
+      "category": "meritocracy-and-xp",
+      "title_en": "FAQHub Q&A Author Reputation & Bounty Scoring Ranker",
+      "title_fa": "رتبه‌بندی امتیاز و پاداش پاسخ‌دهندگان مرکز پرسش و پاسخ",
+      "source_repo": "faqhub-api",
+      "file_path": "app/Http/Controllers/Api/AuthorController.php",
+      "symbol_anchor": "class AuthorController",
+      "language": "PHP",
+      "invariants": [
+        "Author leaderboard ranking aggregates published answers, accepted solutions, and verified votes."
+      ],
+      "time_complexity": "O(A log A)",
+      "space_complexity": "O(A)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-XP-06",
+      "category": "meritocracy-and-xp",
+      "title_en": "Citizen Level Threshold & Dynasty Progression Service",
+      "title_fa": "سرویس آستانه سطح شهروندی و سلسله خاندانی",
+      "source_repo": "core-microservices",
+      "file_path": "services/levels-service/internal/service/level_service.go",
+      "symbol_anchor": "GetUserLevel",
+      "language": "Go",
+      "invariants": [
+        "Citizen level score and PSC conversion rate remain consistent with canonical level tiers."
+      ],
+      "time_complexity": "O(L)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-XP-07",
+      "category": "meritocracy-and-xp",
+      "title_en": "Dynasty Creation, Membership & Permission Governance Engine",
+      "title_fa": "موتور تشکیل خاندان، عضویت و مجوزهای دودمانی",
+      "source_repo": "core-microservices",
+      "file_path": "services/dynasty-service/internal/service/dynasty_service.go",
+      "symbol_anchor": "CreateDynasty",
+      "language": "Go",
+      "invariants": [
+        "Enforces single active dynasty ownership per citizen and validates property eligibility before creation."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-XP-08",
+      "category": "meritocracy-and-xp",
+      "title_en": "FAQHub Client-Side Debounced Q&A Search & Ranking",
+      "title_fa": "جستجو و رتبه‌بندی بهینه پرسش و پاسخ در کلاینت وب",
+      "source_repo": "faqhub-web",
+      "file_path": "src/components/SearchComponent.tsx",
+      "symbol_anchor": "SearchComponent",
+      "language": "TypeScript",
+      "invariants": [
+        "Debounces keystrokes to bound API fan-out while preserving deterministic relevance order."
+      ],
+      "time_complexity": "O(Q)",
+      "space_complexity": "O(Q)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-MFL-01",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "MFL1 Binary Presence Wire Framing & CRC16-CCITT Checksum",
+      "title_fa": "فریم‌بندی باینری حضور MFL1 و بررسی خطای CRC16-CCITT",
+      "source_repo": "multiverse-foundation",
+      "file_path": "src/mflc/engine.py",
+      "symbol_anchor": "encode_binary_frame",
+      "language": "Python",
+      "invariants": [
+        "Every MFL1 wire frame begins with magic header b'MFL1' and terminates with verified CRC16-CCITT (poly 0x1021, init 0xFFFF).",
+        "PresenceEngine stays stateless with ephemeral evaporation on !leave."
+      ],
+      "time_complexity": "O(N)",
+      "space_complexity": "O(N)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-02",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "4-Tier IoT Synthesizer: Zero-Malloc C99, Static Ring-Buffer & Transport Downgrade",
+      "title_fa": "سنتزکننده ۴ لایه IoT: کد C99 بدون malloc، بافر حلقوی ایستا و تنزل پروتکل",
+      "source_repo": "multiverse-foundation",
+      "file_path": "src/mflc/synthesizer.py",
+      "symbol_anchor": "_emit_tier2_gateway",
+      "language": "Python",
+      "invariants": [
+        "Tier-1 MCU output contains zero dynamic heap allocation (no malloc/calloc/free).",
+        "Tier-2 POSIX gateway uses fixed-capacity ring-buffer store-and-forward; Tier-3 negotiates HTTP/3 -> WS -> SSE -> polling."
+      ],
+      "time_complexity": "O(E)",
+      "space_complexity": "O(E)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-03",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Declarative .mfl Grammar Parser & Canonical IR Validator",
+      "title_fa": "پارسر گرامر اعلانی .mfl و اعتبارسنج IR استاندارد",
+      "source_repo": "multiverse-foundation",
+      "file_path": "src/mflc/parser.py",
+      "symbol_anchor": "parse_mfl",
+      "language": "Python",
+      "invariants": [
+        "Deterministic single-pass parser rejecting malformed signals (!enter/!pulse/!shift/!leave) with exact line diagnostics."
+      ],
+      "time_complexity": "O(L)",
+      "space_complexity": "O(L)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-04",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Cross-Repo MFL Commonality & Bottleneck Extraction Engine",
+      "title_fa": "موتور استخراج اشتراکات و گلوگاه‌های میان‌مخزنی MFL",
+      "source_repo": "multiverse-foundation",
+      "file_path": "src/mflc/commonality_analyzer.py",
+      "symbol_anchor": "extract_repo_commonality",
+      "language": "Python",
+      "invariants": [
+        "Computes deterministic bottleneck scores and .mfl commonality bundles across all active repositories."
+      ],
+      "time_complexity": "O(R * S)",
+      "space_complexity": "O(S)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-MFL-05",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Technology-Weighted Parallel Pool Scheduler (w_k, R_eff)",
+      "title_fa": "زمان‌بند استخر موازی با وزن فناوری (w_k و R_eff)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/mfl_parallel_engine.py",
+      "symbol_anchor": "classify_tech_cluster",
+      "language": "Python",
+      "invariants": [
+        "Balances parallel task throughput using technology-cluster weights w_k and effective concurrency factor R_eff."
+      ],
+      "time_complexity": "O(R log R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-06",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Quadratic 2 -> 4 -> 16 Bottleneck Repository Slicer",
+      "title_fa": "برش‌زن درجه‌دوم ۲ -> ۴ -> ۱۶ برای مخازن گلوگاهی",
+      "source_repo": "task-hub",
+      "file_path": "scripts/mfl_bottleneck_slicer.py",
+      "symbol_anchor": "score_repo_bottleneck",
+      "language": "Python",
+      "invariants": [
+        "Slices high-defect / high-symbol bottleneck repositories into parallel independent execution shards along 2 -> 4 -> 16 progression."
+      ],
+      "time_complexity": "O(R log R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-07",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine",
+      "title_fa": "بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256",
+      "source_repo": "i18n-engine",
+      "file_path": "scripts/sync-i18n-keys.mjs",
+      "symbol_anchor": "sha256Hex",
+      "language": "JavaScript",
+      "invariants": [
+        "Guarantees 100% key-count parity across all 7 locales (en, fa, ar, ru, zh, tr, ja) with byte-identical bundle_sha256."
+      ],
+      "time_complexity": "O(K * L)",
+      "space_complexity": "O(K * L)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-08",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator",
+      "title_fa": "اعتبارسنج هم‌ترازی قراردادهای Protobuf، OpenAPI، ABI و i18n",
+      "source_repo": "shared-contracts",
+      "file_path": "scripts/validate_contracts.py",
+      "symbol_anchor": "main",
+      "language": "Python",
+      "invariants": [
+        "Verifies zero contract drift between canonical proto/ABI/i18n sources and downstream SDK consumers."
+      ],
+      "time_complexity": "O(C)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-09",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "Shared-SDK Contract Codegen & Parity Synchronizer",
+      "title_fa": "همگام‌ساز قراردادهای مشترک در پکیج shared-sdk",
+      "source_repo": "shared-sdk",
+      "file_path": "scripts/sync-contracts.mjs",
+      "symbol_anchor": "main",
+      "language": "JavaScript",
+      "invariants": [
+        "Synchronizes canonical ABIs, auth types, and i18n manifests into typed ESM subpaths without drift."
+      ],
+      "time_complexity": "O(C)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-MFL-10",
+      "category": "compilers-iot-and-parallelism",
+      "title_en": "CI Cross-Repo Contract Diff & Consumer Impact Analyzer",
+      "title_fa": "تحلیلگر تفاوت قراردادهای میان‌مخزنی در CI",
+      "source_repo": "ci-actions",
+      "file_path": "scripts/cross_repo_contract_arbiter.py",
+      "symbol_anchor": "evaluate_consumer_arbiters",
+      "language": "Python",
+      "invariants": [
+        "Detects breaking REST/DTO/Proto/ABI/Header removals and maps them to affected downstream consumer repos."
+      ],
+      "time_complexity": "O(F * C)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-GIS-01",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Offline Vector Tile Pyramid Indexer & On-Demand Zoom-20 Cache",
+      "title_fa": "ایندکس هرم کاشی‌های برداری آفلاین تا بزرگنمایی زوم ۲۰",
+      "source_repo": "map-api",
+      "file_path": "index.js",
+      "symbol_anchor": "downloadTile",
+      "language": "JavaScript",
+      "invariants": [
+        "Indexes vector tiles deterministically by (zoom, x, y) up to zoom 20 with reconnect backoff on DB drops."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(T)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-GIS-02",
+      "category": "spatial-3d-and-gis",
+      "title_en": "WebGL Vector Map & 3D FBX Landmark Layer Compositor",
+      "title_fa": "ترکیب‌کننده نقشه برداری WebGL و لایه مدل‌های سه‌بعدی FBX",
+      "source_repo": "map-web",
+      "file_path": "src/main.js",
+      "symbol_anchor": "createFbxLayer",
+      "language": "JavaScript",
+      "invariants": [
+        "Projects geodetic (lon, lat, alt) coordinates onto WebGL Mercator world matrices for 3D landmarks."
+      ],
+      "time_complexity": "O(M)",
+      "space_complexity": "O(M)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-GIS-03",
+      "category": "spatial-3d-and-gis",
+      "title_en": "National Sovereign GeoJSON Parcel & Floor Polygon Topology",
+      "title_fa": "توپولوژی چندضلعی‌های جغرافیایی املاک و طبقات در GeoJSON",
+      "source_repo": "geo-maps",
+      "file_path": "Earh/AryanaIsland/Airport/airport.geojson",
+      "symbol_anchor": "FeatureCollection",
+      "language": "GeoJSON",
+      "invariants": [
+        "All spatial parcel rings conform to RFC 7946 GeoJSON WGS84 coordinate bounds."
+      ],
+      "time_complexity": "O(V)",
+      "space_complexity": "O(V)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-GIS-04",
+      "category": "spatial-3d-and-gis",
+      "title_en": "3D Asset Polygon, Mesh, Texture & 7-Tier KTX2 LOD Budget Analyzer",
+      "title_fa": "تحلیلگر بودجه چندضلعی، بافت و سطوح ۷گانه KTX2 LOD مدل‌های سه‌بعدی",
+      "source_repo": "assets-3d-models",
+      "file_path": "scripts/analyze_3d_model.py",
+      "symbol_anchor": "parse_texture_specs",
+      "language": "Python",
+      "invariants": [
+        "Validates mesh triangle counts, texture resolutions, and VRAM budgets before catalog publication."
+      ],
+      "time_complexity": "O(V + F)",
+      "space_complexity": "O(V)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-GIS-05",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Unity 6 Avatar Spawn & Spatial Respawn Point Selector",
+      "title_fa": "الگوریتم انتخاب نقطه تولد و بازتولد مکانی آواتار در یونیتی ۶",
+      "source_repo": "world-3d-client",
+      "file_path": "Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs",
+      "symbol_anchor": "class Meta_SpawnManager",
+      "language": "C#",
+      "invariants": [
+        "Prevents avatar collision overlap during spawn/respawn across networked Unity 6 scenes."
+      ],
+      "time_complexity": "O(S)",
+      "space_complexity": "O(S)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-GIS-06",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Unity 6 Dual-Plane Spatial Audio Attenuation Controller",
+      "title_fa": "کنترلر تضعیف صوتی فضایی دوصفحه‌ای آواتار در دنیای سه‌بعدی",
+      "source_repo": "world-3d-client",
+      "file_path": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs",
+      "symbol_anchor": "class Meta_PlayerAudioController",
+      "language": "C#",
+      "invariants": [
+        "Modulates footstep and spatial audio playback cleanly based on movement state and distance attenuation."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-GIS-07",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Unity 6 Vehicle Kinematics & Dynamic Spawn Orchestrator",
+      "title_fa": "کینماتیک وسایل نقلیه و کنترلر احضار پویا در دنیای سه‌بعدی",
+      "source_repo": "world-3d-client",
+      "file_path": "Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs",
+      "symbol_anchor": "Meta_VehicleSpawnController",
+      "language": "C#",
+      "invariants": [
+        "Validates ground clearance and ownership bounds before instantiating networked vehicles."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-GIS-08",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Weighted Zone-Aware Dedicated Game Server Allocator",
+      "title_fa": "تخصیص‌دهنده وزن‌دار سرورهای اختصاصی بازی بر اساس ناحیه",
+      "source_repo": "world-3d-server",
+      "file_path": "server/src/gameServerControl/allocation/gameServerAllocator.js",
+      "symbol_anchor": "getAssignedRooms",
+      "language": "JavaScript",
+      "invariants": [
+        "Selects lowest-load healthy dedicated game server matching target zone weight and room capacity."
+      ],
+      "time_complexity": "O(N)",
+      "space_complexity": "O(N)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-GIS-09",
+      "category": "spatial-3d-and-gis",
+      "title_en": "Interactive React Spatial Parcel Polygon Selector",
+      "title_fa": "انتخابگر تعاملی چندضلعی‌های نقشه املاک در React",
+      "source_repo": "app-reactjs",
+      "file_path": "src/layouts/map/MapPolygons.jsx",
+      "symbol_anchor": "MapPolygons",
+      "language": "JavaScript",
+      "invariants": [
+        "Renders viewport-bounded GeoJSON land polygons with deterministic ownership color state."
+      ],
+      "time_complexity": "O(P)",
+      "space_complexity": "O(P)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-SEC-01",
+      "category": "security-crypto-and-networking",
+      "title_en": "SSR-Safe AST HTML Sanitizer & SafeHtml Renderer",
+      "title_fa": "پاکسازی AST-محور HTML امن در سمت سرور (SafeHtml)",
+      "source_repo": "web-nextjs",
+      "file_path": "src/components/utils/SafeHtml.tsx",
+      "symbol_anchor": "parseAttributes",
+      "language": "TypeScript",
+      "invariants": [
+        "Strips all script/event-handler attributes and unsafe javascript:/data: URIs without relying on browser DOM globals.",
+        "Pure deterministic parser safe for Next.js SSR and React hydration."
+      ],
+      "time_complexity": "O(N)",
+      "space_complexity": "O(N)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-02",
+      "category": "security-crypto-and-networking",
+      "title_en": "OAuth 2.1 Authorization Grant, PKCE & Consent Engine",
+      "title_fa": "موتور مجوز OAuth 2.1، چالش PKCE و رضایت کاربر",
+      "source_repo": "sso-core",
+      "file_path": "internal/application/oauth.go",
+      "symbol_anchor": "SupportsGrant",
+      "language": "Go",
+      "invariants": [
+        "Enforces strict OAuth 2.1 grant validation, PKCE S256 verification, and single-use authorization codes."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-03",
+      "category": "security-crypto-and-networking",
+      "title_en": "Asymmetric RSA/JWT Access Token Signer & Claims Verifier",
+      "title_fa": "امضای نامتقارن توکن دسترسی JWT و اعتبارسنجی ادعاها",
+      "source_repo": "sso-core",
+      "file_path": "internal/infrastructure/security/jwt.go",
+      "symbol_anchor": "VerifyAccess",
+      "language": "Go",
+      "invariants": [
+        "Rejects alg:none/symmetric downgrade tokens and strictly validates exp, nbf, aud, and signature."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-04",
+      "category": "security-crypto-and-networking",
+      "title_en": "QUIC / HTTP/3 Strict TLS 1.3, Dual-Hop mTLS & Zero 0-RTT Auditor",
+      "title_fa": "ممیز سیاست امنیتی QUIC/HTTP3، TLS 1.3 و ممنوعیت 0-RTT",
+      "source_repo": "security-http3-api",
+      "file_path": "scripts/validate_http3_security.py",
+      "symbol_anchor": "validate_policy_dict",
+      "language": "Python",
+      "invariants": [
+        "Enforces HTTP/3-only UDP 443 transport, dual-hop mTLS verification, and strictly forbids 0-RTT early data replay."
+      ],
+      "time_complexity": "O(L)",
+      "space_complexity": "O(L)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-05",
+      "category": "security-crypto-and-networking",
+      "title_en": "Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover",
+      "title_fa": "تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله",
+      "source_repo": "github-bale-router",
+      "file_path": "worker.js",
+      "symbol_anchor": "shouldSuppressDuplicateBaleMessage",
+      "language": "JavaScript",
+      "invariants": [
+        "Suppresses duplicate Bale alerts within semantic deduplication window using SHA-256 semantic hashes.",
+        "Fails over deterministically across 3 Bale bots without Markdown parse-mode corruption."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(K)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-06",
+      "category": "security-crypto-and-networking",
+      "title_en": "SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)",
+      "title_fa": "سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج",
+      "source_repo": "task-hub",
+      "file_path": "worker/src/index.js",
+      "symbol_anchor": "createSafeKv",
+      "language": "JavaScript",
+      "invariants": [
+        "Guarantees 0 KV write operations for routine non-merging webhook deliveries.",
+        "Fails open safely on Cloudflare KV quota exhaustion without crashing governance routing."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(C)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-07",
+      "category": "security-crypto-and-networking",
+      "title_en": "WebSocket Gateway Token-Authenticated Connection Hub & CORS Guard",
+      "title_fa": "هاب وب‌سوکت با احراز هویت توکن و محافظ CORS",
+      "source_repo": "core-microservices",
+      "file_path": "services/websocket-gateway/internal/hub/hub.go",
+      "symbol_anchor": "ServeHTTP",
+      "language": "Go",
+      "invariants": [
+        "Validates origin allowlist and bearer JWT before upgrading WebSocket connections."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(U)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-08",
+      "category": "security-crypto-and-networking",
+      "title_en": "Edge MCP Dual-Tier Sliding Window Rate Limiter",
+      "title_fa": "محدودکننده نرخ دوسطحی دروازه Edge MCP",
+      "source_repo": "ai-mcp-server",
+      "file_path": "src/middleware/rateLimit.ts",
+      "symbol_anchor": "enforceRateLimit",
+      "language": "TypeScript",
+      "invariants": [
+        "Separates public and internal_agent rate-limit buckets per caller identity."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-SEC-09",
+      "category": "security-crypto-and-networking",
+      "title_en": "SSO Web Client Identity & Password Complexity Validator",
+      "title_fa": "اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO",
+      "source_repo": "sso-web",
+      "file_path": "src/features/auth/registration-validation.ts",
+      "symbol_anchor": "validate",
+      "language": "TypeScript",
+      "invariants": [
+        "Enforces uniform client-side password entropy and identity formatting aligned with sso-core."
+      ],
+      "time_complexity": "O(L)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-SEC-10",
+      "category": "security-crypto-and-networking",
+      "title_en": "Admin Content Webhook Signed Delivery & Retry Dispatcher",
+      "title_fa": "ارسال‌کننده امضاشده وب‌هوک‌های محتوای پنل مدیریت",
+      "source_repo": "admin-panel",
+      "file_path": "app/Services/ContentWebhooks/DeliveryService.php",
+      "symbol_anchor": "class DeliveryService",
+      "language": "PHP",
+      "invariants": [
+        "Signs outbound webhook payloads and records delivery outcomes atomically."
+      ],
+      "time_complexity": "O(D)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-SEC-11",
+      "category": "security-crypto-and-networking",
+      "title_en": "Design-System Dark/RTL Baseline Token Parity & WCAG Contrast Guard",
+      "title_fa": "نگهبان توکن‌های پایه حالت تاریک/راست‌به‌چپ و کنتراست WCAG",
+      "source_repo": "ui-ux",
+      "file_path": "00-design-system/tokens/colors-dark.json",
+      "symbol_anchor": "base_standard",
+      "language": "JSON",
+      "invariants": [
+        "Preserves Dark Mode (#090D16) + RTL Persian baseline design tokens across all web portals."
+      ],
+      "time_complexity": "O(T)",
+      "space_complexity": "O(T)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-AI-01",
+      "category": "ai-graph-and-observability",
+      "title_en": "Cross-Repository AST Symbol Dependency Graph Linker",
+      "title_fa": "پیونددهنده گراف وابستگی نمادهای AST در سطح کل سازمان",
+      "source_repo": "code-graph",
+      "file_path": "indexer/internal/linker/pipeline.go",
+      "symbol_anchor": "RunCrossRepoPipeline",
+      "language": "Go",
+      "invariants": [
+        "Constructs deterministic directed cross-repo call/import edges from extracted AST symbol tables."
+      ],
+      "time_complexity": "O(V + E)",
+      "space_complexity": "O(V + E)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-02",
+      "category": "ai-graph-and-observability",
+      "title_en": "Ephemeral PR Blast-Radius Overlay & Recursive D1 CTE Traverser",
+      "title_fa": "محاسبه شعاع انفجار PR و پیمایش بازگشتی گراف در D1",
+      "source_repo": "code-graph",
+      "file_path": "gateway/src/graph/d1Queries.ts",
+      "symbol_anchor": "getBlastRadius",
+      "language": "TypeScript",
+      "invariants": [
+        "Bounds graph traversal hops strictly to prevent exponential CTE blowup and isolates tenant queries."
+      ],
+      "time_complexity": "O(V + E)",
+      "space_complexity": "O(V)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-03",
+      "category": "ai-graph-and-observability",
+      "title_en": "10-Layer Forensic Readiness Scoring Engine",
+      "title_fa": "موتور امتیازدهی آمادگی جرم‌شناسی ده‌لایه مخازن",
+      "source_repo": "audit-engine",
+      "file_path": "engine/ten_layer_auditor.py",
+      "symbol_anchor": "audit_repo_10_layers",
+      "language": "Python",
+      "invariants": [
+        "Resolves active repositories dynamically from repo-registry.json and scores all 10 deterministic compliance layers."
+      ],
+      "time_complexity": "O(R * F)",
+      "space_complexity": "O(R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-04",
+      "category": "ai-graph-and-observability",
+      "title_en": "Seven Governance Metrics Engine (GPI, CDR, AOR, TTFG, BRI, CCR, DCR)",
+      "title_fa": "موتور محاسبه ۷ شاخص کلیدی حاکمیت (GPI, CDR, AOR, TTFG, BRI, CCR, DCR)",
+      "source_repo": "audit-engine",
+      "file_path": "engine/governance_metrics.py",
+      "symbol_anchor": "compute_seven_governance_metrics",
+      "language": "Python",
+      "invariants": [
+        "Computes all 7 normalized governance observability indices deterministically across every active repository."
+      ],
+      "time_complexity": "O(R + E)",
+      "space_complexity": "O(R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-05",
+      "category": "ai-graph-and-observability",
+      "title_en": "SHA-256 Verified Forensic Dossier URL Indexer",
+      "title_fa": "ایندکس‌کننده لینک پرونده‌های جرم‌شناسی با هش SHA-256",
+      "source_repo": "audit-engine",
+      "file_path": "engine/dossier_url_index.py",
+      "symbol_anchor": "build_dossier_url_index",
+      "language": "Python",
+      "invariants": [
+        "Maps 100% of active repositories to verified GitHub FORENSIC_DOSSIER.md permalinks with SHA-256 checksums."
+      ],
+      "time_complexity": "O(R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-06",
+      "category": "ai-graph-and-observability",
+      "title_en": "AI NPC RAG Retrieval, Dialogue Scoring & Isolated Per-User Memory",
+      "title_fa": "بازیابی RAG، امتیازدهی گفتگوی NPC و حافظه ایزوله کاربر",
+      "source_repo": "ai-npc-engine",
+      "file_path": "LLM/rag_service.py",
+      "symbol_anchor": "get_answer_for_user",
+      "language": "Python",
+      "invariants": [
+        "Isolates per-user memory paths against path-traversal attacks while ranking context chunks by semantic similarity."
+      ],
+      "time_complexity": "O(K log D)",
+      "space_complexity": "O(K)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-07",
+      "category": "ai-graph-and-observability",
+      "title_en": "Bilingual EN/FA GEO Document Synthesizer & Pure Prose Depth Validator",
+      "title_fa": "سنتزکننده اسناد دوزبانه GEO و اعتبارسنج عمق نثر خالص",
+      "source_repo": "metarang-media",
+      "file_path": "scripts/build-seo-geo-index.mjs",
+      "symbol_anchor": "buildBilingualSeoGeoRecord",
+      "language": "JavaScript",
+      "invariants": [
+        "Strips Markdown syntax to enforce minimum pure prose word depth in both English and Persian."
+      ],
+      "time_complexity": "O(W)",
+      "space_complexity": "O(W)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-AI-08",
+      "category": "ai-graph-and-observability",
+      "title_en": "Cross-Repo Topology Edge Extractor & Stack Classifier",
+      "title_fa": "استخراج‌کننده یال‌های توپولوژی و طبقه‌بندی استک مخازن",
+      "source_repo": "repo-topology",
+      "file_path": "scripts/analyze_snapshots.py",
+      "symbol_anchor": "extract_edges",
+      "language": "Python",
+      "invariants": [
+        "Infers directed cross-repo dependency edges from snapshot manifests using deterministic hashes."
+      ],
+      "time_complexity": "O(R * D)",
+      "space_complexity": "O(E)",
+      "invariant_locked": false
+    },
+    {
+      "algo_id": "ALG-AI-09",
+      "category": "ai-graph-and-observability",
+      "title_en": "Living Governance Constitution Canonical SHA-256 Digest Synthesizer",
+      "title_fa": "سنتزکننده خلاصه دوزبانه قانون اساسی زنده با اثرانگشت SHA-256",
+      "source_repo": "executive-specs",
+      "file_path": "scripts/render_constitution_digest.py",
+      "symbol_anchor": "render_digest",
+      "language": "Python",
+      "invariants": [
+        "Renders CONSTITUTION.md deterministically from governance-constitution.json with canonical SHA-256 verification."
+      ],
+      "time_complexity": "O(L + R)",
+      "space_complexity": "O(L + R)",
+      "invariant_locked": true
+    },
+    {
+      "algo_id": "ALG-AI-10",
+      "category": "ai-graph-and-observability",
+      "title_en": "Organization-Wide Deep Algorithm Extractor & AST Fingerprint Drift Monitor",
+      "title_fa": "استخراج‌کننده سراسری الگوریتم‌ها و پایشگر انحراف اثرانگشت AST",
+      "source_repo": "core-algorithms",
+      "file_path": "scripts/extract_org_algorithms.py",
+      "symbol_anchor": "compute_ast_fingerprint",
+      "language": "Python",
+      "invariants": [
+        "Computes comment/whitespace-normalized SHA-256 AST fingerprints across all active repositories dynamically.",
+        "Supports single-repo incremental post-merge sync via GitHub API without requiring full org checkout."
+      ],
+      "time_complexity": "O(R * L)",
+      "space_complexity": "O(A)",
+      "invariant_locked": true
+    }
+  ]
+}

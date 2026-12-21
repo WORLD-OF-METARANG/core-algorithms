@@ -1,0 +1,86 @@
+name: Automated Algorithm Registry Sync
+
+on:
+  repository_dispatch:
+    types: [algorithm-registry-sync]
+  workflow_dispatch:
+    inputs:
+      repository:
+        description: "Source repository slug in WORLD-OF-METARANG (e.g. dao-governance)"
+        required: true
+        type: string
+      changed_files:
+        description: "Optional comma-separated changed file paths"
+        required: false
+        type: string
+        default: ""
+      ref:
+        description: "Source branch/ref to inspect (default: main)"
+        required: false
+        type: string
+        default: "main"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-sync-algorithms-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync-algorithm-registry:
+    name: "Re-Extract Fingerprints, Permalinks & Dossiers"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout core-algorithms
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          token: ${{ secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install pytest
+        run: python3 -m pip install --quiet pytest==8.3.5
+
+      - name: Run Incremental Remote Algorithm Sync
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+          DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
+          DISPATCH_FILES: ${{ github.event.client_payload.changed_files_csv || inputs.changed_files }}
+          DISPATCH_REF: ${{ github.event.client_payload.ref || inputs.ref || 'main' }}
+        run: |
+          set -euo pipefail
+          if [ -z "${DISPATCH_REPO:-}" ]; then
+            echo "::error::Missing repository slug in dispatch payload."
+            exit 1
+          fi
+          echo "Syncing algorithm registry for WORLD-OF-METARANG/${DISPATCH_REPO}@${DISPATCH_REF}..."
+          python3 -B scripts/extract_org_algorithms.py \
+            --sync-repo "${DISPATCH_REPO}" \
+            --changed-files "${DISPATCH_FILES:-}" \
+            --remote \
+            --ref "${DISPATCH_REF}"
+          python3 -B scripts/extract_org_algorithms.py --check
+
+      - name: Run Core-Algorithms Regression Test Suite
+        run: python3 -B -m pytest -v tests/
+
+      - name: Commit & Push Updated Registry & Category Dossiers
+        env:
+          DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
+          DISPATCH_SHA: ${{ github.event.client_payload.sha || 'main' }}
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain catalog/)" ]; then
+            git config user.name "metarang-governance[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add catalog/
+            git commit -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync] [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "No algorithm fingerprint or line-span drift detected for ${DISPATCH_REPO}."
+          fi
