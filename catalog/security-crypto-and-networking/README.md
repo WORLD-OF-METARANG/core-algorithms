@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>امنیت، رمزنگاری، احراز هویت و سپرهای لبه</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-21T14:17:09Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-22T05:41:45Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -10,7 +10,7 @@
 | **`ALG-SEC-02`** | OAuth 2.1 Authorization Grant, PKCE & Consent Engine<br/>موتور مجوز OAuth 2.1، چالش PKCE و رضایت کاربر | [`sso-core/internal/application/oauth.go#L33-L43`](https://github.com/WORLD-OF-METARANG/sso-core/blob/main/internal/application/oauth.go#L33-L43) | `Go` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `2e01e9bc5f647096` |
 | **`ALG-SEC-03`** | Asymmetric RSA/JWT Access Token Signer & Claims Verifier<br/>امضای نامتقارن توکن دسترسی JWT و اعتبارسنجی ادعاها | [`sso-core/internal/infrastructure/security/jwt.go#L98-L135`](https://github.com/WORLD-OF-METARANG/sso-core/blob/main/internal/infrastructure/security/jwt.go#L98-L135) | `Go` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `52bfad209877af91` |
 | **`ALG-SEC-04`** | QUIC / HTTP/3 Strict TLS 1.3, Dual-Hop mTLS & Zero 0-RTT Auditor<br/>ممیز سیاست امنیتی QUIC/HTTP3، TLS 1.3 و ممنوعیت 0-RTT | [`security-http3-api/scripts/validate_http3_security.py#L7-L34`](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/scripts/validate_http3_security.py#L7-L34) | `Python` | `O(L)` / `O(L)` | 🔒 Locked | ✅ covered | `93c0b4ae13c78889` |
-| **`ALG-SEC-05`** | Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover<br/>تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله | [`github-bale-router/worker.js#L91-L113`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L91-L113) | `JavaScript` | `O(1)` / `O(K)` | 🔒 Locked | ✅ covered | `4c1e2ae133bf3fec` |
+| **`ALG-SEC-05`** | Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover<br/>تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله | [`github-bale-router/worker.js#L208-L228`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228) | `JavaScript` | `O(1)` / `O(K)` | 🔒 Locked | ✅ covered | `b512b7692365af7f` |
 | **`ALG-SEC-06`** | SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)<br/>سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج | [`task-hub/worker/src/index.js#L1-L80`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L1-L80) | `JavaScript` | `O(1)` / `O(C)` | 🔒 Locked | ✅ covered | `4fe3b4f93708a08c` |
 | **`ALG-SEC-07`** | WebSocket Gateway Token-Authenticated Connection Hub & CORS Guard<br/>هاب وب‌سوکت با احراز هویت توکن و محافظ CORS | [`core-microservices/services/websocket-gateway/internal/hub/hub.go#L161-L163`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/websocket-gateway/internal/hub/hub.go#L161-L163) | `Go` | `O(1)` / `O(U)` | 🔒 Locked | ✅ covered | `5fba074014b44d36` |
 | **`ALG-SEC-08`** | Edge MCP Dual-Tier Sliding Window Rate Limiter<br/>محدودکننده نرخ دوسطحی دروازه Edge MCP | [`ai-mcp-server/src/middleware/rateLimit.ts#L1-L39`](https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L1-L39) | `TypeScript` | `O(1)` / `O(1)` | 🔒 Locked | 🟡 partial | `93b3126910d59cfe` |
@@ -46,8 +46,8 @@
 - **Invariant:** Enforces HTTP/3-only UDP 443 transport, dual-hop mTLS verification, and strictly forbids 0-RTT early data replay.
 
 ### `ALG-SEC-05` — Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover
-- **Source:** [`github-bale-router/worker.js#L91-L113`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L91-L113) (`shouldSuppressDuplicateBaleMessage`)
-- **SHA-256 AST Fingerprint:** `4c1e2ae133bf3fec79cf0e9e7b3b572bca264956cea18d3ccad1fb17199b7bff`
+- **Source:** [`github-bale-router/worker.js#L208-L228`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228) (`shouldSuppressDuplicateBaleMessage`)
+- **SHA-256 AST Fingerprint:** `b512b7692365af7f8c68a5bafff7244e7eca680daa0bd6007da4e234f785e01d`
 - **Test Coverage:** `covered` (`tests/cf-loader.mjs`, `tests/forensic-links.test.mjs`, `tests/router.test.mjs`)
 - **Invariant:** Suppresses duplicate Bale alerts within semantic deduplication window using SHA-256 semantic hashes.
 - **Invariant:** Fails over deterministically across 3 Bale bots without Markdown parse-mode corruption.
