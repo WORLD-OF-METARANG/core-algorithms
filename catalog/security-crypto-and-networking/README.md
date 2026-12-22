@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>امنیت، رمزنگاری، احراز هویت و سپرهای لبه</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T05:41:45Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-22T09:31:59Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -11,7 +11,7 @@
 | **`ALG-SEC-03`** | Asymmetric RSA/JWT Access Token Signer & Claims Verifier<br/>امضای نامتقارن توکن دسترسی JWT و اعتبارسنجی ادعاها | [`sso-core/internal/infrastructure/security/jwt.go#L98-L135`](https://github.com/WORLD-OF-METARANG/sso-core/blob/main/internal/infrastructure/security/jwt.go#L98-L135) | `Go` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `52bfad209877af91` |
 | **`ALG-SEC-04`** | QUIC / HTTP/3 Strict TLS 1.3, Dual-Hop mTLS & Zero 0-RTT Auditor<br/>ممیز سیاست امنیتی QUIC/HTTP3، TLS 1.3 و ممنوعیت 0-RTT | [`security-http3-api/scripts/validate_http3_security.py#L7-L34`](https://github.com/WORLD-OF-METARANG/security-http3-api/blob/main/scripts/validate_http3_security.py#L7-L34) | `Python` | `O(L)` / `O(L)` | 🔒 Locked | ✅ covered | `93c0b4ae13c78889` |
 | **`ALG-SEC-05`** | Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover<br/>تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله | [`github-bale-router/worker.js#L208-L228`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228) | `JavaScript` | `O(1)` / `O(K)` | 🔒 Locked | ✅ covered | `b512b7692365af7f` |
-| **`ALG-SEC-06`** | SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)<br/>سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج | [`task-hub/worker/src/index.js#L1-L80`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L1-L80) | `JavaScript` | `O(1)` / `O(C)` | 🔒 Locked | ✅ covered | `4fe3b4f93708a08c` |
+| **`ALG-SEC-06`** | SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)<br/>سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج | [`task-hub/worker/src/index.js#L1-L80`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L1-L80) | `JavaScript` | `O(1)` / `O(C)` | 🔒 Locked | ✅ covered | `5f28489033ea4aca` |
 | **`ALG-SEC-07`** | WebSocket Gateway Token-Authenticated Connection Hub & CORS Guard<br/>هاب وب‌سوکت با احراز هویت توکن و محافظ CORS | [`core-microservices/services/websocket-gateway/internal/hub/hub.go#L161-L163`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/websocket-gateway/internal/hub/hub.go#L161-L163) | `Go` | `O(1)` / `O(U)` | 🔒 Locked | ✅ covered | `5fba074014b44d36` |
 | **`ALG-SEC-08`** | Edge MCP Dual-Tier Sliding Window Rate Limiter<br/>محدودکننده نرخ دوسطحی دروازه Edge MCP | [`ai-mcp-server/src/middleware/rateLimit.ts#L1-L39`](https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L1-L39) | `TypeScript` | `O(1)` / `O(1)` | 🔒 Locked | 🟡 partial | `93b3126910d59cfe` |
 | **`ALG-SEC-09`** | SSO Web Client Identity & Password Complexity Validator<br/>اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO | [`sso-web/src/features/auth/registration-validation.ts#L1-L80`](https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L1-L80) | `TypeScript` | `O(L)` / `O(1)` | 🔓 Tracked | ✅ covered | `104cf3932b3bb16b` |
@@ -48,14 +48,14 @@
 ### `ALG-SEC-05` — Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover
 - **Source:** [`github-bale-router/worker.js#L208-L228`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228) (`shouldSuppressDuplicateBaleMessage`)
 - **SHA-256 AST Fingerprint:** `b512b7692365af7f8c68a5bafff7244e7eca680daa0bd6007da4e234f785e01d`
-- **Test Coverage:** `covered` (`tests/cf-loader.mjs`, `tests/forensic-links.test.mjs`, `tests/router.test.mjs`)
+- **Test Coverage:** `covered` (`tests/cf-loader.mjs`, `tests/forensic-links.test.mjs`, `tests/router.test.mjs`, `tests/sheets-health.test.mjs`)
 - **Invariant:** Suppresses duplicate Bale alerts within semantic deduplication window using SHA-256 semantic hashes.
 - **Invariant:** Fails over deterministically across 3 Bale bots without Markdown parse-mode corruption.
 
 ### `ALG-SEC-06` — SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)
 - **Source:** [`task-hub/worker/src/index.js#L1-L80`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L1-L80) (`createSafeKv`)
-- **SHA-256 AST Fingerprint:** `4fe3b4f93708a08cb35bb17263e02f37f6fa38eb06a17175698049e8b16de8ad`
-- **Test Coverage:** `covered` (`tests/test_audit_webhook_client.py`, `tests/test_forensic_4wave_dispatcher.py`, `tests/test_mfl_blame_calibration.py`, `tests/test_mr_gov_dynamic_n_01.py`, `tests/test_stage1_dossier_links_and_backfill.py`)
+- **SHA-256 AST Fingerprint:** `5f28489033ea4aca43f1ee2b9563977443f79c45f8b603ed710b500a2c91b6d2`
+- **Test Coverage:** `covered` (`tests/test_audit_webhook_client.py`, `tests/test_forensic_4wave_dispatcher.py`, `tests/test_full_main_ancestry_contributors.py`, `tests/test_mfl_blame_calibration.py`, `tests/test_mr_gov_dynamic_n_01.py`)
 - **Invariant:** Guarantees 0 KV write operations for routine non-merging webhook deliveries.
 - **Invariant:** Fails open safely on Cloudflare KV quota exhaustion without crashing governance routing.
 

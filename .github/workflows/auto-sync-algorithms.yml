@@ -25,7 +25,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: auto-sync-algorithms-${{ github.ref }}
+  group: core-algorithms-auto-sync
   cancel-in-progress: false
 
 jobs:
@@ -36,10 +36,10 @@ jobs:
       - name: Detect Governance App Credentials
         id: app-creds
         env:
-          APP_ID: ${{ secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
+          APP_CLIENT_ID: ${{ secrets.GOVERNANCE_APP_CLIENT_ID || vars.GOVERNANCE_APP_CLIENT_ID || secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
           APP_KEY: ${{ secrets.GOVERNANCE_APP_PRIVATE_KEY }}
         run: |
-          if [ -n "${APP_ID:-}" ] && [ -n "${APP_KEY:-}" ]; then
+          if [ -n "${APP_CLIENT_ID:-}" ] && [ -n "${APP_KEY:-}" ]; then
             echo "available=true" >> "$GITHUB_OUTPUT"
           else
             echo "available=false" >> "$GITHUB_OUTPUT"
@@ -49,9 +49,9 @@ jobs:
         id: app-token
         if: steps.app-creds.outputs.available == 'true'
         continue-on-error: true
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
-          app-id: ${{ secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
+          client-id: ${{ secrets.GOVERNANCE_APP_CLIENT_ID || vars.GOVERNANCE_APP_CLIENT_ID || secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
           private-key: ${{ secrets.GOVERNANCE_APP_PRIVATE_KEY }}
           owner: WORLD-OF-METARANG
 
@@ -126,9 +126,9 @@ jobs:
           PR_BODY=$(cat <<EOF
           <!-- METARANG-AUTO-SYNC {"repository": "${DISPATCH_REPO}", "sha": "${DISPATCH_SHA}"} -->
           ## Automated Algorithm Registry Sync (\`GOV-ALGO-10\`)
-          - **Task-UID:** \`MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS\`
+          - **Task-UID:** \`MR-PATH1-STEP4-41REPO-7LANG-README-GEMINI-AND-ABOUT-SYNC\`
           - **Citizen-ID:** \`HM-2000001\`
-          - **Refs:** WORLD-OF-METARANG/task-hub#145
+          - **Refs:** WORLD-OF-METARANG/task-hub#154
           - **Source Repository:** \`WORLD-OF-METARANG/${DISPATCH_REPO}\` (\`${DISPATCH_SHA}\`)
 
           ### Verification
@@ -145,11 +145,30 @@ jobs:
           if [ -n "${EXISTING_PR}" ]; then
             echo "Updated existing automated sync PR #${EXISTING_PR} on branch ${PR_BRANCH}."
           else
-            gh pr create \
+            set +e
+            PR_CREATE_OUTPUT="$(gh pr create \
               --repo WORLD-OF-METARANG/core-algorithms \
               --base main \
               --head "${PR_BRANCH}" \
               --title "${PR_TITLE}" \
-              --body "${PR_BODY}"
+              --body "${PR_BODY}" 2>&1)"
+            PR_CREATE_STATUS=$?
+            set -e
+            if [ "${PR_CREATE_STATUS}" -eq 0 ]; then
+              echo "Created automated sync PR: ${PR_CREATE_OUTPUT}"
+            elif printf '%s' "${PR_CREATE_OUTPUT}" | grep -qiE "not permitted to create or approve pull requests|Resource not accessible by integration"; then
+              COMPARE_URL="https://github.com/WORLD-OF-METARANG/core-algorithms/compare/main...${PR_BRANCH}?expand=1"
+              echo "::warning::Synced branch ${PR_BRANCH} pushed & verified, but GitHub Actions token lacks PR creation permission. Open PR or add GOVERNANCE_APP_ID/GOVERNANCE_APP_PRIVATE_KEY: ${COMPARE_URL}"
+              {
+                echo "### Automated Algorithm Sync Branch Ready"
+                echo "- Source: \`WORLD-OF-METARANG/${DISPATCH_REPO}@${DISPATCH_SHA}\`"
+                echo "- Synced Branch: \`${PR_BRANCH}\` (passed \`extract_org_algorithms.py --check\` and \`pytest\`)"
+                echo "- Open PR: ${COMPARE_URL}"
+              } >> "${GITHUB_STEP_SUMMARY}"
+            else
+              echo "::error::Failed to create automated sync PR: ${PR_CREATE_OUTPUT}"
+              exit "${PR_CREATE_STATUS}"
+            fi
           fi
+
 

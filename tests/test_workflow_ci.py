@@ -27,12 +27,17 @@ class TestMetarangCoreWorkflowInvariants(unittest.TestCase):
         self.assertNotIn(b"\r\n", raw, "CRLF line endings forbidden in auto-sync-algorithms.yml")
         text = raw.decode("utf-8")
         self.assertIn("pull-requests: write", text)
+        self.assertIn("group: core-algorithms-auto-sync", text)
+        self.assertIn("cancel-in-progress: false", text)
         self.assertIn(
-            "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+            "actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e",
             text,
         )
+        self.assertIn("client-id:", text)
+        self.assertNotRegex(text, r"(?m)^\s+app-id:")
         self.assertIn("chore/auto-sync-algorithms-", text)
         self.assertIn("gh pr create", text)
+        self.assertIn("not permitted to create or approve pull requests", text)
         self.assertNotRegex(text, r"if:.*secrets\.")
         self.assertNotIn("secrets: inherit", text)
 
