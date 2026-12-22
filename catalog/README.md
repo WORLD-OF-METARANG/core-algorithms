@@ -1,6 +1,6 @@
 # WORLD-OF-METARANG — Master Algorithms Catalog (کاتالوگ جامع الگوریتم‌های سازمان)
 
-> **Generated (UTC):** `2026-12-22T05:41:45Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `65` · **Invariant-Locked:** `45`
+> **Generated (UTC):** `2026-12-22T09:31:59Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `65` · **Invariant-Locked:** `45`
 > **Dynamic Registry Source:** Resolved dynamically from [`WORLD-OF-METARANG/task-hub/schema/repo-registry.json`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/schema/repo-registry.json).
 
 | Category | عنوان فارسی | Count | Dossier |
@@ -14,5 +14,5 @@
 | `ai-graph-and-observability` — AST Code Graph, 10-Layer Forensics, AI NPC & GEO Observability | گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری | `10` | [`catalog/ai-graph-and-observability/README.md`](./ai-graph-and-observability/README.md) |
 
 ## Test Coverage Audit
-- **Covered:** `40` · **Partial:** `16` · **Uncovered:** `9`
+- **Covered:** `43` · **Partial:** `13` · **Uncovered:** `9`
 - **Uncovered Flagged Algorithms:** `ALG-DAO-01`, `ALG-DAO-02`, `ALG-TOK-03`, `ALG-XP-08`, `ALG-GIS-01`, `ALG-GIS-02`, `ALG-GIS-03`, `ALG-GIS-04`, `ALG-GIS-09`

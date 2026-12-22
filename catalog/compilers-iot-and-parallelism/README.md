@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>کامپایلر MFL، فریم‌بندی اینترنت اشیا و زمان‌بندی موازی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T05:41:45Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-22T09:31:59Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -15,7 +15,7 @@
 | **`ALG-MFL-07`** | Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine<br/>بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256 | [`i18n-engine/scripts/sync-i18n-keys.mjs#L19-L21`](https://github.com/WORLD-OF-METARANG/i18n-engine/blob/main/scripts/sync-i18n-keys.mjs#L19-L21) | `JavaScript` | `O(K * L)` / `O(K * L)` | 🔒 Locked | 🟡 partial | `60d66e21fd54accb` |
 | **`ALG-MFL-08`** | Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator<br/>اعتبارسنج هم‌ترازی قراردادهای Protobuf، OpenAPI، ABI و i18n | [`shared-contracts/scripts/validate_contracts.py#L100-L107`](https://github.com/WORLD-OF-METARANG/shared-contracts/blob/main/scripts/validate_contracts.py#L100-L107) | `Python` | `O(C)` / `O(C)` | 🔒 Locked | ✅ covered | `95b16c662d0b815c` |
 | **`ALG-MFL-09`** | Shared-SDK Contract Codegen & Parity Synchronizer<br/>همگام‌ساز قراردادهای مشترک در پکیج shared-sdk | [`shared-sdk/scripts/sync-contracts.mjs#L1-L77`](https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L1-L77) | `JavaScript` | `O(C)` / `O(C)` | 🔒 Locked | 🟡 partial | `16b6a06d6147b43e` |
-| **`ALG-MFL-10`** | CI Cross-Repo Contract Diff & Consumer Impact Analyzer<br/>تحلیلگر تفاوت قراردادهای میان‌مخزنی در CI | [`ci-actions/scripts/cross_repo_contract_arbiter.py#L374-L522`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/cross_repo_contract_arbiter.py#L374-L522) | `Python` | `O(F * C)` / `O(C)` | 🔒 Locked | 🟡 partial | `e433b883d8dfc254` |
+| **`ALG-MFL-10`** | CI Cross-Repo Contract Diff & Consumer Impact Analyzer<br/>تحلیلگر تفاوت قراردادهای میان‌مخزنی در CI | [`ci-actions/scripts/cross_repo_contract_arbiter.py#L374-L522`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/cross_repo_contract_arbiter.py#L374-L522) | `Python` | `O(F * C)` / `O(C)` | 🔒 Locked | ✅ covered | `e433b883d8dfc254` |
 
 ## Mathematical & Logical Invariants
 
@@ -78,5 +78,5 @@
 ### `ALG-MFL-10` — CI Cross-Repo Contract Diff & Consumer Impact Analyzer
 - **Source:** [`ci-actions/scripts/cross_repo_contract_arbiter.py#L374-L522`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/cross_repo_contract_arbiter.py#L374-L522) (`evaluate_consumer_arbiters`)
 - **SHA-256 AST Fingerprint:** `e433b883d8dfc2544438ac1b4a50aa5837721056a9f001f93449cb72f5d90d6b`
-- **Test Coverage:** `partial` (`tests/test_infra08_readiness_signoff.py`, `tests/test_stage1_th04_and_consumer_arbiter.py`, `tests/test_validate_mfl_bundle.py`)
+- **Test Coverage:** `covered` (`tests/test_constitution_arbiter_parity.py`)
 - **Invariant:** Detects breaking REST/DTO/Proto/ABI/Header removals and maps them to affected downstream consumer repos.

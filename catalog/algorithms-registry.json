@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T05:41:45Z",
+  "generated_at_utc": "2026-12-22T09:31:59Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -95,8 +95,8 @@
     "total_covered_repositories": 41,
     "total_algorithms": 65,
     "invariant_locked_count": 45,
-    "covered_test_count": 40,
-    "partial_test_count": 16,
+    "covered_test_count": 43,
+    "partial_test_count": 13,
     "uncovered_test_count": 9,
     "uncovered_algo_ids": [
       "ALG-DAO-01",
@@ -180,7 +180,7 @@
       "sha256_ast_fingerprint": "c7c03d17f8d5f9061736ede77bea6e9ff357bd6784e399045ecb7a5599c943cb",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-02",
@@ -204,7 +204,7 @@
       "sha256_ast_fingerprint": "7a100d9e279c087cdba49d84e4eb8dfe69d1532f9698e1b0a2d10c987dc5e888",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-03",
@@ -232,7 +232,7 @@
         "test/HadETasarEngine.CoreAndPlugins.test.js",
         "test/PSDToken.test.js"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-04",
@@ -242,9 +242,9 @@
       "source_repo": "task-hub",
       "file_path": "worker/src/arbitration-council.js",
       "symbol_name": "resolveTh04PriorityLease",
-      "start_line": 238,
-      "end_line": 334,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L238-L334",
+      "start_line": 506,
+      "end_line": 604,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L506-L604",
       "language": "JavaScript",
       "invariants": [
         "Exactly one LEASE_HOLDER per overlapping file group; zero symmetric TH-04 deadlocks.",
@@ -253,15 +253,16 @@
       "time_complexity": "O(P * F)",
       "space_complexity": "O(P + F)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "97b2f00becc94aed9a58955174cbfdb66b93843d07b109de066d297480deff42",
+      "sha256_ast_fingerprint": "e13f94b282275cee4f2eba88437f5ff51313ab0102784adea98c65e924adee78",
       "test_coverage_status": "covered",
       "test_files": [
+        "tests/test_constitution_arbiter_parity.py",
+        "worker/test/ae-mod-arbitration.test.mjs",
         "worker/test/arbitration-chronological-bilingual.test.mjs",
         "worker/test/media-dedup-and-regression-guard.test.mjs",
-        "worker/test/stage1-th04-and-consumer-arbiter.test.mjs",
-        "worker/tests/arbitration-and-media-fix.test.mjs"
+        "worker/test/stage1-th04-and-consumer-arbiter.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-05",
@@ -283,13 +284,11 @@
       "space_complexity": "O(C)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "e621e3e510f2d5f6be671c9285bbea49f0d4202a319f2f99eb744a91dc659e68",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_accountability_appeals.py",
-        "tests/test_accountability_ledger.py",
-        "tests/test_audit_webhook_client.py"
+        "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-06",
@@ -299,9 +298,9 @@
       "source_repo": "ci-actions",
       "file_path": "scripts/arbitration_quorum_gate.py",
       "symbol_name": "evaluate_arbitration_quorum",
-      "start_line": 300,
-      "end_line": 548,
-      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L300-L548",
+      "start_line": 506,
+      "end_line": 755,
+      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L506-L755",
       "language": "Python",
       "invariants": [
         "Enforces 100% rule parity with task-hub Worker arbitration-council.js.",
@@ -310,13 +309,16 @@
       "time_complexity": "O(P * F)",
       "space_complexity": "O(P + F)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "a3561aecd1a8fd93ecfde4eaaf9308da852b1389ffbf24427688e274395f9c77",
+      "sha256_ast_fingerprint": "4d16856f2c8a0389dbc00fb8deb331ef4cb21aa98c1bac3a72fa7ceb5ed43452",
       "test_coverage_status": "covered",
       "test_files": [
+        "tests/test_ae_mod_rules.py",
+        "tests/test_auth_contract_gate.py",
+        "tests/test_constitution_arbiter_parity.py",
         "tests/test_stage1_th04_and_consumer_arbiter.py",
         "tests/test_workflows_and_actions.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-DAO-07",
@@ -341,7 +343,7 @@
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-01",
@@ -367,7 +369,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-02",
@@ -393,7 +395,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-03",
@@ -417,7 +419,7 @@
       "sha256_ast_fingerprint": "2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-04",
@@ -444,7 +446,7 @@
         "test/testuniswap-pool.fork.test.js",
         "testuniswap-pool.fork.test.js"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-05",
@@ -471,7 +473,7 @@
         "The Aryana Island/lib/forge-std/test/Config.t.sol",
         "The Aryana Island/lib/forge-std/test/LibVariable.t.sol"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-06",
@@ -498,7 +500,7 @@
         "tests/features-service/internal/service/feature_service_my_features_test.go",
         "tests/features-service/internal/service/map_pricing_feature_sqlmock_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-07",
@@ -523,7 +525,7 @@
       "test_files": [
         "tests/commercial-service/internal/service/income_spending_calculator_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-08",
@@ -550,7 +552,7 @@
         "tests/Unit/FinalCoverageGapsTest.php",
         "tests/Unit/Services/CheckoutServiceTest.php"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-09",
@@ -577,7 +579,7 @@
         "e2e/auth.spec.ts",
         "e2e/cart.spec.ts"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-TOK-10",
@@ -602,7 +604,7 @@
       "test_files": [
         "tests/abi-pipeline.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-01",
@@ -632,7 +634,7 @@
         "tests/test_mr_gov_ops_harden_01.py",
         "tests/test_mr_resume_pilot_01.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-02",
@@ -658,7 +660,7 @@
       "test_files": [
         "worker/tests/self-remediation.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-03",
@@ -684,7 +686,7 @@
         "tests/test_accountability_appeals.py",
         "worker/test/accountability-appeals.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-04",
@@ -710,7 +712,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-05",
@@ -737,7 +739,7 @@
         "tests/Feature/Author/AuthorQuestionsTest.php",
         "tests/Unit/Controllers/ControllerCoverageEdgeTest.php"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-06",
@@ -766,7 +768,7 @@
         "tests/auth-service/internal/handler/http_server_live_routes_test.go",
         "tests/auth-service/internal/handler/local_clients_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-07",
@@ -795,7 +797,7 @@
         "tests/dynasty-service/internal/repository/dynasty_repository_test.go",
         "tests/dynasty-service/internal/service/dynasty_service_gaps_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-XP-08",
@@ -818,7 +820,7 @@
       "sha256_ast_fingerprint": "d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-01",
@@ -845,7 +847,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-02",
@@ -871,7 +873,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-03",
@@ -897,7 +899,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-04",
@@ -922,7 +924,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-05",
@@ -948,7 +950,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-06",
@@ -973,7 +975,7 @@
       "test_files": [
         "tests/test_mfl_cascade_and_repo041.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-07",
@@ -999,7 +1001,7 @@
         "tests/i18n-parity.test.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-08",
@@ -1025,7 +1027,7 @@
         "tests/test_contracts_gate.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-09",
@@ -1051,7 +1053,7 @@
         "tests/sdk.test.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-MFL-10",
@@ -1072,13 +1074,11 @@
       "space_complexity": "O(C)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "e433b883d8dfc2544438ac1b4a50aa5837721056a9f001f93449cb72f5d90d6b",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_infra08_readiness_signoff.py",
-        "tests/test_stage1_th04_and_consumer_arbiter.py",
-        "tests/test_validate_mfl_bundle.py"
+        "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-01",
@@ -1101,7 +1101,7 @@
       "sha256_ast_fingerprint": "41eef5f24a3223eedd5e194a6bca4d1c8fb1ae966d56293010e15d8f08727b89",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-02",
@@ -1124,7 +1124,7 @@
       "sha256_ast_fingerprint": "88d4c5dfc5943f396a149603aa58d675f1a71798c920d6243851ac61193d1407",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-03",
@@ -1147,7 +1147,7 @@
       "sha256_ast_fingerprint": "9d092fa75f9f401dcdbafc33aba82c8e5ea419335b244411135026aca7ba311e",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-04",
@@ -1170,7 +1170,7 @@
       "sha256_ast_fingerprint": "f7138c95979bf73d59996e2e4a7847e9cd3c31ca61a2caf52e94d5db6459f2a8",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-05",
@@ -1197,7 +1197,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-06",
@@ -1224,7 +1224,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-07",
@@ -1251,7 +1251,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-08",
@@ -1278,7 +1278,7 @@
         "server/src/realTime/test/realtimeLoginConnectHold.js",
         "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-GIS-09",
@@ -1301,7 +1301,7 @@
       "sha256_ast_fingerprint": "3a55113464e574c7a5a2ca2830faed524ee83d85bdf2fb3de9a906affaa9c169",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-01",
@@ -1327,7 +1327,7 @@
       "test_files": [
         "src/lib/webhook/security-remediation.test.ts"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-02",
@@ -1356,7 +1356,7 @@
         "internal/infrastructure/mysql/import_test.go",
         "internal/infrastructure/mysql/import_timezone_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-03",
@@ -1382,7 +1382,7 @@
         "internal/infrastructure/security/jwt_test.go",
         "internal/infrastructure/security/passport_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-04",
@@ -1407,7 +1407,7 @@
       "test_files": [
         "tests/test_http3_security_policy.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-05",
@@ -1433,9 +1433,10 @@
       "test_files": [
         "tests/cf-loader.mjs",
         "tests/forensic-links.test.mjs",
-        "tests/router.test.mjs"
+        "tests/router.test.mjs",
+        "tests/sheets-health.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T05:41:45Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-06",
@@ -1456,16 +1457,16 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(C)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "4fe3b4f93708a08cb35bb17263e02f37f6fa38eb06a17175698049e8b16de8ad",
+      "sha256_ast_fingerprint": "5f28489033ea4aca43f1ee2b9563977443f79c45f8b603ed710b500a2c91b6d2",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_audit_webhook_client.py",
         "tests/test_forensic_4wave_dispatcher.py",
+        "tests/test_full_main_ancestry_contributors.py",
         "tests/test_mfl_blame_calibration.py",
-        "tests/test_mr_gov_dynamic_n_01.py",
-        "tests/test_stage1_dossier_links_and_backfill.py"
+        "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-07",
@@ -1494,7 +1495,7 @@
         "services/websocket-gateway/cmd/server/routes_test.go",
         "shared/pkg/auth/account_security_middleware_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-08",
@@ -1521,7 +1522,7 @@
         "tests/test_polyrepo_mcp.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-09",
@@ -1546,7 +1547,7 @@
       "test_files": [
         "tests/login-validation.spec.ts"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-10",
@@ -1574,7 +1575,7 @@
         "tests/Feature/ContentWebhooks/TranslationWebhookTest.php",
         "tests/Support/webhook-process.php"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-SEC-11",
@@ -1599,7 +1600,7 @@
       "test_files": [
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-01",
@@ -1624,7 +1625,7 @@
       "test_files": [
         "indexer/internal/linker/pipeline_test.go"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-02",
@@ -1649,7 +1650,7 @@
       "test_files": [
         "gateway/tests/topologyFederation.test.ts"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-03",
@@ -1676,7 +1677,7 @@
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-04",
@@ -1701,7 +1702,7 @@
       "test_files": [
         "tests/test_dynamic_n_and_metrics.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-05",
@@ -1726,7 +1727,7 @@
       "test_files": [
         "tests/test_dossier_url_index.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-06",
@@ -1751,7 +1752,7 @@
       "test_files": [
         "tests/test_service_health.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-07",
@@ -1776,7 +1777,7 @@
       "test_files": [
         "tests/media-seo-geo.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-08",
@@ -1799,9 +1800,10 @@
       "sha256_ast_fingerprint": "df0f61fc26a9e5437815971706cf62b773b148c0d24fc9e7f1cc594370f5bacc",
       "test_coverage_status": "partial",
       "test_files": [
+        "tests/test_bootloader_templates.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-09",
@@ -1812,8 +1814,8 @@
       "file_path": "scripts/render_constitution_digest.py",
       "symbol_name": "render_digest",
       "start_line": 22,
-      "end_line": 98,
-      "permalink": "https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L98",
+      "end_line": 100,
+      "permalink": "https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L100",
       "language": "Python",
       "invariants": [
         "Renders CONSTITUTION.md deterministically from governance-constitution.json with canonical SHA-256 verification."
@@ -1821,12 +1823,12 @@
       "time_complexity": "O(L + R)",
       "space_complexity": "O(L + R)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "721b82e8461cac210c0bc092b8b2cee9edde7148d423f98f5c99d9646cb97624",
+      "sha256_ast_fingerprint": "643291e616c691e04710ccb20c252b6134f762ddd6c64312930047aeca1ee8a2",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     },
     {
       "algo_id": "ALG-AI-10",
@@ -1848,11 +1850,11 @@
       "space_complexity": "O(A)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "e43ab3ba02f7de0da0952776a4bc6784f23eab0eb15c771afbb2a2748a0e7636",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_workflow_ci.py"
+        "tests/test_algorithms_registry.py"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T09:31:59Z"
     }
   ]
 }
