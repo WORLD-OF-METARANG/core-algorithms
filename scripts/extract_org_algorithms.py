@@ -523,17 +523,59 @@ def write_catalog_artifacts(registry: dict[str, Any]) -> None:
         )
 
 
-def main() -> int:
+def verify_registry_live(registry: dict[str, Any], org_root: Path) -> list[str]:
+    """Verify live file existence, declared symbol presence in [start_line..end_line], and AST SHA-256 parity."""
+    errors: list[str] = []
+    for entry in registry.get("algorithms", []):
+        algo_id = str(entry.get("algo_id") or "?")
+        repo = str(entry.get("source_repo") or "")
+        rel_path = str(entry.get("file_path") or "")
+        symbol_name = str(entry.get("symbol_name") or "").strip()
+        start_line = int(entry.get("start_line") or 0)
+        end_line = int(entry.get("end_line") or 0)
+        expected_fp = str(entry.get("sha256_ast_fingerprint") or "")
+
+        target_file = org_root / repo / rel_path
+        if not target_file.is_file():
+            errors.append(f"{algo_id}: live source missing at {repo}/{rel_path}")
+            continue
+
+        source_text = target_file.read_text(encoding="utf-8", errors="ignore")
+        lines = source_text.splitlines()
+        if start_line < 1 or end_line < start_line or end_line > len(lines):
+            errors.append(
+                f"{algo_id}: line span L{start_line}-L{end_line} out of bounds for {repo}/{rel_path} ({len(lines)} lines)"
+            )
+            continue
+
+        slice_text = "\n".join(lines[start_line - 1 : end_line])
+        if symbol_name and symbol_name not in slice_text:
+            errors.append(
+                f"{algo_id}: symbol '{symbol_name}' not found inside {repo}/{rel_path}#L{start_line}-L{end_line}"
+            )
+            continue
+
+        live_fp = compute_ast_fingerprint(slice_text)
+        if live_fp != expected_fp:
+            errors.append(
+                f"{algo_id}: AST SHA-256 drift at {repo}/{rel_path}#L{start_line}-L{end_line} "
+                f"(expected {expected_fp[:12]}, live {live_fp[:12]})"
+            )
+    return errors
+
+
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Extract and sync WORLD-OF-METARANG algorithms across all active repos.")
-    parser.add_argument("--org-root", default=str(REPO_ROOT.parent), help="Parent directory containing cloned org repos")
+    parser.add_argument("--org-root", default=None, help="Parent directory containing cloned org repos (enables live AST check with --check)")
     parser.add_argument("--sync-repo", default="", help="Incrementally refresh a single repository's catalog entries")
     parser.add_argument("--changed-files", default="", help="Comma-separated changed file paths for single-repo sync")
     parser.add_argument("--remote", action="store_true", help="Fetch source files via GitHub API instead of local disk")
     parser.add_argument("--ref", default="main", help="Git ref when using --remote")
-    parser.add_argument("--check", action="store_true", help="Validate existing catalog/algorithms-registry.json against schema")
-    args = parser.parse_args()
+    parser.add_argument("--check", action="store_true", help="Validate existing catalog/algorithms-registry.json (and live AST parity if --org-root is passed)")
+    args = parser.parse_args(argv)
 
     schema_doc = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    effective_org_root = Path(args.org_root) if args.org_root else REPO_ROOT.parent
 
     if args.check:
         if not REGISTRY_PATH.is_file():
@@ -543,18 +585,22 @@ def main() -> int:
         errs: list[str] = []
         for entry in reg.get("algorithms", []):
             errs.extend(validate_entry(entry, schema_doc))
+        if args.org_root:
+            errs.extend(verify_registry_live(reg, Path(args.org_root)))
         if errs:
             for e in errs:
                 print(f"::error::{e}", file=sys.stderr)
             return 1
-        print(f"[ALGO-CHECK-OK] Validated {len(reg.get('algorithms', []))} algorithms across {reg['summary']['total_covered_repositories']} repositories.")
+        total = len(reg.get("algorithms", []))
+        mode = f"live AST & symbol verified ({total}/{total})" if args.org_root else "schema validated"
+        print(f"[ALGO-CHECK-OK] {mode}: {total} algorithms across {reg['summary']['total_covered_repositories']} repositories.")
         return 0
 
     if args.sync_repo:
         reg = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))
         changed = [f.strip() for f in args.changed_files.split(",") if f.strip()]
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GOVERNANCE_SYNC_TOKEN") or ""
-        org_root = Path(args.org_root)
+        org_root = effective_org_root
 
         def _fetcher(repo_slug: str, rel_path: str) -> str | None:
             if args.remote:
@@ -571,7 +617,7 @@ def main() -> int:
         print(json.dumps({"repo": args.sync_repo, "events": events, "total_algorithms": len(updated_reg["algorithms"])}, indent=2))
         return 0
 
-    registry = extract_all_local(Path(args.org_root))
+    registry = extract_all_local(effective_org_root)
     write_catalog_artifacts(registry)
     s = registry["summary"]
     print(

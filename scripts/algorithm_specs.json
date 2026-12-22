@@ -113,7 +113,7 @@
       "title_fa": "داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP",
       "source_repo": "task-hub",
       "file_path": "worker/src/cross-repo-consumer-arbiter.js",
-      "symbol_anchor": "evaluateConsumerContractArbiters",
+      "symbol_anchor": "evaluateCrossRepoConsumerArbiters",
       "language": "JavaScript",
       "invariants": [
         "Breaking upstream REST/DTO/Proto/ABI/Header deltas require backward adapter or green LOCKSTEP companion PRs.",
@@ -587,7 +587,7 @@
       "title_fa": "همگام‌ساز قراردادهای مشترک در پکیج shared-sdk",
       "source_repo": "shared-sdk",
       "file_path": "scripts/sync-contracts.mjs",
-      "symbol_anchor": "main",
+      "symbol_anchor": "abiIndexFp",
       "language": "JavaScript",
       "invariants": [
         "Synchronizes canonical ABIs, auth types, and i18n manifests into typed ESM subpaths without drift."
@@ -845,7 +845,7 @@
       "title_fa": "سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج",
       "source_repo": "task-hub",
       "file_path": "worker/src/index.js",
-      "symbol_anchor": "createSafeKv",
+      "symbol_anchor": "isRoutineIgnoredWebhook",
       "language": "JavaScript",
       "invariants": [
         "Guarantees 0 KV write operations for routine non-merging webhook deliveries.",
@@ -878,7 +878,7 @@
       "title_fa": "محدودکننده نرخ دوسطحی دروازه Edge MCP",
       "source_repo": "ai-mcp-server",
       "file_path": "src/middleware/rateLimit.ts",
-      "symbol_anchor": "enforceRateLimit",
+      "symbol_anchor": "evaluateEdgeRateLimit",
       "language": "TypeScript",
       "invariants": [
         "Separates public and internal_agent rate-limit buckets per caller identity."
@@ -894,7 +894,7 @@
       "title_fa": "اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO",
       "source_repo": "sso-web",
       "file_path": "src/features/auth/registration-validation.ts",
-      "symbol_anchor": "validate",
+      "symbol_anchor": "registrationErrors",
       "language": "TypeScript",
       "invariants": [
         "Enforces uniform client-side password entropy and identity formatting aligned with sso-core."
