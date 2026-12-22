@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T09:31:59Z",
+  "generated_at_utc": "2026-12-22T21:35:10Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -95,8 +95,8 @@
     "total_covered_repositories": 41,
     "total_algorithms": 65,
     "invariant_locked_count": 45,
-    "covered_test_count": 43,
-    "partial_test_count": 13,
+    "covered_test_count": 42,
+    "partial_test_count": 14,
     "uncovered_test_count": 9,
     "uncovered_algo_ids": [
       "ALG-DAO-01",
@@ -180,7 +180,7 @@
       "sha256_ast_fingerprint": "c7c03d17f8d5f9061736ede77bea6e9ff357bd6784e399045ecb7a5599c943cb",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-02",
@@ -204,7 +204,7 @@
       "sha256_ast_fingerprint": "7a100d9e279c087cdba49d84e4eb8dfe69d1532f9698e1b0a2d10c987dc5e888",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-03",
@@ -232,7 +232,7 @@
         "test/HadETasarEngine.CoreAndPlugins.test.js",
         "test/PSDToken.test.js"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-04",
@@ -242,9 +242,9 @@
       "source_repo": "task-hub",
       "file_path": "worker/src/arbitration-council.js",
       "symbol_name": "resolveTh04PriorityLease",
-      "start_line": 506,
-      "end_line": 604,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L506-L604",
+      "start_line": 744,
+      "end_line": 862,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L744-L862",
       "language": "JavaScript",
       "invariants": [
         "Exactly one LEASE_HOLDER per overlapping file group; zero symmetric TH-04 deadlocks.",
@@ -253,7 +253,7 @@
       "time_complexity": "O(P * F)",
       "space_complexity": "O(P + F)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "e13f94b282275cee4f2eba88437f5ff51313ab0102784adea98c65e924adee78",
+      "sha256_ast_fingerprint": "fb6dc752a0ec2805c4e97ea13bb0cfb838eb9460db70f4e37305ba62ec850e96",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_constitution_arbiter_parity.py",
@@ -262,7 +262,7 @@
         "worker/test/media-dedup-and-regression-guard.test.mjs",
         "worker/test/stage1-th04-and-consumer-arbiter.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-05",
@@ -271,10 +271,10 @@
       "title_fa": "داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP",
       "source_repo": "task-hub",
       "file_path": "worker/src/cross-repo-consumer-arbiter.js",
-      "symbol_name": "evaluateConsumerContractArbiters",
-      "start_line": 1,
-      "end_line": 80,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/cross-repo-consumer-arbiter.js#L1-L80",
+      "symbol_name": "evaluateCrossRepoConsumerArbiters",
+      "start_line": 316,
+      "end_line": 468,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/cross-repo-consumer-arbiter.js#L316-L468",
       "language": "JavaScript",
       "invariants": [
         "Breaking upstream REST/DTO/Proto/ABI/Header deltas require backward adapter or green LOCKSTEP companion PRs.",
@@ -283,12 +283,12 @@
       "time_complexity": "O(F * C)",
       "space_complexity": "O(C)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "e621e3e510f2d5f6be671c9285bbea49f0d4202a319f2f99eb744a91dc659e68",
+      "sha256_ast_fingerprint": "ee1646f13ad72dd7083b753a7fc77d22ca7d05214b08ba85d984df55809f6634",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-06",
@@ -298,9 +298,9 @@
       "source_repo": "ci-actions",
       "file_path": "scripts/arbitration_quorum_gate.py",
       "symbol_name": "evaluate_arbitration_quorum",
-      "start_line": 506,
-      "end_line": 755,
-      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L506-L755",
+      "start_line": 703,
+      "end_line": 952,
+      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L703-L952",
       "language": "Python",
       "invariants": [
         "Enforces 100% rule parity with task-hub Worker arbitration-council.js.",
@@ -309,16 +309,16 @@
       "time_complexity": "O(P * F)",
       "space_complexity": "O(P + F)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "4d16856f2c8a0389dbc00fb8deb331ef4cb21aa98c1bac3a72fa7ceb5ed43452",
+      "sha256_ast_fingerprint": "e44481055c0bcde935e40749e03783b9c8b16c532e2aed565c2be5d658bc7252",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_ae_mod_rules.py",
         "tests/test_auth_contract_gate.py",
         "tests/test_constitution_arbiter_parity.py",
         "tests/test_stage1_th04_and_consumer_arbiter.py",
-        "tests/test_workflows_and_actions.py"
+        "tests/test_step4c_control_plane.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-DAO-07",
@@ -328,9 +328,9 @@
       "source_repo": ".github",
       "file_path": "scripts/configure_repo_standards.py",
       "symbol_name": "configure_one",
-      "start_line": 39,
-      "end_line": 127,
-      "permalink": "https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L39-L127",
+      "start_line": 150,
+      "end_line": 210,
+      "permalink": "https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L150-L210",
       "language": "Python",
       "invariants": [
         "Applies uniform required status checks and branch protection across organization repositories."
@@ -338,12 +338,12 @@
       "time_complexity": "O(R)",
       "space_complexity": "O(R)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "58091a5971d3cb59dd4baac9d89d4236825dfd4855a9a179ef9051a21167a4b7",
+      "sha256_ast_fingerprint": "483b70b93709d680017907d8a29bb340ae152e92495a936b9fc864aca9dd9bdf",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-01",
@@ -369,7 +369,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-02",
@@ -395,7 +395,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-03",
@@ -419,7 +419,7 @@
       "sha256_ast_fingerprint": "2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-04",
@@ -446,7 +446,7 @@
         "test/testuniswap-pool.fork.test.js",
         "testuniswap-pool.fork.test.js"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-05",
@@ -473,7 +473,7 @@
         "The Aryana Island/lib/forge-std/test/Config.t.sol",
         "The Aryana Island/lib/forge-std/test/LibVariable.t.sol"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-06",
@@ -500,7 +500,7 @@
         "tests/features-service/internal/service/feature_service_my_features_test.go",
         "tests/features-service/internal/service/map_pricing_feature_sqlmock_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-07",
@@ -525,7 +525,7 @@
       "test_files": [
         "tests/commercial-service/internal/service/income_spending_calculator_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-08",
@@ -552,7 +552,7 @@
         "tests/Unit/FinalCoverageGapsTest.php",
         "tests/Unit/Services/CheckoutServiceTest.php"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-09",
@@ -579,7 +579,7 @@
         "e2e/auth.spec.ts",
         "e2e/cart.spec.ts"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-TOK-10",
@@ -604,7 +604,7 @@
       "test_files": [
         "tests/abi-pipeline.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-01",
@@ -629,12 +629,12 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_accountability_appeals.py",
+        "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_deep_historical_tasks_41repos.py",
         "tests/test_mr_gov_dynamic_n_01.py",
-        "tests/test_mr_gov_ops_harden_01.py",
-        "tests/test_mr_resume_pilot_01.py"
+        "tests/test_mr_gov_ops_harden_01.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-02",
@@ -660,7 +660,7 @@
       "test_files": [
         "worker/tests/self-remediation.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-03",
@@ -686,7 +686,7 @@
         "tests/test_accountability_appeals.py",
         "worker/test/accountability-appeals.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-04",
@@ -696,9 +696,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/mfl_parallel_engine.py",
       "symbol_name": "repeat_multiplier",
-      "start_line": 109,
-      "end_line": 116,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L109-L116",
+      "start_line": 117,
+      "end_line": 124,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L117-L124",
       "language": "Python",
       "invariants": [
         "Escalates repeated defect penalties strictly monotonically along [1.0, 1.5, 2.25, 3.5] capped at 3.5x."
@@ -712,7 +712,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-05",
@@ -739,7 +739,7 @@
         "tests/Feature/Author/AuthorQuestionsTest.php",
         "tests/Unit/Controllers/ControllerCoverageEdgeTest.php"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-06",
@@ -768,7 +768,7 @@
         "tests/auth-service/internal/handler/http_server_live_routes_test.go",
         "tests/auth-service/internal/handler/local_clients_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-07",
@@ -797,7 +797,7 @@
         "tests/dynasty-service/internal/repository/dynasty_repository_test.go",
         "tests/dynasty-service/internal/service/dynasty_service_gaps_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-XP-08",
@@ -820,7 +820,7 @@
       "sha256_ast_fingerprint": "d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-01",
@@ -847,7 +847,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-02",
@@ -873,7 +873,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-03",
@@ -899,7 +899,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-04",
@@ -924,7 +924,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-05",
@@ -934,9 +934,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/mfl_parallel_engine.py",
       "symbol_name": "classify_tech_cluster",
-      "start_line": 86,
-      "end_line": 106,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L86-L106",
+      "start_line": 94,
+      "end_line": 114,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L94-L114",
       "language": "Python",
       "invariants": [
         "Balances parallel task throughput using technology-cluster weights w_k and effective concurrency factor R_eff."
@@ -944,13 +944,13 @@
       "time_complexity": "O(R log R)",
       "space_complexity": "O(R)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "0202e46765a60fed674f76bef3b6864ced03371e0a625098c79aef31e6ec4773",
+      "sha256_ast_fingerprint": "61acbc5de705bd94d43b9b553a151f0d24508c4b3a879d0b06efbbad65ef7c05",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-06",
@@ -975,7 +975,7 @@
       "test_files": [
         "tests/test_mfl_cascade_and_repo041.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-07",
@@ -1001,7 +1001,7 @@
         "tests/i18n-parity.test.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-08",
@@ -1027,7 +1027,7 @@
         "tests/test_contracts_gate.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-09",
@@ -1036,10 +1036,10 @@
       "title_fa": "همگام‌ساز قراردادهای مشترک در پکیج shared-sdk",
       "source_repo": "shared-sdk",
       "file_path": "scripts/sync-contracts.mjs",
-      "symbol_name": "main",
-      "start_line": 1,
-      "end_line": 77,
-      "permalink": "https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L1-L77",
+      "symbol_name": "abiIndexFp",
+      "start_line": 7,
+      "end_line": 19,
+      "permalink": "https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L7-L19",
       "language": "JavaScript",
       "invariants": [
         "Synchronizes canonical ABIs, auth types, and i18n manifests into typed ESM subpaths without drift."
@@ -1047,13 +1047,13 @@
       "time_complexity": "O(C)",
       "space_complexity": "O(C)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "16b6a06d6147b43ee7acbc997f3597b8372c5b2fc9540cfe741289b1fa398c14",
+      "sha256_ast_fingerprint": "6fa75fe7899449a137e1b9fd0d4227d6fad106a15bd0d6c008a731e3c006cf3b",
       "test_coverage_status": "partial",
       "test_files": [
         "tests/sdk.test.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-MFL-10",
@@ -1078,7 +1078,7 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-01",
@@ -1101,7 +1101,7 @@
       "sha256_ast_fingerprint": "41eef5f24a3223eedd5e194a6bca4d1c8fb1ae966d56293010e15d8f08727b89",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-02",
@@ -1124,7 +1124,7 @@
       "sha256_ast_fingerprint": "88d4c5dfc5943f396a149603aa58d675f1a71798c920d6243851ac61193d1407",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-03",
@@ -1147,7 +1147,7 @@
       "sha256_ast_fingerprint": "9d092fa75f9f401dcdbafc33aba82c8e5ea419335b244411135026aca7ba311e",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-04",
@@ -1170,7 +1170,7 @@
       "sha256_ast_fingerprint": "f7138c95979bf73d59996e2e4a7847e9cd3c31ca61a2caf52e94d5db6459f2a8",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-05",
@@ -1197,7 +1197,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-06",
@@ -1224,7 +1224,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-07",
@@ -1251,7 +1251,7 @@
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-08",
@@ -1278,7 +1278,7 @@
         "server/src/realTime/test/realtimeLoginConnectHold.js",
         "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-GIS-09",
@@ -1301,7 +1301,7 @@
       "sha256_ast_fingerprint": "3a55113464e574c7a5a2ca2830faed524ee83d85bdf2fb3de9a906affaa9c169",
       "test_coverage_status": "uncovered",
       "test_files": [],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-01",
@@ -1327,7 +1327,7 @@
       "test_files": [
         "src/lib/webhook/security-remediation.test.ts"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-02",
@@ -1356,7 +1356,7 @@
         "internal/infrastructure/mysql/import_test.go",
         "internal/infrastructure/mysql/import_timezone_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-03",
@@ -1382,7 +1382,7 @@
         "internal/infrastructure/security/jwt_test.go",
         "internal/infrastructure/security/passport_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-04",
@@ -1407,7 +1407,7 @@
       "test_files": [
         "tests/test_http3_security_policy.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-05",
@@ -1436,7 +1436,7 @@
         "tests/router.test.mjs",
         "tests/sheets-health.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-06",
@@ -1445,10 +1445,10 @@
       "title_fa": "سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج",
       "source_repo": "task-hub",
       "file_path": "worker/src/index.js",
-      "symbol_name": "createSafeKv",
-      "start_line": 1,
-      "end_line": 80,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L1-L80",
+      "symbol_name": "isRoutineIgnoredWebhook",
+      "start_line": 359,
+      "end_line": 372,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L359-L372",
       "language": "JavaScript",
       "invariants": [
         "Guarantees 0 KV write operations for routine non-merging webhook deliveries.",
@@ -1457,7 +1457,7 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(C)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "5f28489033ea4aca43f1ee2b9563977443f79c45f8b603ed710b500a2c91b6d2",
+      "sha256_ast_fingerprint": "bd0ba833ef15ad8862839fa73b515c51b1b7d898f576dfd5ef2c1fa6c01b5350",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_audit_webhook_client.py",
@@ -1466,7 +1466,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-07",
@@ -1495,7 +1495,7 @@
         "services/websocket-gateway/cmd/server/routes_test.go",
         "shared/pkg/auth/account_security_middleware_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-08",
@@ -1504,10 +1504,10 @@
       "title_fa": "محدودکننده نرخ دوسطحی دروازه Edge MCP",
       "source_repo": "ai-mcp-server",
       "file_path": "src/middleware/rateLimit.ts",
-      "symbol_name": "enforceRateLimit",
-      "start_line": 1,
+      "symbol_name": "evaluateEdgeRateLimit",
+      "start_line": 9,
       "end_line": 39,
-      "permalink": "https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L1-L39",
+      "permalink": "https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L9-L39",
       "language": "TypeScript",
       "invariants": [
         "Separates public and internal_agent rate-limit buckets per caller identity."
@@ -1515,14 +1515,14 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(1)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "93b3126910d59cfe9a9c28e999e219a366c6db085d5d7ff8ed1b8a3766dac238",
+      "sha256_ast_fingerprint": "b42c54f3342313cbd086acc71d429ede39f75302661cb35e85f9cb124ada6b18",
       "test_coverage_status": "partial",
       "test_files": [
         "tests/health.test.mjs",
         "tests/test_polyrepo_mcp.mjs",
         "tests/workflow-ci.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-09",
@@ -1531,10 +1531,10 @@
       "title_fa": "اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO",
       "source_repo": "sso-web",
       "file_path": "src/features/auth/registration-validation.ts",
-      "symbol_name": "validate",
-      "start_line": 1,
-      "end_line": 80,
-      "permalink": "https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L1-L80",
+      "symbol_name": "registrationErrors",
+      "start_line": 76,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L76-L96",
       "language": "TypeScript",
       "invariants": [
         "Enforces uniform client-side password entropy and identity formatting aligned with sso-core."
@@ -1542,12 +1542,14 @@
       "time_complexity": "O(L)",
       "space_complexity": "O(1)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "104cf3932b3bb16bbb372e0373f5897978de5cfd4e793d6236f170bbe94ab02d",
-      "test_coverage_status": "covered",
+      "sha256_ast_fingerprint": "081c2343061328e878b007d2355d4d5be502889055167eef87e36c9b5ec250d3",
+      "test_coverage_status": "partial",
       "test_files": [
-        "tests/login-validation.spec.ts"
+        "tests/account.spec.ts",
+        "tests/global-setup.ts",
+        "tests/guest-entry.spec.ts"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-10",
@@ -1575,7 +1577,7 @@
         "tests/Feature/ContentWebhooks/TranslationWebhookTest.php",
         "tests/Support/webhook-process.php"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-SEC-11",
@@ -1600,7 +1602,7 @@
       "test_files": [
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-01",
@@ -1625,7 +1627,7 @@
       "test_files": [
         "indexer/internal/linker/pipeline_test.go"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-02",
@@ -1650,7 +1652,7 @@
       "test_files": [
         "gateway/tests/topologyFederation.test.ts"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-03",
@@ -1660,9 +1662,9 @@
       "source_repo": "audit-engine",
       "file_path": "engine/ten_layer_auditor.py",
       "symbol_name": "audit_repo_10_layers",
-      "start_line": 72,
-      "end_line": 185,
-      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L72-L185",
+      "start_line": 89,
+      "end_line": 209,
+      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L209",
       "language": "Python",
       "invariants": [
         "Resolves active repositories dynamically from repo-registry.json and scores all 10 deterministic compliance layers."
@@ -1670,14 +1672,14 @@
       "time_complexity": "O(R * F)",
       "space_complexity": "O(R)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "d2d1b97f5b8d633dfee45a568cc61021b20396df2b9b9552e9cb8eee9744026e",
+      "sha256_ast_fingerprint": "909cf78f6d4e99e6dbebc6b5026407fe3961b30638641e9c2c70dbed93b0604a",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_audit_engine.py",
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-04",
@@ -1687,9 +1689,9 @@
       "source_repo": "audit-engine",
       "file_path": "engine/governance_metrics.py",
       "symbol_name": "compute_seven_governance_metrics",
-      "start_line": 88,
-      "end_line": 258,
-      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/governance_metrics.py#L88-L258",
+      "start_line": 79,
+      "end_line": 249,
+      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/governance_metrics.py#L79-L249",
       "language": "Python",
       "invariants": [
         "Computes all 7 normalized governance observability indices deterministically across every active repository."
@@ -1702,7 +1704,7 @@
       "test_files": [
         "tests/test_dynamic_n_and_metrics.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-05",
@@ -1727,7 +1729,7 @@
       "test_files": [
         "tests/test_dossier_url_index.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-06",
@@ -1752,7 +1754,7 @@
       "test_files": [
         "tests/test_service_health.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-07",
@@ -1777,7 +1779,7 @@
       "test_files": [
         "tests/media-seo-geo.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-08",
@@ -1787,9 +1789,9 @@
       "source_repo": "repo-topology",
       "file_path": "scripts/analyze_snapshots.py",
       "symbol_name": "extract_edges",
-      "start_line": 85,
-      "end_line": 131,
-      "permalink": "https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/scripts/analyze_snapshots.py#L85-L131",
+      "start_line": 96,
+      "end_line": 143,
+      "permalink": "https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/scripts/analyze_snapshots.py#L96-L143",
       "language": "Python",
       "invariants": [
         "Infers directed cross-repo dependency edges from snapshot manifests using deterministic hashes."
@@ -1797,13 +1799,13 @@
       "time_complexity": "O(R * D)",
       "space_complexity": "O(E)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "df0f61fc26a9e5437815971706cf62b773b148c0d24fc9e7f1cc594370f5bacc",
+      "sha256_ast_fingerprint": "e4b4d90606a11b5258b29636504ab6dc77966284dc1ee9d9ffcd5027be05e594",
       "test_coverage_status": "partial",
       "test_files": [
         "tests/test_bootloader_templates.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-09",
@@ -1828,7 +1830,7 @@
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     },
     {
       "algo_id": "ALG-AI-10",
@@ -1854,7 +1856,7 @@
       "test_files": [
         "tests/test_algorithms_registry.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T21:35:10Z"
     }
   ]
 }

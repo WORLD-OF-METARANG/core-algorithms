@@ -109,6 +109,65 @@ class TestCoreAlgorithmsRegistry(unittest.TestCase):
         self.assertIn("metarang_preflight.py", gemini_text)
         self.assertIn("metarang_get_live_governance_context", gemini_text)
 
+    def test_verify_registry_live_detects_missing_file_symbol_and_ast_drift(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            org = pathlib.Path(tmp)
+            src_file = org / "demo-repo" / "src" / "calc.py"
+            src_file.parent.mkdir(parents=True, exist_ok=True)
+            src_file.write_text(
+                "def alpha(x):\n"
+                "    return x + 1\n"
+                "\n"
+                "def compute_score(a, b):\n"
+                "    return (a * 2) + b\n",
+                encoding="utf-8",
+            )
+            start_line, end_line, sym = eoa.locate_symbol_span(src_file.read_text(encoding="utf-8"), "compute_score")
+            slice_text = "\n".join(src_file.read_text(encoding="utf-8").splitlines()[start_line - 1 : end_line])
+            fp = eoa.compute_ast_fingerprint(slice_text)
+
+            base_reg = {
+                "algorithms": [
+                    {
+                        "algo_id": "ALG-TEST-01",
+                        "source_repo": "demo-repo",
+                        "file_path": "src/calc.py",
+                        "symbol_name": sym,
+                        "start_line": start_line,
+                        "end_line": end_line,
+                        "sha256_ast_fingerprint": fp,
+                    }
+                ]
+            }
+            # 1. Exact live parity passes
+            self.assertEqual(eoa.verify_registry_live(base_reg, org), [])
+
+            # 2. Missing file fails
+            missing_reg = copy.deepcopy(base_reg)
+            missing_reg["algorithms"][0]["file_path"] = "src/does_not_exist.py"
+            errs_missing = eoa.verify_registry_live(missing_reg, org)
+            self.assertTrue(any("live source missing" in e for e in errs_missing))
+
+            # 3. Shifted/wrong symbol fails
+            bad_sym_reg = copy.deepcopy(base_reg)
+            bad_sym_reg["algorithms"][0]["symbol_name"] = "nonexistent_symbol"
+            errs_sym = eoa.verify_registry_live(bad_sym_reg, org)
+            self.assertTrue(any("not found inside" in e for e in errs_sym))
+
+            # 4. Modified AST fingerprint fails
+            src_file.write_text(
+                "def alpha(x):\n"
+                "    return x + 1\n"
+                "\n"
+                "def compute_score(a, b):\n"
+                "    return (a * 3) + b\n",
+                encoding="utf-8",
+            )
+            errs_fp = eoa.verify_registry_live(base_reg, org)
+            self.assertTrue(any("AST SHA-256 drift" in e for e in errs_fp))
+
 
 if __name__ == "__main__":
     unittest.main()
