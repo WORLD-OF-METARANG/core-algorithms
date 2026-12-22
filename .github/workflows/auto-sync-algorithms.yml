@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: auto-sync-algorithms-${{ github.ref }}
@@ -32,10 +33,32 @@ jobs:
     name: "Re-Extract Fingerprints, Permalinks & Dossiers"
     runs-on: ubuntu-latest
     steps:
+      - name: Detect Governance App Credentials
+        id: app-creds
+        env:
+          APP_ID: ${{ secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
+          APP_KEY: ${{ secrets.GOVERNANCE_APP_PRIVATE_KEY }}
+        run: |
+          if [ -n "${APP_ID:-}" ] && [ -n "${APP_KEY:-}" ]; then
+            echo "available=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Mint Short-Lived Governance App Token
+        id: app-token
+        if: steps.app-creds.outputs.available == 'true'
+        continue-on-error: true
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ secrets.GOVERNANCE_APP_ID || vars.GOVERNANCE_APP_ID }}
+          private-key: ${{ secrets.GOVERNANCE_APP_PRIVATE_KEY }}
+          owner: WORLD-OF-METARANG
+
       - name: Checkout core-algorithms
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          token: ${{ secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ steps.app-token.outputs.token || secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Setup Python 3.12
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
@@ -48,7 +71,7 @@ jobs:
       - name: Run Incremental Remote Algorithm Sync
         id: sync
         env:
-          GITHUB_TOKEN: ${{ secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
           DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
           DISPATCH_FILES: ${{ github.event.client_payload.changed_files_csv || inputs.changed_files }}
           DISPATCH_REF: ${{ github.event.client_payload.ref || inputs.ref || 'main' }}
@@ -71,16 +94,62 @@ jobs:
 
       - name: Commit & Push Updated Registry & Category Dossiers
         env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
           DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
           DISPATCH_SHA: ${{ github.event.client_payload.sha || 'main' }}
         run: |
           set -euo pipefail
-          if [ -n "$(git status --porcelain catalog/)" ]; then
-            git config user.name "metarang-governance[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add catalog/
-            git commit -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync] [skip ci]"
-            git push origin HEAD:main
-          else
+          if [ -z "$(git status --porcelain catalog/)" ]; then
             echo "No algorithm fingerprint or line-span drift detected for ${DISPATCH_REPO}."
+            exit 0
           fi
+
+          git config user.name "world-of-metarang-governance-app[bot]"
+          git config user.email "6097802+world-of-metarang-governance-app[bot]@users.noreply.github.com"
+          git add catalog/
+          git commit -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync] [skip ci]"
+
+          if git pull --rebase origin main && git push origin HEAD:main; then
+            echo "Successfully pushed algorithm registry sync directly to main."
+            exit 0
+          fi
+
+          echo "::warning::Direct push to protected main declined (GH006); opening automated governance-compliant PR."
+          git rebase --abort 2>/dev/null || true
+          SAFE_REPO="$(printf '%s' "${DISPATCH_REPO}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9._-]/-/g')"
+          PR_BRANCH="chore/auto-sync-algorithms-${SAFE_REPO}"
+          git checkout -B "${PR_BRANCH}"
+          git commit --amend -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync]"
+          git push --force origin "HEAD:${PR_BRANCH}"
+
+          PR_TITLE="chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers"
+          PR_BODY=$(cat <<EOF
+          <!-- METARANG-AUTO-SYNC {"repository": "${DISPATCH_REPO}", "sha": "${DISPATCH_SHA}"} -->
+          ## Automated Algorithm Registry Sync (\`GOV-ALGO-10\`)
+          - **Task-UID:** \`MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS\`
+          - **Citizen-ID:** \`HM-2000001\`
+          - **Refs:** WORLD-OF-METARANG/task-hub#145
+          - **Source Repository:** \`WORLD-OF-METARANG/${DISPATCH_REPO}\` (\`${DISPATCH_SHA}\`)
+
+          ### Verification
+          - \`python3 -B scripts/extract_org_algorithms.py --check\` passed.
+          - \`python3 -B -m pytest -v tests/\` passed.
+
+          ### Compliance
+          - [x] **DCO Sign-Off:** All commits include \`Signed-off-by\`.
+          - [x] **License Agreement:** Licensed under \`GNU AGPL-3.0-only\`.
+          EOF
+          )
+
+          EXISTING_PR="$(gh pr list --repo WORLD-OF-METARANG/core-algorithms --head "${PR_BRANCH}" --base main --state open --json number --jq '.[0].number // empty')"
+          if [ -n "${EXISTING_PR}" ]; then
+            echo "Updated existing automated sync PR #${EXISTING_PR} on branch ${PR_BRANCH}."
+          else
+            gh pr create \
+              --repo WORLD-OF-METARANG/core-algorithms \
+              --base main \
+              --head "${PR_BRANCH}" \
+              --title "${PR_TITLE}" \
+              --body "${PR_BODY}"
+          fi
+

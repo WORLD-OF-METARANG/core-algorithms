@@ -20,6 +20,23 @@ class TestMetarangCoreWorkflowInvariants(unittest.TestCase):
         self.assertIn("types: [opened, reopened]", text)
         self.assertEqual(text.count("${{ secrets.GEMINI_API_KEY }}"), 2)
 
+    def test_auto_sync_workflow_app_token_and_pr_fallback(self):
+        sync_wf = REPO_ROOT / ".github" / "workflows" / "auto-sync-algorithms.yml"
+        self.assertTrue(sync_wf.is_file(), f"Missing {sync_wf}")
+        raw = sync_wf.read_bytes()
+        self.assertNotIn(b"\r\n", raw, "CRLF line endings forbidden in auto-sync-algorithms.yml")
+        text = raw.decode("utf-8")
+        self.assertIn("pull-requests: write", text)
+        self.assertIn(
+            "actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+            text,
+        )
+        self.assertIn("chore/auto-sync-algorithms-", text)
+        self.assertIn("gh pr create", text)
+        self.assertNotRegex(text, r"if:.*secrets\.")
+        self.assertNotIn("secrets: inherit", text)
+
 
 if __name__ == "__main__":
     unittest.main()
+

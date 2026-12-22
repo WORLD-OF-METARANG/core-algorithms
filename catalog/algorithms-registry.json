@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-21T14:17:09Z",
+  "generated_at_utc": "2026-12-22T05:41:45Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -1417,9 +1417,9 @@
       "source_repo": "github-bale-router",
       "file_path": "worker.js",
       "symbol_name": "shouldSuppressDuplicateBaleMessage",
-      "start_line": 91,
-      "end_line": 113,
-      "permalink": "https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L91-L113",
+      "start_line": 208,
+      "end_line": 228,
+      "permalink": "https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228",
       "language": "JavaScript",
       "invariants": [
         "Suppresses duplicate Bale alerts within semantic deduplication window using SHA-256 semantic hashes.",
@@ -1428,14 +1428,14 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(K)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "4c1e2ae133bf3fec79cf0e9e7b3b572bca264956cea18d3ccad1fb17199b7bff",
+      "sha256_ast_fingerprint": "b512b7692365af7f8c68a5bafff7244e7eca680daa0bd6007da4e234f785e01d",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/cf-loader.mjs",
         "tests/forensic-links.test.mjs",
         "tests/router.test.mjs"
       ],
-      "verified_at_utc": "2026-12-21T14:17:09Z"
+      "verified_at_utc": "2026-12-22T05:41:45Z"
     },
     {
       "algo_id": "ALG-SEC-06",
