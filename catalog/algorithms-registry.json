@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T09:31:59Z",
+  "generated_at_utc": "2026-12-22T20:38:43Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -1787,9 +1787,9 @@
       "source_repo": "repo-topology",
       "file_path": "scripts/analyze_snapshots.py",
       "symbol_name": "extract_edges",
-      "start_line": 85,
-      "end_line": 131,
-      "permalink": "https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/scripts/analyze_snapshots.py#L85-L131",
+      "start_line": 96,
+      "end_line": 143,
+      "permalink": "https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/scripts/analyze_snapshots.py#L96-L143",
       "language": "Python",
       "invariants": [
         "Infers directed cross-repo dependency edges from snapshot manifests using deterministic hashes."
@@ -1797,13 +1797,13 @@
       "time_complexity": "O(R * D)",
       "space_complexity": "O(E)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "df0f61fc26a9e5437815971706cf62b773b148c0d24fc9e7f1cc594370f5bacc",
+      "sha256_ast_fingerprint": "e4b4d90606a11b5258b29636504ab6dc77966284dc1ee9d9ffcd5027be05e594",
       "test_coverage_status": "partial",
       "test_files": [
         "tests/test_bootloader_templates.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-22T09:31:59Z"
+      "verified_at_utc": "2026-12-22T20:38:43Z"
     },
     {
       "algo_id": "ALG-AI-09",
