@@ -128,7 +128,7 @@ jobs:
           ## Automated Algorithm Registry Sync (\`GOV-ALGO-10\`)
           - **Task-UID:** \`MR-PATH1-STEP4-41REPO-7LANG-README-GEMINI-AND-ABOUT-SYNC\`
           - **Citizen-ID:** \`HM-2000001\`
-          - **Refs:** WORLD-OF-METARANG/task-hub#154
+          - Refs WORLD-OF-METARANG/task-hub#154
           - **Source Repository:** \`WORLD-OF-METARANG/${DISPATCH_REPO}\` (\`${DISPATCH_SHA}\`)
 
           ### Verification
