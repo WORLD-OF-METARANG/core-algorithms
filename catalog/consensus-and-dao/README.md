@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>اجماع، دائوی حد تأثیر و شورای داوری چندگانه</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `7` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-23T15:59:56Z` · **Algorithms in Category:** `7` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -11,7 +11,7 @@
 | **`ALG-DAO-03`** | On-Chain Citizen Level Progression & SBT Reward Minting<br/>ارتقای سطح شهروندی روی زنجیره و صدور کلید سطح SBT | [`contracts-citizen-levels/ProductionLevelSystem.sol#L69-L79`](https://github.com/WORLD-OF-METARANG/contracts-citizen-levels/blob/main/ProductionLevelSystem.sol#L69-L79) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | 🟡 partial | `36ca40e0f8e5fcd2` |
 | **`ALG-DAO-04`** | 5-Vault Arbitration Council & TH-04 Deterministic Priority-Lease Ranking (Worker)<br/>شورای ۵ داور حاکمیتی و صف اولویت‌دار قطعی TH-04 در ورکر | [`task-hub/worker/src/arbitration-council.js#L744-L862`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L744-L862) | `JavaScript` | `O(P * F)` / `O(P + F)` | 🔒 Locked | ✅ covered | `fb6dc752a0ec2805` |
 | **`ALG-DAO-05`** | Cross-Repo Consumer Contract Arbiter & LOCKSTEP Parallel Merge Gate<br/>داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP | [`task-hub/worker/src/cross-repo-consumer-arbiter.js#L316-L468`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/cross-repo-consumer-arbiter.js#L316-L468) | `JavaScript` | `O(F * C)` / `O(C)` | 🔒 Locked | ✅ covered | `ee1646f13ad72dd7` |
-| **`ALG-DAO-06`** | CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator<br/>گیت داوری CI، اجاره اولویت‌دار TH-04 و ارزیاب CG-ALGO-01 | [`ci-actions/scripts/arbitration_quorum_gate.py#L703-L952`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L703-L952) | `Python` | `O(P * F)` / `O(P + F)` | 🔒 Locked | ✅ covered | `e44481055c0bcde9` |
+| **`ALG-DAO-06`** | CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator<br/>گیت داوری CI، اجاره اولویت‌دار TH-04 و ارزیاب CG-ALGO-01 | [`ci-actions/scripts/arbitration_quorum_gate.py#L752-L1001`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L752-L1001) | `Python` | `O(P * F)` / `O(P + F)` | 🔒 Locked | ✅ covered | `f5204af0c5fa0624` |
 | **`ALG-DAO-07`** | Organization-Wide Repository Standards & Branch Protection Reconciler<br/>تنظیم‌کننده استانداردهای مخازن و حفاظت شاخه در سطح سازمان | [`.github/scripts/configure_repo_standards.py#L150-L210`](https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L150-L210) | `Python` | `O(R)` / `O(R)` | 🔓 Tracked | ✅ covered | `483b70b93709d680` |
 
 ## Mathematical & Logical Invariants
@@ -52,8 +52,8 @@
 - **Invariant:** Idempotent [MR-SYNC-...] issue spawning per (upstream, consumer, PR).
 
 ### `ALG-DAO-06` — CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator
-- **Source:** [`ci-actions/scripts/arbitration_quorum_gate.py#L703-L952`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L703-L952) (`evaluate_arbitration_quorum`)
-- **SHA-256 AST Fingerprint:** `e44481055c0bcde935e40749e03783b9c8b16c532e2aed565c2be5d658bc7252`
+- **Source:** [`ci-actions/scripts/arbitration_quorum_gate.py#L752-L1001`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L752-L1001) (`evaluate_arbitration_quorum`)
+- **SHA-256 AST Fingerprint:** `f5204af0c5fa0624ca096b257d68ee31119ec26403f3236b24e7f74110a09337`
 - **Test Coverage:** `covered` (`tests/test_ae_mod_rules.py`, `tests/test_auth_contract_gate.py`, `tests/test_constitution_arbiter_parity.py`, `tests/test_stage1_th04_and_consumer_arbiter.py`, `tests/test_step4c_control_plane.py`)
 - **Invariant:** Enforces 100% rule parity with task-hub Worker arbitration-council.js.
 - **Invariant:** Vetoes uncovered invariant-locked algorithm edits under CG-ALGO-01.

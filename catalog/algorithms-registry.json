@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-23T15:59:56Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -298,9 +298,9 @@
       "source_repo": "ci-actions",
       "file_path": "scripts/arbitration_quorum_gate.py",
       "symbol_name": "evaluate_arbitration_quorum",
-      "start_line": 703,
-      "end_line": 952,
-      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L703-L952",
+      "start_line": 752,
+      "end_line": 1001,
+      "permalink": "https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L752-L1001",
       "language": "Python",
       "invariants": [
         "Enforces 100% rule parity with task-hub Worker arbitration-council.js.",
@@ -309,7 +309,7 @@
       "time_complexity": "O(P * F)",
       "space_complexity": "O(P + F)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "e44481055c0bcde935e40749e03783b9c8b16c532e2aed565c2be5d658bc7252",
+      "sha256_ast_fingerprint": "f5204af0c5fa0624ca096b257d68ee31119ec26403f3236b24e7f74110a09337",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_ae_mod_rules.py",
@@ -318,7 +318,7 @@
         "tests/test_stage1_th04_and_consumer_arbiter.py",
         "tests/test_step4c_control_plane.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-23T15:59:56Z"
     },
     {
       "algo_id": "ALG-DAO-07",
