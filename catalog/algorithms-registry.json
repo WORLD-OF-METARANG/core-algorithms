@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-23T09:19:27Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -1816,8 +1816,8 @@
       "file_path": "scripts/render_constitution_digest.py",
       "symbol_name": "render_digest",
       "start_line": 22,
-      "end_line": 100,
-      "permalink": "https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L100",
+      "end_line": 115,
+      "permalink": "https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L115",
       "language": "Python",
       "invariants": [
         "Renders CONSTITUTION.md deterministically from governance-constitution.json with canonical SHA-256 verification."
@@ -1825,12 +1825,12 @@
       "time_complexity": "O(L + R)",
       "space_complexity": "O(L + R)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "643291e616c691e04710ccb20c252b6134f762ddd6c64312930047aeca1ee8a2",
+      "sha256_ast_fingerprint": "486b885ec7603af7f0ba3cf231bf4b24c14df53addbe3c0f94b6be84a9d8139f",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-23T09:19:27Z"
     },
     {
       "algo_id": "ALG-AI-10",

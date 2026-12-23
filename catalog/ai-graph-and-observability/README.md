@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-23T09:19:27Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -14,7 +14,7 @@
 | **`ALG-AI-06`** | AI NPC RAG Retrieval, Dialogue Scoring & Isolated Per-User Memory<br/>بازیابی RAG، امتیازدهی گفتگوی NPC و حافظه ایزوله کاربر | [`ai-npc-engine/LLM/rag_service.py#L124-L143`](https://github.com/WORLD-OF-METARANG/ai-npc-engine/blob/main/LLM/rag_service.py#L124-L143) | `Python` | `O(K log D)` / `O(K)` | 🔒 Locked | ✅ covered | `8dadfe6ebf183912` |
 | **`ALG-AI-07`** | Bilingual EN/FA GEO Document Synthesizer & Pure Prose Depth Validator<br/>سنتزکننده اسناد دوزبانه GEO و اعتبارسنج عمق نثر خالص | [`metarang-media/scripts/build-seo-geo-index.mjs#L36-L98`](https://github.com/WORLD-OF-METARANG/metarang-media/blob/main/scripts/build-seo-geo-index.mjs#L36-L98) | `JavaScript` | `O(W)` / `O(W)` | 🔓 Tracked | ✅ covered | `ee38573f3826e601` |
 | **`ALG-AI-08`** | Cross-Repo Topology Edge Extractor & Stack Classifier<br/>استخراج‌کننده یال‌های توپولوژی و طبقه‌بندی استک مخازن | [`repo-topology/scripts/analyze_snapshots.py#L96-L143`](https://github.com/WORLD-OF-METARANG/repo-topology/blob/main/scripts/analyze_snapshots.py#L96-L143) | `Python` | `O(R * D)` / `O(E)` | 🔓 Tracked | 🟡 partial | `e4b4d90606a11b52` |
-| **`ALG-AI-09`** | Living Governance Constitution Canonical SHA-256 Digest Synthesizer<br/>سنتزکننده خلاصه دوزبانه قانون اساسی زنده با اثرانگشت SHA-256 | [`executive-specs/scripts/render_constitution_digest.py#L22-L100`](https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L100) | `Python` | `O(L + R)` / `O(L + R)` | 🔒 Locked | ✅ covered | `643291e616c691e0` |
+| **`ALG-AI-09`** | Living Governance Constitution Canonical SHA-256 Digest Synthesizer<br/>سنتزکننده خلاصه دوزبانه قانون اساسی زنده با اثرانگشت SHA-256 | [`executive-specs/scripts/render_constitution_digest.py#L22-L115`](https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L115) | `Python` | `O(L + R)` / `O(L + R)` | 🔒 Locked | ✅ covered | `486b885ec7603af7` |
 | **`ALG-AI-10`** | Organization-Wide Deep Algorithm Extractor & AST Fingerprint Drift Monitor<br/>استخراج‌کننده سراسری الگوریتم‌ها و پایشگر انحراف اثرانگشت AST | [`core-algorithms/scripts/extract_org_algorithms.py#L78-L80`](https://github.com/WORLD-OF-METARANG/core-algorithms/blob/main/scripts/extract_org_algorithms.py#L78-L80) | `Python` | `O(R * L)` / `O(A)` | 🔒 Locked | ✅ covered | `e43ab3ba02f7de0d` |
 
 ## Mathematical & Logical Invariants
@@ -68,8 +68,8 @@
 - **Invariant:** Infers directed cross-repo dependency edges from snapshot manifests using deterministic hashes.
 
 ### `ALG-AI-09` — Living Governance Constitution Canonical SHA-256 Digest Synthesizer
-- **Source:** [`executive-specs/scripts/render_constitution_digest.py#L22-L100`](https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L100) (`render_digest`)
-- **SHA-256 AST Fingerprint:** `643291e616c691e04710ccb20c252b6134f762ddd6c64312930047aeca1ee8a2`
+- **Source:** [`executive-specs/scripts/render_constitution_digest.py#L22-L115`](https://github.com/WORLD-OF-METARANG/executive-specs/blob/main/scripts/render_constitution_digest.py#L22-L115) (`render_digest`)
+- **SHA-256 AST Fingerprint:** `486b885ec7603af7f0ba3cf231bf4b24c14df53addbe3c0f94b6be84a9d8139f`
 - **Test Coverage:** `covered` (`tests/test_living_constitution.py`)
 - **Invariant:** Renders CONSTITUTION.md deterministically from governance-constitution.json with canonical SHA-256 verification.
 
