@@ -2,13 +2,13 @@
 
 <div dir="rtl"><strong>گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-25T09:21:35Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **`ALG-AI-01`** | Cross-Repository AST Symbol Dependency Graph Linker<br/>پیونددهنده گراف وابستگی نمادهای AST در سطح کل سازمان | [`code-graph/indexer/internal/linker/pipeline.go#L14-L93`](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/indexer/internal/linker/pipeline.go#L14-L93) | `Go` | `O(V + E)` / `O(V + E)` | 🔒 Locked | ✅ covered | `255478c57784bce3` |
 | **`ALG-AI-02`** | Ephemeral PR Blast-Radius Overlay & Recursive D1 CTE Traverser<br/>محاسبه شعاع انفجار PR و پیمایش بازگشتی گراف در D1 | [`code-graph/gateway/src/graph/d1Queries.ts#L4-L62`](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/gateway/src/graph/d1Queries.ts#L4-L62) | `TypeScript` | `O(V + E)` / `O(V)` | 🔒 Locked | ✅ covered | `89716491614ae2d6` |
-| **`ALG-AI-03`** | 10-Layer Forensic Readiness Scoring Engine<br/>موتور امتیازدهی آمادگی جرم‌شناسی ده‌لایه مخازن | [`audit-engine/engine/ten_layer_auditor.py#L89-L209`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L209) | `Python` | `O(R * F)` / `O(R)` | 🔒 Locked | ✅ covered | `909cf78f6d4e99e6` |
+| **`ALG-AI-03`** | 10-Layer Forensic Readiness Scoring Engine<br/>موتور امتیازدهی آمادگی جرم‌شناسی ده‌لایه مخازن | [`audit-engine/engine/ten_layer_auditor.py#L89-L258`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L258) | `Python` | `O(R * F)` / `O(R)` | 🔒 Locked | ✅ covered | `0daa711a072c9bfb` |
 | **`ALG-AI-04`** | Seven Governance Metrics Engine (GPI, CDR, AOR, TTFG, BRI, CCR, DCR)<br/>موتور محاسبه ۷ شاخص کلیدی حاکمیت (GPI, CDR, AOR, TTFG, BRI, CCR, DCR) | [`audit-engine/engine/governance_metrics.py#L79-L249`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/governance_metrics.py#L79-L249) | `Python` | `O(R + E)` / `O(R)` | 🔒 Locked | ✅ covered | `0b1539657f989c40` |
 | **`ALG-AI-05`** | SHA-256 Verified Forensic Dossier URL Indexer<br/>ایندکس‌کننده لینک پرونده‌های جرم‌شناسی با هش SHA-256 | [`audit-engine/engine/dossier_url_index.py#L36-L76`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/dossier_url_index.py#L36-L76) | `Python` | `O(R)` / `O(R)` | 🔒 Locked | ✅ covered | `c0e7e0565df7f95f` |
 | **`ALG-AI-06`** | AI NPC RAG Retrieval, Dialogue Scoring & Isolated Per-User Memory<br/>بازیابی RAG، امتیازدهی گفتگوی NPC و حافظه ایزوله کاربر | [`ai-npc-engine/LLM/rag_service.py#L124-L143`](https://github.com/WORLD-OF-METARANG/ai-npc-engine/blob/main/LLM/rag_service.py#L124-L143) | `Python` | `O(K log D)` / `O(K)` | 🔒 Locked | ✅ covered | `8dadfe6ebf183912` |
@@ -32,8 +32,8 @@
 - **Invariant:** Bounds graph traversal hops strictly to prevent exponential CTE blowup and isolates tenant queries.
 
 ### `ALG-AI-03` — 10-Layer Forensic Readiness Scoring Engine
-- **Source:** [`audit-engine/engine/ten_layer_auditor.py#L89-L209`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L209) (`audit_repo_10_layers`)
-- **SHA-256 AST Fingerprint:** `909cf78f6d4e99e6dbebc6b5026407fe3961b30638641e9c2c70dbed93b0604a`
+- **Source:** [`audit-engine/engine/ten_layer_auditor.py#L89-L258`](https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L258) (`audit_repo_10_layers`)
+- **SHA-256 AST Fingerprint:** `0daa711a072c9bfb7140de9cec83e3f85d2b7e004187c11e010ef4f5a8a1322a`
 - **Test Coverage:** `covered` (`tests/test_audit_engine.py`, `tests/test_dynamic_n_and_metrics.py`, `tests/test_evidence_pack.py`)
 - **Invariant:** Resolves active repositories dynamically from repo-registry.json and scores all 10 deterministic compliance layers.
 

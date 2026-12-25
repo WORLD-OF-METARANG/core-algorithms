@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-25T09:21:35Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -1663,8 +1663,8 @@
       "file_path": "engine/ten_layer_auditor.py",
       "symbol_name": "audit_repo_10_layers",
       "start_line": 89,
-      "end_line": 209,
-      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L209",
+      "end_line": 258,
+      "permalink": "https://github.com/WORLD-OF-METARANG/audit-engine/blob/main/engine/ten_layer_auditor.py#L89-L258",
       "language": "Python",
       "invariants": [
         "Resolves active repositories dynamically from repo-registry.json and scores all 10 deterministic compliance layers."
@@ -1672,14 +1672,14 @@
       "time_complexity": "O(R * F)",
       "space_complexity": "O(R)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "909cf78f6d4e99e6dbebc6b5026407fe3961b30638641e9c2c70dbed93b0604a",
+      "sha256_ast_fingerprint": "0daa711a072c9bfb7140de9cec83e3f85d2b7e004187c11e010ef4f5a8a1322a",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_audit_engine.py",
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-25T09:21:35Z"
     },
     {
       "algo_id": "ALG-AI-04",
