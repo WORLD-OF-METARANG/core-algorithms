@@ -1,5 +1,15 @@
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Secrets & environment variables
+.env
+.env*
+
+# OS & temporary scratch artifacts
 .DS_Store
 Thumbs.db
 *.tmp
-.env
-.env.*
+E2E_HEALTHCHECK*
