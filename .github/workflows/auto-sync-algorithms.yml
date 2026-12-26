@@ -20,9 +20,7 @@ on:
         type: string
         default: "main"
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 concurrency:
   group: core-algorithms-auto-sync
@@ -32,6 +30,9 @@ jobs:
   sync-algorithm-registry:
     name: "Re-Extract Fingerprints, Permalinks & Dossiers"
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - name: Detect Governance App Credentials
         id: app-creds
@@ -65,8 +66,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install pytest
-        run: python3 -m pip install --quiet pytest==8.3.5
+      - name: Install Python Test Dependencies
+        run: python3 -m pip install --quiet -r requirements.txt
 
       - name: Run Incremental Remote Algorithm Sync
         id: sync
@@ -136,8 +137,8 @@ jobs:
           - \`python3 -B -m pytest -v tests/\` passed.
 
           ### Compliance
-          - [x] **DCO Sign-Off:** All commits include \`Signed-off-by\`.
-          - [x] **License Agreement:** Licensed under \`GNU AGPL-3.0-only\`.
+          - [x] **DCO Sign-Off**: All commits include \`Signed-off-by\`.
+          - [x] **License Agreement**: Licensed under \`GNU AGPL-3.0-only\`.
           EOF
           )
 
@@ -170,5 +171,3 @@ jobs:
               exit "${PR_CREATE_STATUS}"
             fi
           fi
-
-
