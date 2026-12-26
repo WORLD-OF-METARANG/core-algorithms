@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-26T08:17:50Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -1446,9 +1446,9 @@
       "source_repo": "task-hub",
       "file_path": "worker/src/index.js",
       "symbol_name": "isRoutineIgnoredWebhook",
-      "start_line": 359,
-      "end_line": 372,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L359-L372",
+      "start_line": 381,
+      "end_line": 397,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L381-L397",
       "language": "JavaScript",
       "invariants": [
         "Guarantees 0 KV write operations for routine non-merging webhook deliveries.",
@@ -1457,7 +1457,7 @@
       "time_complexity": "O(1)",
       "space_complexity": "O(C)",
       "invariant_locked": true,
-      "sha256_ast_fingerprint": "bd0ba833ef15ad8862839fa73b515c51b1b7d898f576dfd5ef2c1fa6c01b5350",
+      "sha256_ast_fingerprint": "c781eda9da9945a5a6545b064ad6969cf8c0f79e17be74c4f6a08d0951239c8d",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_audit_webhook_client.py",
@@ -1466,7 +1466,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-26T08:17:50Z"
     },
     {
       "algo_id": "ALG-SEC-07",

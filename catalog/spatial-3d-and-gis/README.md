@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>دنیای سه‌بعدی، نقشه GIS، سطوح جزئیات LOD و کینماتیک</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `9` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-26T08:17:50Z` · **Algorithms in Category:** `9` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
