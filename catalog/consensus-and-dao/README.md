@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>اجماع، دائوی حد تأثیر و شورای داوری چندگانه</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `7` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-26T08:21:01Z` · **Algorithms in Category:** `7` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -12,7 +12,7 @@
 | **`ALG-DAO-04`** | 5-Vault Arbitration Council & TH-04 Deterministic Priority-Lease Ranking (Worker)<br/>شورای ۵ داور حاکمیتی و صف اولویت‌دار قطعی TH-04 در ورکر | [`task-hub/worker/src/arbitration-council.js#L744-L862`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/arbitration-council.js#L744-L862) | `JavaScript` | `O(P * F)` / `O(P + F)` | 🔒 Locked | ✅ covered | `fb6dc752a0ec2805` |
 | **`ALG-DAO-05`** | Cross-Repo Consumer Contract Arbiter & LOCKSTEP Parallel Merge Gate<br/>داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP | [`task-hub/worker/src/cross-repo-consumer-arbiter.js#L316-L468`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/cross-repo-consumer-arbiter.js#L316-L468) | `JavaScript` | `O(F * C)` / `O(C)` | 🔒 Locked | ✅ covered | `ee1646f13ad72dd7` |
 | **`ALG-DAO-06`** | CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator<br/>گیت داوری CI، اجاره اولویت‌دار TH-04 و ارزیاب CG-ALGO-01 | [`ci-actions/scripts/arbitration_quorum_gate.py#L703-L952`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/arbitration_quorum_gate.py#L703-L952) | `Python` | `O(P * F)` / `O(P + F)` | 🔒 Locked | ✅ covered | `e44481055c0bcde9` |
-| **`ALG-DAO-07`** | Organization-Wide Repository Standards & Branch Protection Reconciler<br/>تنظیم‌کننده استانداردهای مخازن و حفاظت شاخه در سطح سازمان | [`.github/scripts/configure_repo_standards.py#L150-L210`](https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L150-L210) | `Python` | `O(R)` / `O(R)` | 🔓 Tracked | ✅ covered | `483b70b93709d680` |
+| **`ALG-DAO-07`** | Organization-Wide Repository Standards & Branch Protection Reconciler<br/>تنظیم‌کننده استانداردهای مخازن و حفاظت شاخه در سطح سازمان | [`.github/scripts/configure_repo_standards.py#L119-L199`](https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L119-L199) | `Python` | `O(R)` / `O(R)` | 🔓 Tracked | ✅ covered | `632e6e5bcfa88ff2` |
 
 ## Mathematical & Logical Invariants
 
@@ -59,7 +59,7 @@
 - **Invariant:** Vetoes uncovered invariant-locked algorithm edits under CG-ALGO-01.
 
 ### `ALG-DAO-07` — Organization-Wide Repository Standards & Branch Protection Reconciler
-- **Source:** [`.github/scripts/configure_repo_standards.py#L150-L210`](https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L150-L210) (`configure_one`)
-- **SHA-256 AST Fingerprint:** `483b70b93709d680017907d8a29bb340ae152e92495a936b9fc864aca9dd9bdf`
+- **Source:** [`.github/scripts/configure_repo_standards.py#L119-L199`](https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L119-L199) (`configure_one`)
+- **SHA-256 AST Fingerprint:** `632e6e5bcfa88ff2cc2aba494e73077d83f51dfcc6c8bd2af51cc74782475a3f`
 - **Test Coverage:** `covered` (`tests/test_workflows_and_scripts.py`)
 - **Invariant:** Applies uniform required status checks and branch protection across organization repositories.

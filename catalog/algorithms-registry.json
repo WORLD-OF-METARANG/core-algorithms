@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-26T08:21:01Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -328,9 +328,9 @@
       "source_repo": ".github",
       "file_path": "scripts/configure_repo_standards.py",
       "symbol_name": "configure_one",
-      "start_line": 150,
-      "end_line": 210,
-      "permalink": "https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L150-L210",
+      "start_line": 119,
+      "end_line": 199,
+      "permalink": "https://github.com/WORLD-OF-METARANG/.github/blob/main/scripts/configure_repo_standards.py#L119-L199",
       "language": "Python",
       "invariants": [
         "Applies uniform required status checks and branch protection across organization repositories."
@@ -338,12 +338,12 @@
       "time_complexity": "O(R)",
       "space_complexity": "O(R)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "483b70b93709d680017907d8a29bb340ae152e92495a936b9fc864aca9dd9bdf",
+      "sha256_ast_fingerprint": "632e6e5bcfa88ff2cc2aba494e73077d83f51dfcc6c8bd2af51cc74782475a3f",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-26T08:21:01Z"
     },
     {
       "algo_id": "ALG-TOK-01",

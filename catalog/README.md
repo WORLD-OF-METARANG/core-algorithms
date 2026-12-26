@@ -1,6 +1,6 @@
 # WORLD-OF-METARANG — Master Algorithms Catalog (کاتالوگ جامع الگوریتم‌های سازمان)
 
-> **Generated (UTC):** `2026-12-22T21:35:10Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `65` · **Invariant-Locked:** `45`
+> **Generated (UTC):** `2026-12-26T08:21:01Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `65` · **Invariant-Locked:** `45`
 > **Dynamic Registry Source:** Resolved dynamically from [`WORLD-OF-METARANG/task-hub/schema/repo-registry.json`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/schema/repo-registry.json).
 
 | Category | عنوان فارسی | Count | Dossier |
