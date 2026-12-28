@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>کامپایلر MFL، فریم‌بندی اینترنت اشیا و زمان‌بندی موازی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-28T06:27:27Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -10,7 +10,7 @@
 | **`ALG-MFL-02`** | 4-Tier IoT Synthesizer: Zero-Malloc C99, Static Ring-Buffer & Transport Downgrade<br/>سنتزکننده ۴ لایه IoT: کد C99 بدون malloc، بافر حلقوی ایستا و تنزل پروتکل | [`multiverse-foundation/src/mflc/synthesizer.py#L119-L129`](https://github.com/WORLD-OF-METARANG/multiverse-foundation/blob/main/src/mflc/synthesizer.py#L119-L129) | `Python` | `O(E)` / `O(E)` | 🔒 Locked | ✅ covered | `ada9b2e63d71bca4` |
 | **`ALG-MFL-03`** | Declarative .mfl Grammar Parser & Canonical IR Validator<br/>پارسر گرامر اعلانی .mfl و اعتبارسنج IR استاندارد | [`multiverse-foundation/src/mflc/parser.py#L89-L164`](https://github.com/WORLD-OF-METARANG/multiverse-foundation/blob/main/src/mflc/parser.py#L89-L164) | `Python` | `O(L)` / `O(L)` | 🔒 Locked | ✅ covered | `999238ab3d53683e` |
 | **`ALG-MFL-04`** | Cross-Repo MFL Commonality & Bottleneck Extraction Engine<br/>موتور استخراج اشتراکات و گلوگاه‌های میان‌مخزنی MFL | [`multiverse-foundation/src/mflc/commonality_analyzer.py#L64-L119`](https://github.com/WORLD-OF-METARANG/multiverse-foundation/blob/main/src/mflc/commonality_analyzer.py#L64-L119) | `Python` | `O(R * S)` / `O(S)` | 🔓 Tracked | ✅ covered | `5f352b9d038aefbb` |
-| **`ALG-MFL-05`** | Technology-Weighted Parallel Pool Scheduler (w_k, R_eff)<br/>زمان‌بند استخر موازی با وزن فناوری (w_k و R_eff) | [`task-hub/scripts/mfl_parallel_engine.py#L94-L114`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L94-L114) | `Python` | `O(R log R)` / `O(R)` | 🔒 Locked | ✅ covered | `61acbc5de705bd94` |
+| **`ALG-MFL-05`** | Technology-Weighted Parallel Pool Scheduler (w_k, R_eff)<br/>زمان‌بند استخر موازی با وزن فناوری (w_k و R_eff) | [`task-hub/scripts/mfl_parallel_engine.py#L18-L38`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L18-L38) | `Python` | `O(R log R)` / `O(R)` | 🔒 Locked | ✅ covered | `61acbc5de705bd94` |
 | **`ALG-MFL-06`** | Quadratic 2 -> 4 -> 16 Bottleneck Repository Slicer<br/>برش‌زن درجه‌دوم ۲ -> ۴ -> ۱۶ برای مخازن گلوگاهی | [`task-hub/scripts/mfl_bottleneck_slicer.py#L47-L92`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_bottleneck_slicer.py#L47-L92) | `Python` | `O(R log R)` / `O(R)` | 🔒 Locked | ✅ covered | `6dd752e35ea7be8e` |
 | **`ALG-MFL-07`** | Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine<br/>بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256 | [`i18n-engine/scripts/sync-i18n-keys.mjs#L19-L21`](https://github.com/WORLD-OF-METARANG/i18n-engine/blob/main/scripts/sync-i18n-keys.mjs#L19-L21) | `JavaScript` | `O(K * L)` / `O(K * L)` | 🔒 Locked | 🟡 partial | `60d66e21fd54accb` |
 | **`ALG-MFL-08`** | Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator<br/>اعتبارسنج هم‌ترازی قراردادهای Protobuf، OpenAPI، ABI و i18n | [`shared-contracts/scripts/validate_contracts.py#L100-L107`](https://github.com/WORLD-OF-METARANG/shared-contracts/blob/main/scripts/validate_contracts.py#L100-L107) | `Python` | `O(C)` / `O(C)` | 🔒 Locked | ✅ covered | `95b16c662d0b815c` |
@@ -46,7 +46,7 @@
 - **Invariant:** Computes deterministic bottleneck scores and .mfl commonality bundles across all active repositories.
 
 ### `ALG-MFL-05` — Technology-Weighted Parallel Pool Scheduler (w_k, R_eff)
-- **Source:** [`task-hub/scripts/mfl_parallel_engine.py#L94-L114`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L94-L114) (`classify_tech_cluster`)
+- **Source:** [`task-hub/scripts/mfl_parallel_engine.py#L18-L38`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L18-L38) (`classify_tech_cluster`)
 - **SHA-256 AST Fingerprint:** `61acbc5de705bd94d43b9b553a151f0d24508c4b3a879d0b06efbbad65ef7c05`
 - **Test Coverage:** `covered` (`tests/test_mfl_blame_calibration.py`, `tests/test_mr_gov_dynamic_n_01.py`)
 - **Invariant:** Balances parallel task throughput using technology-cluster weights w_k and effective concurrency factor R_eff.

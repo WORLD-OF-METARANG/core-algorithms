@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-28T06:27:27Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -614,9 +614,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/rebuild_ledgers.py",
       "symbol_name": "filter_verified_appeals_for_owner",
-      "start_line": 79,
-      "end_line": 101,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L79-L101",
+      "start_line": 57,
+      "end_line": 79,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L57-L79",
       "language": "Python",
       "invariants": [
         "Maintains strict 1-account-1-profile flat files under contributors/profiles/ with Evolves-From: HT-* lineage.",
@@ -634,7 +634,7 @@
         "tests/test_mr_gov_dynamic_n_01.py",
         "tests/test_mr_gov_ops_harden_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-28T06:27:27Z"
     },
     {
       "algo_id": "ALG-XP-02",
@@ -696,9 +696,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/mfl_parallel_engine.py",
       "symbol_name": "repeat_multiplier",
-      "start_line": 117,
-      "end_line": 124,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L117-L124",
+      "start_line": 40,
+      "end_line": 47,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L40-L47",
       "language": "Python",
       "invariants": [
         "Escalates repeated defect penalties strictly monotonically along [1.0, 1.5, 2.25, 3.5] capped at 3.5x."
@@ -712,7 +712,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-28T06:27:27Z"
     },
     {
       "algo_id": "ALG-XP-05",
@@ -934,9 +934,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/mfl_parallel_engine.py",
       "symbol_name": "classify_tech_cluster",
-      "start_line": 94,
-      "end_line": 114,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L94-L114",
+      "start_line": 18,
+      "end_line": 38,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L18-L38",
       "language": "Python",
       "invariants": [
         "Balances parallel task throughput using technology-cluster weights w_k and effective concurrency factor R_eff."
@@ -950,7 +950,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-28T06:27:27Z"
     },
     {
       "algo_id": "ALG-MFL-06",
