@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>کامپایلر MFL، فریم‌بندی اینترنت اشیا و زمان‌بندی موازی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-29T18:33:35Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -12,9 +12,9 @@
 | **`ALG-MFL-04`** | Cross-Repo MFL Commonality & Bottleneck Extraction Engine<br/>موتور استخراج اشتراکات و گلوگاه‌های میان‌مخزنی MFL | [`multiverse-foundation/src/mflc/commonality_analyzer.py#L64-L119`](https://github.com/WORLD-OF-METARANG/multiverse-foundation/blob/main/src/mflc/commonality_analyzer.py#L64-L119) | `Python` | `O(R * S)` / `O(S)` | 🔓 Tracked | ✅ covered | `5f352b9d038aefbb` |
 | **`ALG-MFL-05`** | Technology-Weighted Parallel Pool Scheduler (w_k, R_eff)<br/>زمان‌بند استخر موازی با وزن فناوری (w_k و R_eff) | [`task-hub/scripts/mfl_parallel_engine.py#L94-L114`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L94-L114) | `Python` | `O(R log R)` / `O(R)` | 🔒 Locked | ✅ covered | `61acbc5de705bd94` |
 | **`ALG-MFL-06`** | Quadratic 2 -> 4 -> 16 Bottleneck Repository Slicer<br/>برش‌زن درجه‌دوم ۲ -> ۴ -> ۱۶ برای مخازن گلوگاهی | [`task-hub/scripts/mfl_bottleneck_slicer.py#L47-L92`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_bottleneck_slicer.py#L47-L92) | `Python` | `O(R log R)` / `O(R)` | 🔒 Locked | ✅ covered | `6dd752e35ea7be8e` |
-| **`ALG-MFL-07`** | Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine<br/>بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256 | [`i18n-engine/scripts/sync-i18n-keys.mjs#L19-L21`](https://github.com/WORLD-OF-METARANG/i18n-engine/blob/main/scripts/sync-i18n-keys.mjs#L19-L21) | `JavaScript` | `O(K * L)` / `O(K * L)` | 🔒 Locked | 🟡 partial | `60d66e21fd54accb` |
+| **`ALG-MFL-07`** | Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine<br/>بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256 | [`i18n-engine/scripts/sync-i18n-keys.mjs#L19-L21`](https://github.com/WORLD-OF-METARANG/i18n-engine/blob/main/scripts/sync-i18n-keys.mjs#L19-L21) | `JavaScript` | `O(K * L)` / `O(K * L)` | 🔒 Locked | ✅ covered | `60d66e21fd54accb` |
 | **`ALG-MFL-08`** | Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator<br/>اعتبارسنج هم‌ترازی قراردادهای Protobuf، OpenAPI، ABI و i18n | [`shared-contracts/scripts/validate_contracts.py#L100-L107`](https://github.com/WORLD-OF-METARANG/shared-contracts/blob/main/scripts/validate_contracts.py#L100-L107) | `Python` | `O(C)` / `O(C)` | 🔒 Locked | ✅ covered | `95b16c662d0b815c` |
-| **`ALG-MFL-09`** | Shared-SDK Contract Codegen & Parity Synchronizer<br/>همگام‌ساز قراردادهای مشترک در پکیج shared-sdk | [`shared-sdk/scripts/sync-contracts.mjs#L7-L19`](https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L7-L19) | `JavaScript` | `O(C)` / `O(C)` | 🔒 Locked | 🟡 partial | `6fa75fe7899449a1` |
+| **`ALG-MFL-09`** | Shared-SDK Contract Codegen & Parity Synchronizer<br/>همگام‌ساز قراردادهای مشترک در پکیج shared-sdk | [`shared-sdk/scripts/sync-contracts.mjs#L7-L19`](https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L7-L19) | `JavaScript` | `O(C)` / `O(C)` | 🔒 Locked | ✅ covered | `6fa75fe7899449a1` |
 | **`ALG-MFL-10`** | CI Cross-Repo Contract Diff & Consumer Impact Analyzer<br/>تحلیلگر تفاوت قراردادهای میان‌مخزنی در CI | [`ci-actions/scripts/cross_repo_contract_arbiter.py#L374-L522`](https://github.com/WORLD-OF-METARANG/ci-actions/blob/main/scripts/cross_repo_contract_arbiter.py#L374-L522) | `Python` | `O(F * C)` / `O(C)` | 🔒 Locked | ✅ covered | `e433b883d8dfc254` |
 
 ## Mathematical & Logical Invariants
@@ -60,7 +60,7 @@
 ### `ALG-MFL-07` — Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine
 - **Source:** [`i18n-engine/scripts/sync-i18n-keys.mjs#L19-L21`](https://github.com/WORLD-OF-METARANG/i18n-engine/blob/main/scripts/sync-i18n-keys.mjs#L19-L21) (`sha256Hex`)
 - **SHA-256 AST Fingerprint:** `60d66e21fd54accb9a2da099613708d3f022d9f0bf46bf347b53c03fabd7b013`
-- **Test Coverage:** `partial` (`tests/i18n-parity.test.mjs`, `tests/workflow-ci.test.mjs`)
+- **Test Coverage:** `covered` (`tests/i18n-parity.test.mjs`, `tests/workflow-ci.test.mjs`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Guarantees 100% key-count parity across all 7 locales (en, fa, ar, ru, zh, tr, ja) with byte-identical bundle_sha256.
 
 ### `ALG-MFL-08` — Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator
@@ -72,7 +72,7 @@
 ### `ALG-MFL-09` — Shared-SDK Contract Codegen & Parity Synchronizer
 - **Source:** [`shared-sdk/scripts/sync-contracts.mjs#L7-L19`](https://github.com/WORLD-OF-METARANG/shared-sdk/blob/main/scripts/sync-contracts.mjs#L7-L19) (`abiIndexFp`)
 - **SHA-256 AST Fingerprint:** `6fa75fe7899449a137e1b9fd0d4227d6fad106a15bd0d6c008a731e3c006cf3b`
-- **Test Coverage:** `partial` (`tests/sdk.test.mjs`, `tests/workflow-ci.test.mjs`)
+- **Test Coverage:** `covered` (`tests/sdk.test.mjs`, `tests/workflow-ci.test.mjs`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Synchronizes canonical ABIs, auth types, and i18n manifests into typed ESM subpaths without drift.
 
 ### `ALG-MFL-10` — CI Cross-Repo Contract Diff & Consumer Impact Analyzer

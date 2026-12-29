@@ -1,0 +1,25 @@
+{
+  "attestation_id": "GOV-PLANE-ADMINLOCK-COREALGORI",
+  "task_uid": "MR-BUG-GOV-ADMINLOCK-COREALGORI",
+  "repository": "WORLD-OF-METARANG/core-algorithms",
+  "ruleset_id": 30819168,
+  "ruleset_name": "MetaRang Main Governance Ruleset",
+  "target": "~DEFAULT_BRANCH",
+  "enforcement": "active",
+  "human_admin_bypass_allowed": false,
+  "bypass_actors": [
+    {
+      "actor_id": 6097802,
+      "actor_type": "Integration",
+      "bypass_mode": "always"
+    }
+  ],
+  "required_status_checks": [
+    "governance / Validate Conventional Title, Citizen-ID, DCO & Hub Metadata",
+    "auto-ci / ci-summary-gate",
+    "security-gate / security-summary-gate",
+    "ai-spec-gate / gemini-spec-hard-gate",
+    "arbitration-gate / governance-arbitration-quorum"
+  ],
+  "verified_at_utc": "2026-12-29T18:33:35Z"
+}
