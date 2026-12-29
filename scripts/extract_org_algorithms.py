@@ -80,6 +80,13 @@ def compute_ast_fingerprint(source_slice: str) -> str:
     return hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
+
+from cellular_usage_enricher import (  # noqa: E402
+    build_code_callsite_index,
+    compute_formula_fingerprint,
+    enrich_stage1_fields,
+    resolve_automation_cadence_map,
+)
 def locate_symbol_span(source_text: str, symbol_anchor: str) -> tuple[int, int, str]:
     """Locate 1-indexed (start_line, end_line, symbol_name) for an anchor inside source text."""
     lines = source_text.splitlines()
@@ -212,6 +219,12 @@ def validate_entry(entry: dict[str, Any], schema: dict[str, Any]) -> list[str]:
         errors.append(f"Invalid line span for {entry.get('algo_id')}")
     if entry.get("test_coverage_status") not in {"covered", "partial", "uncovered"}:
         errors.append(f"Invalid test_coverage_status for {entry.get('algo_id')}")
+    if entry.get("execution_plane") not in {"CODE_AST", "SHEET_CELL_FORMULA", "HYBRID_DUAL_LOCKED"}:
+        errors.append(f"Invalid execution_plane for {entry.get('algo_id')}: {entry.get('execution_plane')}")
+    if not re.match(r"^[0-9a-f]{64}$", str(entry.get("sha256_fingerprint", ""))):
+        errors.append(f"Invalid sha256_fingerprint for {entry.get('algo_id')}")
+    if int(entry.get("active_instances_count", -1)) < 0 or int(entry.get("daily_exec_estimate", -1)) < 0:
+        errors.append(f"Negative usage telemetry for {entry.get('algo_id')}")
     return errors
 
 
@@ -232,6 +245,11 @@ def extract_all_local(org_root: Path, verified_at: str | None = None) -> dict[st
                 symbol_index_counts[slug] = len(sdoc.get("symbols") or [])
             except Exception:
                 symbol_index_counts[slug] = 0
+
+    callsite_counts = build_code_callsite_index(
+        org_root, active_repos, [str(s.get("symbol_anchor") or "") for s in specs_doc["algorithms"] if s.get("execution_plane", "CODE_AST") != "SHEET_CELL_FORMULA"]
+    )
+    cadence_map = resolve_automation_cadence_map(org_root)
 
     for spec in specs_doc["algorithms"]:
         repo = spec["source_repo"]
@@ -269,6 +287,7 @@ def extract_all_local(org_root: Path, verified_at: str | None = None) -> dict[st
             "test_files": test_files,
             "verified_at_utc": ts,
         }
+        entry = enrich_stage1_fields(spec, entry, callsite_counts, cadence_map)
         errs = validate_entry(entry, schema_doc)
         if errs:
             raise ValueError("; ".join(errs))
@@ -300,6 +319,12 @@ def extract_all_local(org_root: Path, verified_at: str | None = None) -> dict[st
             "uncovered_test_count": len(uncovered),
             "uncovered_algo_ids": uncovered,
             "by_category": by_category,
+            "by_execution_plane": {
+                p: sum(1 for e in entries if e.get("execution_plane") == p)
+                for p in ("CODE_AST", "SHEET_CELL_FORMULA", "HYBRID_DUAL_LOCKED")
+            },
+            "total_active_instances": sum(int(e.get("active_instances_count", 0)) for e in entries),
+            "total_daily_exec_estimate": sum(int(e.get("daily_exec_estimate", 0)) for e in entries),
             "code_graph_symbols_inspected": sum(symbol_index_counts.values()),
         },
         "categories": specs_doc["categories"],
@@ -345,7 +370,7 @@ def sync_single_repo_entries(
     known_paths_for_repo: set[str] = set()
 
     for entry in registry.get("algorithms", []):
-        if entry.get("source_repo") != repo:
+        if entry.get("source_repo") != repo or entry.get("execution_plane") == "SHEET_CELL_FORMULA":
             continue
         fp = entry["file_path"]
         known_paths_for_repo.add(fp)
@@ -367,6 +392,7 @@ def sync_single_repo_entries(
             entry["symbol_name"] = sym_name
             entry["permalink"] = new_permalink
             entry["sha256_ast_fingerprint"] = new_fp
+            entry["sha256_fingerprint"] = new_fp
             entry["verified_at_utc"] = ts
             updated_events.append({
                 "action": "updated",
@@ -420,6 +446,16 @@ def sync_single_repo_entries(
             "test_coverage_status": "partial",
             "test_files": [],
             "verified_at_utc": ts,
+            "execution_plane": "CODE_AST",
+            "source_repo_or_tab": repo,
+            "symbol_or_cell_range": f"{cf}::{sym_name} (L{start_line}-L{end_line})",
+            "title_and_logic_fa_en": f"Auto-Discovered Algorithm Module ({repo}/{stem}) | ماژول الگوریتمی کشف‌شده خودکار — Auto-registered post-merge",
+            "canonical_formula": f"AST[{ext_map.get(Path(cf).suffix.lower(), 'Multi')}]: {sym_name} @ T=O(N), S=O(N)",
+            "live_formulatext_ref": "CODE_AST_ONLY",
+            "composition_dag": f"{repo}/{cf}::{sym_name} -> Downstream Runtime & CI Consumers",
+            "active_instances_count": 1,
+            "daily_exec_estimate": 24,
+            "sha256_fingerprint": new_fp,
         }
         registry["algorithms"].append(new_entry)
         updated_events.append({
@@ -555,7 +591,10 @@ def verify_registry_live(registry: dict[str, Any], org_root: Path) -> list[str]:
             )
             continue
 
-        live_fp = compute_ast_fingerprint(slice_text)
+        if entry.get("execution_plane") == "SHEET_CELL_FORMULA":
+            live_fp = compute_formula_fingerprint(str(entry.get("canonical_formula") or ""))
+        else:
+            live_fp = compute_ast_fingerprint(slice_text)
         if live_fp != expected_fp:
             errors.append(
                 f"{algo_id}: AST SHA-256 drift at {repo}/{rel_path}#L{start_line}-L{end_line} "

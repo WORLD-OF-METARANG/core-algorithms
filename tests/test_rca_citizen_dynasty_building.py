@@ -15,6 +15,7 @@ DOMAIN_DIRS = (
     "06-ai-npc-automation",
     "07-security-compliance",
     "08-spatial-3d-ecosystem",
+    "09-sheet-cellular-governance",
 )
 
 

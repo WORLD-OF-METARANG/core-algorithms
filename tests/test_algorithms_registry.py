@@ -23,6 +23,7 @@ EXPECTED_CATEGORIES = [
     "spatial-3d-and-gis",
     "security-crypto-and-networking",
     "ai-graph-and-observability",
+    "sheet-cellular-governance",
 ]
 
 
