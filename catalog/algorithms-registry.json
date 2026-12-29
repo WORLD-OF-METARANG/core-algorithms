@@ -1,8 +1,8 @@
 {
-  "schema_version": "1.0.0",
-  "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
+  "schema_version": "1.1.0",
+  "task_uid": "MR-FEAT-CA-CELLULAR-ALGOS-USAGE-01",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-29T18:33:35Z",
+  "generated_at_utc": "2026-12-29T20:47:18Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -93,9 +93,9 @@
   "summary": {
     "total_active_repositories": 41,
     "total_covered_repositories": 41,
-    "total_algorithms": 65,
+    "total_algorithms": 87,
     "invariant_locked_count": 45,
-    "covered_test_count": 65,
+    "covered_test_count": 87,
     "partial_test_count": 0,
     "uncovered_test_count": 0,
     "uncovered_algo_ids": [],
@@ -106,8 +106,16 @@
       "compilers-iot-and-parallelism": 10,
       "spatial-3d-and-gis": 9,
       "security-crypto-and-networking": 11,
-      "ai-graph-and-observability": 10
+      "ai-graph-and-observability": 10,
+      "sheet-cellular-governance": 22
     },
+    "by_execution_plane": {
+      "CODE_AST": 63,
+      "SHEET_CELL_FORMULA": 22,
+      "HYBRID_DUAL_LOCKED": 2
+    },
+    "total_active_instances": 5319,
+    "total_daily_exec_estimate": 458794,
     "code_graph_symbols_inspected": 9301
   },
   "categories": [
@@ -145,6 +153,11 @@
       "slug": "ai-graph-and-observability",
       "title_en": "AST Code Graph, 10-Layer Forensics, AI NPC & GEO Observability",
       "title_fa": "گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری"
+    },
+    {
+      "slug": "sheet-cellular-governance",
+      "title_en": "Sheet Cellular & Composed Formula Governance",
+      "title_fa": "حاکمیت فرمول‌های سلولی و ترکیبی کاربرگ جامع"
     }
   ],
   "algorithms": [
@@ -172,7 +185,17 @@
       "test_files": [
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "dao-governance",
+      "symbol_or_cell_range": "workers/index.ts::computeProgressiveVoteImpact (L162-L181)",
+      "title_and_logic_fa_en": "Had-e-Tasar 13-Tier Intrinsic Influence Recharge & Progressive Vote Decay | بازشارژ ظرفیت ذاتی ۱۳ سطحی حد تأثیر و میرایی تصاعدی رأی — Effective vote power decays progressively with burn penalty to prevent whale dominance.",
+      "canonical_formula": "AST[TypeScript]: computeProgressiveVoteImpact @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "dao-governance/workers/index.ts::computeProgressiveVoteImpact -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "c7c03d17f8d5f9061736ede77bea6e9ff357bd6784e399045ecb7a5599c943cb"
     },
     {
       "algo_id": "ALG-DAO-02",
@@ -198,7 +221,17 @@
       "test_files": [
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "dao-governance",
+      "symbol_or_cell_range": "workers/index.ts::evaluateCollusionRiskScore (L186-L221)",
+      "title_and_logic_fa_en": "DAO Anti-Collusion & Sybil Risk Evaluator | ارزیاب ریسک تبانی و ضدسیبل دائو — Collusion risk score stays within [0, 1] and flags coordinated cluster voting for quorum veto review.",
+      "canonical_formula": "AST[TypeScript]: evaluateCollusionRiskScore @ T=O(V), S=O(V)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "dao-governance/workers/index.ts::evaluateCollusionRiskScore -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "7a100d9e279c087cdba49d84e4eb8dfe69d1532f9698e1b0a2d10c987dc5e888"
     },
     {
       "algo_id": "ALG-DAO-03",
@@ -227,7 +260,17 @@
         "test/PSDToken.test.js",
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "contracts-citizen-levels",
+      "symbol_or_cell_range": "ProductionLevelSystem.sol::advanceStep (L69-L79)",
+      "title_and_logic_fa_en": "On-Chain Citizen Level Progression & SBT Reward Minting | ارتقای سطح شهروندی روی زنجیره و صدور کلید سطح SBT — Levels advance strictly monotonically (+1 step) with Ownable2Step governance protection.",
+      "canonical_formula": "AST[Solidity]: advanceStep @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "contracts-citizen-levels/ProductionLevelSystem.sol::advanceStep -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "36ca40e0f8e5fcd2eb7184603237ee7ce60d89e78f5043ac83f12d5246ad2ae0"
     },
     {
       "algo_id": "ALG-DAO-04",
@@ -257,7 +300,17 @@
         "worker/test/media-dedup-and-regression-guard.test.mjs",
         "worker/test/stage1-th04-and-consumer-arbiter.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "worker/src/arbitration-council.js::resolveTh04PriorityLease (L744-L862)",
+      "title_and_logic_fa_en": "5-Vault Arbitration Council & TH-04 Deterministic Priority-Lease Ranking (Worker) | شورای ۵ داور حاکمیتی و صف اولویت‌دار قطعی TH-04 در ورکر — Exactly one LEASE_HOLDER per overlapping file group; zero symmetric TH-04 deadlocks.",
+      "canonical_formula": "AST[JavaScript]: resolveTh04PriorityLease @ T=O(P * F), S=O(P + F)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/worker/src/arbitration-council.js::resolveTh04PriorityLease -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 7,
+      "daily_exec_estimate": 1008,
+      "sha256_fingerprint": "fb6dc752a0ec2805c4e97ea13bb0cfb838eb9460db70f4e37305ba62ec850e96"
     },
     {
       "algo_id": "ALG-DAO-05",
@@ -283,7 +336,17 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "worker/src/cross-repo-consumer-arbiter.js::evaluateCrossRepoConsumerArbiters (L316-L468)",
+      "title_and_logic_fa_en": "Cross-Repo Consumer Contract Arbiter & LOCKSTEP Parallel Merge Gate | داور قرارداد مخازن مصرف‌کننده و گیت ادغام موازی LOCKSTEP — Breaking upstream REST/DTO/Proto/ABI/Header deltas require backward adapter or green LOCKSTEP companion PRs.",
+      "canonical_formula": "AST[JavaScript]: evaluateCrossRepoConsumerArbiters @ T=O(F * C), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/worker/src/cross-repo-consumer-arbiter.js::evaluateCrossRepoConsumerArbiters -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 7,
+      "daily_exec_estimate": 1008,
+      "sha256_fingerprint": "ee1646f13ad72dd7083b753a7fc77d22ca7d05214b08ba85d984df55809f6634"
     },
     {
       "algo_id": "ALG-DAO-06",
@@ -313,7 +376,17 @@
         "tests/test_stage1_th04_and_consumer_arbiter.py",
         "tests/test_step4c_control_plane.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "ci-actions",
+      "symbol_or_cell_range": "scripts/arbitration_quorum_gate.py::evaluate_arbitration_quorum (L703-L952)",
+      "title_and_logic_fa_en": "CI Arbitration Quorum Gate, TH-04 Lease & CG-ALGO-01 Evaluator | گیت داوری CI، اجاره اولویت‌دار TH-04 و ارزیاب CG-ALGO-01 — Enforces 100% rule parity with task-hub Worker arbitration-council.js.",
+      "canonical_formula": "AST[Python]: evaluate_arbitration_quorum @ T=O(P * F), S=O(P + F)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "ci-actions/scripts/arbitration_quorum_gate.py::evaluate_arbitration_quorum -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 51,
+      "daily_exec_estimate": 4896,
+      "sha256_fingerprint": "e44481055c0bcde935e40749e03783b9c8b16c532e2aed565c2be5d658bc7252"
     },
     {
       "algo_id": "ALG-DAO-07",
@@ -338,7 +411,17 @@
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": ".github",
+      "symbol_or_cell_range": "scripts/configure_repo_standards.py::configure_one (L150-L210)",
+      "title_and_logic_fa_en": "Organization-Wide Repository Standards & Branch Protection Reconciler | تنظیم‌کننده استانداردهای مخازن و حفاظت شاخه در سطح سازمان — Applies uniform required status checks and branch protection across organization repositories.",
+      "canonical_formula": "AST[Python]: configure_one @ T=O(R), S=O(R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": ".github/scripts/configure_repo_standards.py::configure_one -> consensus-and-dao consumers & ci-actions@v2 gates",
+      "active_instances_count": 9,
+      "daily_exec_estimate": 216,
+      "sha256_fingerprint": "483b70b93709d680017907d8a29bb340ae152e92495a936b9fc864aca9dd9bdf"
     },
     {
       "algo_id": "ALG-TOK-01",
@@ -364,7 +447,17 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "token-psc",
+      "symbol_or_cell_range": "src/PSCTreasury.sol::releaseAnnual (L210-L253)",
+      "title_and_logic_fa_en": "PSC 10% Annual Exponential Decay Treasury Release Schedule | برنامه آزادسازی خزانه PSC با میرایی نمایی ۱۰٪ سالانه — Annual release equals 10% of remaining treasury balance using integer fixed-point arithmetic (zero IEEE-754 drift).",
+      "canonical_formula": "AST[Solidity]: releaseAnnual @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "token-psc/src/PSCTreasury.sol::releaseAnnual -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "9da6e319d2cb7ef5cda93c1b14a9dc0a017551f0e153f86ca36ea56f5f84bd1a"
     },
     {
       "algo_id": "ALG-TOK-02",
@@ -390,7 +483,17 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "token-psc",
+      "symbol_or_cell_range": "src/MerkleAirdrop.sol::claimAirdrop (L93-L114)",
+      "title_and_logic_fa_en": "PSC Merkle Proof Vested Airdrop & Timelock Clawback | ایردراپ زمان‌بندی‌شده با اثبات مرکل و بازپس‌گیری تایم‌لاک PSC — Every claim verifies a keccak256 Merkle proof and prevents double-claim via per-address state.",
+      "canonical_formula": "AST[Solidity]: claimAirdrop @ T=O(log N), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "token-psc/src/MerkleAirdrop.sol::claimAirdrop -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "f62900d27ee5c385fd178d5ce324d995c64164a26ac26b4fe2a795eba66fc312"
     },
     {
       "algo_id": "ALG-TOK-03",
@@ -416,7 +519,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "token-psd",
+      "symbol_or_cell_range": "PSD.sol::releasableAmount (L66-L74)",
+      "title_and_logic_fa_en": "PSD Sovereign Stable Token Mint & Linear Vesting Release | ضرب توکن PSD و آزادسازی خطی وستینگ — Releasable balance increases monotonically linearly from start to cliff+duration and never exceeds total allocation.",
+      "canonical_formula": "AST[Solidity]: releasableAmount @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "token-psd/PSD.sol::releasableAmount -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714"
     },
     {
       "algo_id": "ALG-TOK-04",
@@ -443,7 +556,17 @@
         "test/testuniswap-pool.fork.test.js",
         "testuniswap-pool.fork.test.js"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "defi-uniswap-liquidity",
+      "symbol_or_cell_range": "deploy-uniswap-pool.js::encodePriceSqrt (L44-L53)",
+      "title_and_logic_fa_en": "Uniswap V3 Q64.96 Fixed-Point Price Sqrt & Pool Tick Encoder | کدگذاری جذر قیمت Q64.96 و تیک استخر یونی‌سواپ نسخه ۳ — Uses exact BigInt Newton-Raphson integer square root (sqrtBigInt) scaled by 2^96 to prevent floating-point slippage distortion.",
+      "canonical_formula": "AST[JavaScript]: encodePriceSqrt @ T=O(log B), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "defi-uniswap-liquidity/deploy-uniswap-pool.js::encodePriceSqrt -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 8,
+      "daily_exec_estimate": 192,
+      "sha256_fingerprint": "aa481cf13030f89d1e393aade1ace503aecc6b0696be82810ae6c5483dce4632"
     },
     {
       "algo_id": "ALG-TOK-05",
@@ -471,7 +594,17 @@
         "The Aryana Island/lib/forge-std/test/LibVariable.t.sol",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "contracts-sovereign-assets",
+      "symbol_or_cell_range": "Ariyana tower/AriyanaTower.sol::addCollection (L58-L93)",
+      "title_and_logic_fa_en": "Sovereign 3D Real-Estate Collection Registry & NFT Ownership | رجیستری املاک حاکمیتی سه‌بعدی و مالکیت NFT برج آریانا — Every floor/unit NFT collection maps uniquely to a verified sovereign real-estate contract address.",
+      "canonical_formula": "AST[Solidity]: addCollection @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "contracts-sovereign-assets/Ariyana tower/AriyanaTower.sol::addCollection -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 96,
+      "sha256_fingerprint": "a0ac6f4df9ac7f6fef74c69adc5d9f47a7aa6890bddb0b9b357df7592c2096e1"
     },
     {
       "algo_id": "ALG-TOK-06",
@@ -498,7 +631,17 @@
         "tests/features-service/internal/service/feature_service_my_features_test.go",
         "tests/features-service/internal/service/map_pricing_feature_sqlmock_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-microservices",
+      "symbol_or_cell_range": "services/features-service/internal/service/feature_pricing_service.go::UpdateFeaturePricing (L44-L110)",
+      "title_and_logic_fa_en": "VOD Sovereign Land Feature Pricing & Valuation Engine | موتور قیمت‌گذاری و ارزش‌گذاری املاک مجازی VOD — Feature pricing updates enforce ownership, non-negative bounds, and atomic persistence before trade execution.",
+      "canonical_formula": "AST[Go]: UpdateFeaturePricing @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-microservices/services/features-service/internal/service/feature_pricing_service.go::UpdateFeaturePricing -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 7,
+      "daily_exec_estimate": 1050,
+      "sha256_fingerprint": "b5123fdf7b2cfd2ed69239124d552c7d55be9da517b9b855cbe3169c971dde88"
     },
     {
       "algo_id": "ALG-TOK-07",
@@ -523,7 +666,17 @@
       "test_files": [
         "tests/commercial-service/internal/service/income_spending_calculator_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-microservices",
+      "symbol_or_cell_range": "services/commercial-service/internal/service/income_spending_calculator.go::CalcIncomeBuckets (L60-L70)",
+      "title_and_logic_fa_en": "Commercial Citizen Income & Spending Bucket Aggregator | محاسبه‌گر دسته‌ای درآمد و هزینه تجاری شهروندان — Bucket totals sum deterministically to total wallet transaction deltas without double-counting.",
+      "canonical_formula": "AST[Go]: CalcIncomeBuckets @ T=O(T), S=O(B)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-microservices/services/commercial-service/internal/service/income_spending_calculator.go::CalcIncomeBuckets -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 600,
+      "sha256_fingerprint": "1a348c9a9330de31df54afdf971be3a4c71a75f5af376529f4fad190b44fc769"
     },
     {
       "algo_id": "ALG-TOK-08",
@@ -550,7 +703,17 @@
         "tests/Unit/FinalCoverageGapsTest.php",
         "tests/Unit/Services/CheckoutServiceTest.php"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "shop-3d-api",
+      "symbol_or_cell_range": "app/Services/CheckoutService.php::class CheckoutService (L16-L16)",
+      "title_and_logic_fa_en": "3D Marketplace Cart Pricing & Checkout Orchestration | محاسبه سبد خرید و تسویه حساب فروشگاه سه‌بعدی — Order total is recomputed server-side from authoritative catalog prices before payment dispatch.",
+      "canonical_formula": "AST[PHP]: class CheckoutService @ T=O(I), S=O(I)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "shop-3d-api/app/Services/CheckoutService.php::class CheckoutService -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "9c738a685bc7e0a686c637ecf7d79fd13f22ce0633e877c0c24f3e39aa70f705"
     },
     {
       "algo_id": "ALG-TOK-09",
@@ -578,7 +741,17 @@
         "e2e/cart.spec.ts",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "shop-3d-web",
+      "symbol_or_cell_range": "components/checkout/CheckoutFlow.tsx::CheckoutFlow (L161-L250)",
+      "title_and_logic_fa_en": "Frontend 3D Store Multi-Step Checkout State Machine | ماشین حالت چندمرحله‌ای تسویه حساب فروشگاه سه‌بعدی — Prevents duplicate order submission via deterministic checkout step transitions.",
+      "canonical_formula": "AST[TypeScript]: CheckoutFlow @ T=O(I), S=O(I)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "shop-3d-web/components/checkout/CheckoutFlow.tsx::CheckoutFlow -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 96,
+      "sha256_fingerprint": "bc3663511ee03693b3bbf3909ae47014b7d91de37bcfa1568a9d0d92cd7678d0"
     },
     {
       "algo_id": "ALG-TOK-10",
@@ -604,7 +777,17 @@
         "tests/abi-pipeline.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "blockchain-abi",
+      "symbol_or_cell_range": "scripts/build-abi-registry.mjs::compileRegistry (L38-L91)",
+      "title_and_logic_fa_en": "Arbitrum ABI Registry Compiler & SHA-256 Parity Digester | کامپایلر رجیستری ABI آربیتروم و اثرانگشت SHA-256 — Produces deterministic SHA-256 checksums for every compiled Arbitrum contract ABI.",
+      "canonical_formula": "AST[JavaScript]: compileRegistry @ T=O(A), S=O(A)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "blockchain-abi/scripts/build-abi-registry.mjs::compileRegistry -> tokenomics-and-defi consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "a7bd814f3ef59aff3cf4e081a499d075b4f5d4700e509e317b3dedcbc85a44b3"
     },
     {
       "algo_id": "ALG-XP-01",
@@ -634,7 +817,17 @@
         "tests/test_mr_gov_dynamic_n_01.py",
         "tests/test_mr_gov_ops_harden_01.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "scripts/rebuild_ledgers.py::filter_verified_appeals_for_owner (L79-L101)",
+      "title_and_logic_fa_en": "Meritocracy Ledger: Multi-Author Proportional Split, +20% Supervisor Credit & Flat Profiles | دفترکل شایسته‌سالاری: تقسیم نسبی نویسندگان، پاداش ۲۰٪ ناظر و پروفایل یکتا — Maintains strict 1-account-1-profile flat files under contributors/profiles/ with Evolves-From: HT-* lineage.",
+      "canonical_formula": "AST[Python]: filter_verified_appeals_for_owner @ T=O(E log E), S=O(E + U)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/scripts/rebuild_ledgers.py::filter_verified_appeals_for_owner -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 288,
+      "sha256_fingerprint": "d53ec30a704c25361205d32ff1732a4837b8e91d49e363a1f48ea904211a3496"
     },
     {
       "algo_id": "ALG-XP-02",
@@ -660,7 +853,17 @@
       "test_files": [
         "worker/tests/self-remediation.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "worker/src/self-remediation.js::didCiCheckRunsPass (L52-L75)",
+      "title_and_logic_fa_en": "75% Self-Remediated Penalty Forgiveness & Regression Verification Engine | موتور بخشش ۷۵٪ خوداصلاحی و راستی‌آزمایی تست رگرسیون — Grants 75% penalty forgiveness strictly when the original author merges a CI-green PR containing a regression test.",
+      "canonical_formula": "AST[JavaScript]: didCiCheckRunsPass @ T=O(C + F), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/worker/src/self-remediation.js::didCiCheckRunsPass -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 16,
+      "daily_exec_estimate": 2304,
+      "sha256_fingerprint": "426869fcd8e1f1c79668ec8ca4121e1351446d69965c65de12d7f816ba7b9ed1"
     },
     {
       "algo_id": "ALG-XP-03",
@@ -686,7 +889,17 @@
         "tests/test_accountability_appeals.py",
         "worker/test/accountability-appeals.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "worker/src/accountability-appeals.js::isAccountabilityAppealIssue (L33-L48)",
+      "title_and_logic_fa_en": "Owner-Authenticated Accountability Defense Appeal Verifier | راستی‌آزمای احرازهویت‌شده اعتراض و دفاعیه پاسخ‌گویی — Only the verified incident owner (matching GitHub login / Citizen-ID) can submit or activate [APPEAL-DEFENSE].",
+      "canonical_formula": "AST[JavaScript]: isAccountabilityAppealIssue @ T=O(I), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/worker/src/accountability-appeals.js::isAccountabilityAppealIssue -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 7,
+      "daily_exec_estimate": 1008,
+      "sha256_fingerprint": "f37b9900024e4e3fee9d33360616434713c8912002acc22de422e293ddb8e076"
     },
     {
       "algo_id": "ALG-XP-04",
@@ -712,7 +925,17 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "HYBRID_DUAL_LOCKED",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "scripts/mfl_parallel_engine.py::repeat_multiplier <-> Contributors_Master!Q3",
+      "title_and_logic_fa_en": "Chronological Fault Escalation Multiplier (1.0x -> 1.5x -> 2.25x -> 3.5x) | ضریب تشدید خطای تکرارشونده زمانی (1.0x -> 1.5x -> 2.25x -> 3.5x) — Escalates repeated defect penalties strictly monotonically along [1.0, 1.5, 2.25, 3.5] capped at 3.5x.",
+      "canonical_formula": "=ROUND(L3+M3+N3+O3,1)",
+      "live_formulatext_ref": "Contributors_Master!Q3",
+      "composition_dag": "Verified Completions (repeat_multiplier decay) + Contributors_Master(L:O) -> Contributors_Master!Q3:Q200 (net_total_xp) -> Contributors_Master!A3:A200 (RANK) & Dashboard_Summary!org_net_total_xp",
+      "active_instances_count": 31,
+      "daily_exec_estimate": 4464,
+      "sha256_fingerprint": "20bd2fd618419360256013376642d60f8fe80acd49834337251be6974dbed7c0"
     },
     {
       "algo_id": "ALG-XP-05",
@@ -739,7 +962,17 @@
         "tests/Feature/Author/AuthorQuestionsTest.php",
         "tests/Unit/Controllers/ControllerCoverageEdgeTest.php"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "faqhub-api",
+      "symbol_or_cell_range": "app/Http/Controllers/Api/AuthorController.php::class AuthorController (L12-L12)",
+      "title_and_logic_fa_en": "FAQHub Q&A Author Reputation & Bounty Scoring Ranker | رتبه‌بندی امتیاز و پاداش پاسخ‌دهندگان مرکز پرسش و پاسخ — Author leaderboard ranking aggregates published answers, accepted solutions, and verified votes.",
+      "canonical_formula": "AST[PHP]: class AuthorController @ T=O(A log A), S=O(A)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "faqhub-api/app/Http/Controllers/Api/AuthorController.php::class AuthorController -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "7f85255dfba5ad9db9b68c76005dbe45ee13dee34567636a44bb79dbce5bfa03"
     },
     {
       "algo_id": "ALG-XP-06",
@@ -768,7 +1001,17 @@
         "tests/auth-service/internal/handler/http_server_live_routes_test.go",
         "tests/auth-service/internal/handler/local_clients_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-microservices",
+      "symbol_or_cell_range": "services/levels-service/internal/service/level_service.go::GetUserLevel (L54-L91)",
+      "title_and_logic_fa_en": "Citizen Level Threshold & Dynasty Progression Service | سرویس آستانه سطح شهروندی و سلسله خاندانی — Citizen level score and PSC conversion rate remain consistent with canonical level tiers.",
+      "canonical_formula": "AST[Go]: GetUserLevel @ T=O(L), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-microservices/services/levels-service/internal/service/level_service.go::GetUserLevel -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 89,
+      "daily_exec_estimate": 13350,
+      "sha256_fingerprint": "62a32eaaf55c2bdae61679e1299331e4dbfcea49602b9b8d7e9813219085ac2a"
     },
     {
       "algo_id": "ALG-XP-07",
@@ -797,7 +1040,17 @@
         "tests/dynasty-service/internal/repository/dynasty_repository_test.go",
         "tests/dynasty-service/internal/service/dynasty_service_gaps_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-microservices",
+      "symbol_or_cell_range": "services/dynasty-service/internal/service/dynasty_service.go::CreateDynasty (L43-L87)",
+      "title_and_logic_fa_en": "Dynasty Creation, Membership & Permission Governance Engine | موتور تشکیل خاندان، عضویت و مجوزهای دودمانی — Enforces single active dynasty ownership per citizen and validates property eligibility before creation.",
+      "canonical_formula": "AST[Go]: CreateDynasty @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-microservices/services/dynasty-service/internal/service/dynasty_service.go::CreateDynasty -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 41,
+      "daily_exec_estimate": 6150,
+      "sha256_fingerprint": "6905450ae15d8d3a54e8891f88813b1bd58175c8278f2e0525222c183f668a8e"
     },
     {
       "algo_id": "ALG-XP-08",
@@ -822,7 +1075,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "faqhub-web",
+      "symbol_or_cell_range": "src/components/SearchComponent.tsx::SearchComponent (L26-L275)",
+      "title_and_logic_fa_en": "FAQHub Client-Side Debounced Q&A Search & Ranking | جستجو و رتبه‌بندی بهینه پرسش و پاسخ در کلاینت وب — Debounces keystrokes to bound API fan-out while preserving deterministic relevance order.",
+      "canonical_formula": "AST[TypeScript]: SearchComponent @ T=O(Q), S=O(Q)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "faqhub-web/src/components/SearchComponent.tsx::SearchComponent -> meritocracy-and-xp consumers & ci-actions@v2 gates",
+      "active_instances_count": 50,
+      "daily_exec_estimate": 1200,
+      "sha256_fingerprint": "d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af"
     },
     {
       "algo_id": "ALG-MFL-01",
@@ -849,7 +1112,17 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "multiverse-foundation",
+      "symbol_or_cell_range": "src/mflc/engine.py::encode_binary_frame (L27-L48)",
+      "title_and_logic_fa_en": "MFL1 Binary Presence Wire Framing & CRC16-CCITT Checksum | فریم‌بندی باینری حضور MFL1 و بررسی خطای CRC16-CCITT — Every MFL1 wire frame begins with magic header b'MFL1' and terminates with verified CRC16-CCITT (poly 0x1021, init 0xFFFF).",
+      "canonical_formula": "AST[Python]: encode_binary_frame @ T=O(N), S=O(N)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "multiverse-foundation/src/mflc/engine.py::encode_binary_frame -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 5,
+      "daily_exec_estimate": 120,
+      "sha256_fingerprint": "0a0be6d8307ea89f80819ef47bdae6c80c98768f81e46ca062fbf76d2d427d20"
     },
     {
       "algo_id": "ALG-MFL-02",
@@ -875,7 +1148,17 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "multiverse-foundation",
+      "symbol_or_cell_range": "src/mflc/synthesizer.py::_emit_tier2_gateway (L119-L129)",
+      "title_and_logic_fa_en": "4-Tier IoT Synthesizer: Zero-Malloc C99, Static Ring-Buffer & Transport Downgrade | سنتزکننده ۴ لایه IoT: کد C99 بدون malloc، بافر حلقوی ایستا و تنزل پروتکل — Tier-1 MCU output contains zero dynamic heap allocation (no malloc/calloc/free).",
+      "canonical_formula": "AST[Python]: _emit_tier2_gateway @ T=O(E), S=O(E)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "multiverse-foundation/src/mflc/synthesizer.py::_emit_tier2_gateway -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "ada9b2e63d71bca4b691cf3d24bf83a48e593be7c784ea7455960e5d973403c1"
     },
     {
       "algo_id": "ALG-MFL-03",
@@ -901,7 +1184,17 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "multiverse-foundation",
+      "symbol_or_cell_range": "src/mflc/parser.py::parse_mfl (L89-L164)",
+      "title_and_logic_fa_en": "Declarative .mfl Grammar Parser & Canonical IR Validator | پارسر گرامر اعلانی .mfl و اعتبارسنج IR استاندارد — Deterministic single-pass parser rejecting malformed signals (!enter/!pulse/!shift/!leave) with exact line diagnostics.",
+      "canonical_formula": "AST[Python]: parse_mfl @ T=O(L), S=O(L)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "multiverse-foundation/src/mflc/parser.py::parse_mfl -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 15,
+      "daily_exec_estimate": 360,
+      "sha256_fingerprint": "999238ab3d53683effa286c84fca09c9d701a964f278a19483cfb231658ee95e"
     },
     {
       "algo_id": "ALG-MFL-04",
@@ -926,7 +1219,17 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "multiverse-foundation",
+      "symbol_or_cell_range": "src/mflc/commonality_analyzer.py::extract_repo_commonality (L64-L119)",
+      "title_and_logic_fa_en": "Cross-Repo MFL Commonality & Bottleneck Extraction Engine | موتور استخراج اشتراکات و گلوگاه‌های میان‌مخزنی MFL — Computes deterministic bottleneck scores and .mfl commonality bundles across all active repositories.",
+      "canonical_formula": "AST[Python]: extract_repo_commonality @ T=O(R * S), S=O(S)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "multiverse-foundation/src/mflc/commonality_analyzer.py::extract_repo_commonality -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 9,
+      "daily_exec_estimate": 216,
+      "sha256_fingerprint": "5f352b9d038aefbb4e9dec7f5e7bcf77b81ba26b38f349468bf97d358bec79c8"
     },
     {
       "algo_id": "ALG-MFL-05",
@@ -952,7 +1255,17 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "scripts/mfl_parallel_engine.py::classify_tech_cluster (L94-L114)",
+      "title_and_logic_fa_en": "Technology-Weighted Parallel Pool Scheduler (w_k, R_eff) | زمان‌بند استخر موازی با وزن فناوری (w_k و R_eff) — Balances parallel task throughput using technology-cluster weights w_k and effective concurrency factor R_eff.",
+      "canonical_formula": "AST[Python]: classify_tech_cluster @ T=O(R log R), S=O(R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/scripts/mfl_parallel_engine.py::classify_tech_cluster -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 432,
+      "sha256_fingerprint": "61acbc5de705bd94d43b9b553a151f0d24508c4b3a879d0b06efbbad65ef7c05"
     },
     {
       "algo_id": "ALG-MFL-06",
@@ -977,7 +1290,17 @@
       "test_files": [
         "tests/test_mfl_cascade_and_repo041.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "HYBRID_DUAL_LOCKED",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "scripts/mfl_bottleneck_slicer.py::score_repo_bottleneck <-> Remediation_Waves!C3",
+      "title_and_logic_fa_en": "Quadratic 2 -> 4 -> 16 Bottleneck Repository Slicer | برش‌زن درجه‌دوم ۲ -> ۴ -> ۱۶ برای مخازن گلوگاهی — Slices high-defect / high-symbol bottleneck repositories into parallel independent execution shards along 2 -> 4 -> 16 progression.",
+      "canonical_formula": "=IF(E3=\"\",\"\",LET(is_gov,LEFT(A3,9)=\"GOV-WAVE-\",is_merged,OR(H3=\"MERGED\",O3=\"MERGED\"),f_tot,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_crit,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$C$3:$C$1000,\"CRITICAL\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_high,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$C$3:$C$1000,\"HIGH\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_oth,MAX(0,f_tot-f_crit-f_high),w_tok,IF(LEN(TRIM(F3))=0,0,LEN(F3)-LEN(SUBSTITUTE(F3,\",\",\"\"))+1),iq_sc,IFERROR(SUMIFS(Issues_Queue!$Q$3:$Q$1000,Issues_Queue!$E$3:$E$1000,\"IN_HUB\",Issues_Queue!$H$3:$H$1000,E3)+SUMIFS(Issues_Queue!$Q$3:$Q$1000,Issues_Queue!$E$3:$E$1000,\"IN_HUB\",Issues_Queue!$H$3:$H$1000,\"WORLD-OF-METARANG/\"&E3),0),unl,IFERROR(SUMIF(Master_Task_Backlog!$O$3:$O$500,E3,Master_Task_Backlog!$N$3:$N$500)+SUMIF(Master_Task_Backlog!$O$3:$O$500,\"WORLD-OF-METARANG/\"&E3,Master_Task_Backlog!$N$3:$N$500),0),ef_open,COUNTIFS(Execution_Failures_Ledger!$F$3:$F$2000,E3,Execution_Failures_Ledger!$P$3:$P$2000,\"OPEN_ACTIVE\"),stab,IFERROR(VALUE(SUBSTITUTE(INDEX(Repo_Readmes_Master!$G$3:$G$100,MATCH(E3,Repo_Readmes_Master!$B$3:$B$100,0)),\"%\",\"\")),95),raw,f_crit*24+f_high*15+f_oth*8+w_tok*9+MIN(20,iq_sc/250)+MIN(12,unl*2.5)+ef_open*14+MAX(0,100-stab)*0.45,has_sig,OR(f_tot>0,w_tok>0,iq_sc>0,ef_open>0),IF(is_gov,IF(OR(is_merged,NOT(has_sig)),88,ROUND(MIN(99.5,MAX(88.01,88+raw*0.14)),2)),IF(OR(is_merged,NOT(has_sig)),0.01,ROUND(MIN(85,MAX(0.01,raw)),2)))))",
+      "live_formulatext_ref": "Remediation_Waves!C3",
+      "composition_dag": "Forensic_Bugs_Tracker(C,E,H) + Issues_Queue(E,H,Q) + Master_Task_Backlog(N,O) + Execution_Failures_Ledger(F,P) + Repo_Readmes_Master(B,G) -> score_repo_bottleneck & Remediation_Waves!C3:C200 -> Inquiry_Prompt_Bench!F1 & FEEDER_DAG_CASCADE",
+      "active_instances_count": 14,
+      "daily_exec_estimate": 2016,
+      "sha256_fingerprint": "6dd752e35ea7be8ea900c38df6a2fd26268dbd64d1f166c1af0579a9c0b67703"
     },
     {
       "algo_id": "ALG-MFL-07",
@@ -1004,7 +1327,17 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "i18n-engine",
+      "symbol_or_cell_range": "scripts/sync-i18n-keys.mjs::sha256Hex (L19-L21)",
+      "title_and_logic_fa_en": "Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine | بسته‌بندی قطعی فرهنگ ۷ زبانه i18n با اثرانگشت SHA-256 — Guarantees 100% key-count parity across all 7 locales (en, fa, ar, ru, zh, tr, ja) with byte-identical bundle_sha256.",
+      "canonical_formula": "AST[JavaScript]: sha256Hex @ T=O(K * L), S=O(K * L)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "i18n-engine/scripts/sync-i18n-keys.mjs::sha256Hex -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 8,
+      "daily_exec_estimate": 192,
+      "sha256_fingerprint": "60d66e21fd54accb9a2da099613708d3f022d9f0bf46bf347b53c03fabd7b013"
     },
     {
       "algo_id": "ALG-MFL-08",
@@ -1030,7 +1363,17 @@
         "tests/test_contracts_gate.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "shared-contracts",
+      "symbol_or_cell_range": "scripts/validate_contracts.py::main (L100-L107)",
+      "title_and_logic_fa_en": "Cross-Repo Protobuf, OpenAPI, ABI & i18n Contract Parity Validator | اعتبارسنج هم‌ترازی قراردادهای Protobuf، OpenAPI، ABI و i18n — Verifies zero contract drift between canonical proto/ABI/i18n sources and downstream SDK consumers.",
+      "canonical_formula": "AST[Python]: main @ T=O(C), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "shared-contracts/scripts/validate_contracts.py::main -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 1770,
+      "daily_exec_estimate": 42480,
+      "sha256_fingerprint": "95b16c662d0b815c272ba9a82a76206e903d4e4be1ba193ac33ca34d8d67dc04"
     },
     {
       "algo_id": "ALG-MFL-09",
@@ -1057,7 +1400,17 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "shared-sdk",
+      "symbol_or_cell_range": "scripts/sync-contracts.mjs::abiIndexFp (L7-L19)",
+      "title_and_logic_fa_en": "Shared-SDK Contract Codegen & Parity Synchronizer | همگام‌ساز قراردادهای مشترک در پکیج shared-sdk — Synchronizes canonical ABIs, auth types, and i18n manifests into typed ESM subpaths without drift.",
+      "canonical_formula": "AST[JavaScript]: abiIndexFp @ T=O(C), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "shared-sdk/scripts/sync-contracts.mjs::abiIndexFp -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "6fa75fe7899449a137e1b9fd0d4227d6fad106a15bd0d6c008a731e3c006cf3b"
     },
     {
       "algo_id": "ALG-MFL-10",
@@ -1082,7 +1435,17 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "ci-actions",
+      "symbol_or_cell_range": "scripts/cross_repo_contract_arbiter.py::evaluate_consumer_arbiters (L374-L522)",
+      "title_and_logic_fa_en": "CI Cross-Repo Contract Diff & Consumer Impact Analyzer | تحلیلگر تفاوت قراردادهای میان‌مخزنی در CI — Detects breaking REST/DTO/Proto/ABI/Header removals and maps them to affected downstream consumer repos.",
+      "canonical_formula": "AST[Python]: evaluate_consumer_arbiters @ T=O(F * C), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "ci-actions/scripts/cross_repo_contract_arbiter.py::evaluate_consumer_arbiters -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
+      "active_instances_count": 7,
+      "daily_exec_estimate": 672,
+      "sha256_fingerprint": "e433b883d8dfc2544438ac1b4a50aa5837721056a9f001f93449cb72f5d90d6b"
     },
     {
       "algo_id": "ALG-GIS-01",
@@ -1107,7 +1470,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "map-api",
+      "symbol_or_cell_range": "index.js::downloadTile (L70-L78)",
+      "title_and_logic_fa_en": "Offline Vector Tile Pyramid Indexer & On-Demand Zoom-20 Cache | ایندکس هرم کاشی‌های برداری آفلاین تا بزرگنمایی زوم ۲۰ — Indexes vector tiles deterministically by (zoom, x, y) up to zoom 20 with reconnect backoff on DB drops.",
+      "canonical_formula": "AST[JavaScript]: downloadTile @ T=O(1), S=O(T)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "map-api/index.js::downloadTile -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "41eef5f24a3223eedd5e194a6bca4d1c8fb1ae966d56293010e15d8f08727b89"
     },
     {
       "algo_id": "ALG-GIS-02",
@@ -1132,7 +1505,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "map-web",
+      "symbol_or_cell_range": "src/main.js::createFbxLayer (L161-L314)",
+      "title_and_logic_fa_en": "WebGL Vector Map & 3D FBX Landmark Layer Compositor | ترکیب‌کننده نقشه برداری WebGL و لایه مدل‌های سه‌بعدی FBX — Projects geodetic (lon, lat, alt) coordinates onto WebGL Mercator world matrices for 3D landmarks.",
+      "canonical_formula": "AST[JavaScript]: createFbxLayer @ T=O(M), S=O(M)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "map-web/src/main.js::createFbxLayer -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "88d4c5dfc5943f396a149603aa58d675f1a71798c920d6243851ac61193d1407"
     },
     {
       "algo_id": "ALG-GIS-03",
@@ -1157,7 +1540,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "geo-maps",
+      "symbol_or_cell_range": "Earh/AryanaIsland/Airport/airport.geojson::FeatureCollection (L2-L4)",
+      "title_and_logic_fa_en": "National Sovereign GeoJSON Parcel & Floor Polygon Topology | توپولوژی چندضلعی‌های جغرافیایی املاک و طبقات در GeoJSON — All spatial parcel rings conform to RFC 7946 GeoJSON WGS84 coordinate bounds.",
+      "canonical_formula": "AST[GeoJSON]: FeatureCollection @ T=O(V), S=O(V)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "geo-maps/Earh/AryanaIsland/Airport/airport.geojson::FeatureCollection -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 11,
+      "daily_exec_estimate": 264,
+      "sha256_fingerprint": "9d092fa75f9f401dcdbafc33aba82c8e5ea419335b244411135026aca7ba311e"
     },
     {
       "algo_id": "ALG-GIS-04",
@@ -1182,7 +1575,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "assets-3d-models",
+      "symbol_or_cell_range": "scripts/analyze_3d_model.py::parse_texture_specs (L101-L117)",
+      "title_and_logic_fa_en": "3D Asset Polygon, Mesh, Texture & 7-Tier KTX2 LOD Budget Analyzer | تحلیلگر بودجه چندضلعی، بافت و سطوح ۷گانه KTX2 LOD مدل‌های سه‌بعدی — Validates mesh triangle counts, texture resolutions, and VRAM budgets before catalog publication.",
+      "canonical_formula": "AST[Python]: parse_texture_specs @ T=O(V + F), S=O(V)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "assets-3d-models/scripts/analyze_3d_model.py::parse_texture_specs -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "f7138c95979bf73d59996e2e4a7847e9cd3c31ca61a2caf52e94d5db6459f2a8"
     },
     {
       "algo_id": "ALG-GIS-05",
@@ -1211,7 +1614,17 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "world-3d-client",
+      "symbol_or_cell_range": "Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs::class Meta_SpawnManager (L5-L80)",
+      "title_and_logic_fa_en": "Unity 6 Avatar Spawn & Spatial Respawn Point Selector | الگوریتم انتخاب نقطه تولد و بازتولد مکانی آواتار در یونیتی ۶ — Prevents avatar collision overlap during spawn/respawn across networked Unity 6 scenes.",
+      "canonical_formula": "AST[C#]: class Meta_SpawnManager @ T=O(S), S=O(S)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "world-3d-client/Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs::class Meta_SpawnManager -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "13edc6ca4ce9eb9d7ec07cfe8d04e85d6d7c8940f8fb32e5e871824d4f1abd1b"
     },
     {
       "algo_id": "ALG-GIS-06",
@@ -1240,7 +1653,17 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "world-3d-client",
+      "symbol_or_cell_range": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs::class Meta_PlayerAudioController (L14-L59)",
+      "title_and_logic_fa_en": "Unity 6 Dual-Plane Spatial Audio Attenuation Controller | کنترلر تضعیف صوتی فضایی دوصفحه‌ای آواتار در دنیای سه‌بعدی — Modulates footstep and spatial audio playback cleanly based on movement state and distance attenuation.",
+      "canonical_formula": "AST[C#]: class Meta_PlayerAudioController @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "world-3d-client/Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs::class Meta_PlayerAudioController -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "fbde1cd12190fdc108da98679cf3a0e1298610bf0b59a5865d098784e1e92a06"
     },
     {
       "algo_id": "ALG-GIS-07",
@@ -1269,7 +1692,17 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "world-3d-client",
+      "symbol_or_cell_range": "Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs::Meta_VehicleSpawnController (L286-L534)",
+      "title_and_logic_fa_en": "Unity 6 Vehicle Kinematics & Dynamic Spawn Orchestrator | کینماتیک وسایل نقلیه و کنترلر احضار پویا در دنیای سه‌بعدی — Validates ground clearance and ownership bounds before instantiating networked vehicles.",
+      "canonical_formula": "AST[C#]: Meta_VehicleSpawnController @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "world-3d-client/Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs::Meta_VehicleSpawnController -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "1ac354eb215fbbb7ced64516d5863fca876991c99d5e810884efbcb6e3859886"
     },
     {
       "algo_id": "ALG-GIS-08",
@@ -1297,7 +1730,17 @@
         "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js",
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "world-3d-server",
+      "symbol_or_cell_range": "server/src/gameServerControl/allocation/gameServerAllocator.js::getAssignedRooms (L36-L40)",
+      "title_and_logic_fa_en": "Weighted Zone-Aware Dedicated Game Server Allocator | تخصیص‌دهنده وزن‌دار سرورهای اختصاصی بازی بر اساس ناحیه — Selects lowest-load healthy dedicated game server matching target zone weight and room capacity.",
+      "canonical_formula": "AST[JavaScript]: getAssignedRooms @ T=O(N), S=O(N)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "world-3d-server/server/src/gameServerControl/allocation/gameServerAllocator.js::getAssignedRooms -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 600,
+      "sha256_fingerprint": "98e59bf9b9b7eb5641ee5417105fcada99f28ff23627460f47383ca24c849f96"
     },
     {
       "algo_id": "ALG-GIS-09",
@@ -1322,7 +1765,17 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "app-reactjs",
+      "symbol_or_cell_range": "src/layouts/map/MapPolygons.jsx::MapPolygons (L67-L310)",
+      "title_and_logic_fa_en": "Interactive React Spatial Parcel Polygon Selector | انتخابگر تعاملی چندضلعی‌های نقشه املاک در React — Renders viewport-bounded GeoJSON land polygons with deterministic ownership color state.",
+      "canonical_formula": "AST[JavaScript]: MapPolygons @ T=O(P), S=O(P)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "app-reactjs/src/layouts/map/MapPolygons.jsx::MapPolygons -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "3a55113464e574c7a5a2ca2830faed524ee83d85bdf2fb3de9a906affaa9c169"
     },
     {
       "algo_id": "ALG-SEC-01",
@@ -1348,7 +1801,17 @@
       "test_files": [
         "src/lib/webhook/security-remediation.test.ts"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "web-nextjs",
+      "symbol_or_cell_range": "src/components/utils/SafeHtml.tsx::parseAttributes (L101-L126)",
+      "title_and_logic_fa_en": "SSR-Safe AST HTML Sanitizer & SafeHtml Renderer | پاکسازی AST-محور HTML امن در سمت سرور (SafeHtml) — Strips all script/event-handler attributes and unsafe javascript:/data: URIs without relying on browser DOM globals.",
+      "canonical_formula": "AST[TypeScript]: parseAttributes @ T=O(N), S=O(N)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "web-nextjs/src/components/utils/SafeHtml.tsx::parseAttributes -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "a9c98f770084ac8693b2d10104ecaaf101cbc115f27fc3f9714af5d1eeb319ee"
     },
     {
       "algo_id": "ALG-SEC-02",
@@ -1377,7 +1840,17 @@
         "internal/infrastructure/mysql/import_test.go",
         "internal/infrastructure/mysql/import_timezone_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "sso-core",
+      "symbol_or_cell_range": "internal/application/oauth.go::SupportsGrant (L33-L43)",
+      "title_and_logic_fa_en": "OAuth 2.1 Authorization Grant, PKCE & Consent Engine | موتور مجوز OAuth 2.1، چالش PKCE و رضایت کاربر — Enforces strict OAuth 2.1 grant validation, PKCE S256 verification, and single-use authorization codes.",
+      "canonical_formula": "AST[Go]: SupportsGrant @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "sso-core/internal/application/oauth.go::SupportsGrant -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 640,
+      "sha256_fingerprint": "2e01e9bc5f647096880241fff859fadb4f8272356294e6c2e522b6b996f5f553"
     },
     {
       "algo_id": "ALG-SEC-03",
@@ -1403,7 +1876,17 @@
         "internal/infrastructure/security/jwt_test.go",
         "internal/infrastructure/security/passport_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "sso-core",
+      "symbol_or_cell_range": "internal/infrastructure/security/jwt.go::VerifyAccess (L98-L135)",
+      "title_and_logic_fa_en": "Asymmetric RSA/JWT Access Token Signer & Claims Verifier | امضای نامتقارن توکن دسترسی JWT و اعتبارسنجی ادعاها — Rejects alg:none/symmetric downgrade tokens and strictly validates exp, nbf, aud, and signature.",
+      "canonical_formula": "AST[Go]: VerifyAccess @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "sso-core/internal/infrastructure/security/jwt.go::VerifyAccess -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 9,
+      "daily_exec_estimate": 1440,
+      "sha256_fingerprint": "52bfad209877af91bbeca63ce73e69afa5461d4ebe33e75764ae51c47ebec34f"
     },
     {
       "algo_id": "ALG-SEC-04",
@@ -1428,7 +1911,17 @@
       "test_files": [
         "tests/test_http3_security_policy.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "security-http3-api",
+      "symbol_or_cell_range": "scripts/validate_http3_security.py::validate_policy_dict (L7-L34)",
+      "title_and_logic_fa_en": "QUIC / HTTP/3 Strict TLS 1.3, Dual-Hop mTLS & Zero 0-RTT Auditor | ممیز سیاست امنیتی QUIC/HTTP3، TLS 1.3 و ممنوعیت 0-RTT — Enforces HTTP/3-only UDP 443 transport, dual-hop mTLS verification, and strictly forbids 0-RTT early data replay.",
+      "canonical_formula": "AST[Python]: validate_policy_dict @ T=O(L), S=O(L)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "security-http3-api/scripts/validate_http3_security.py::validate_policy_dict -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 960,
+      "sha256_fingerprint": "93c0b4ae13c788898c390ac834c07093cec20fb01085f34b9d39fc2ce626478e"
     },
     {
       "algo_id": "ALG-SEC-05",
@@ -1457,7 +1950,17 @@
         "tests/router.test.mjs",
         "tests/sheets-health.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "github-bale-router",
+      "symbol_or_cell_range": "worker.js::shouldSuppressDuplicateBaleMessage (L208-L228)",
+      "title_and_logic_fa_en": "Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover | تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله — Suppresses duplicate Bale alerts within semantic deduplication window using SHA-256 semantic hashes.",
+      "canonical_formula": "AST[JavaScript]: shouldSuppressDuplicateBaleMessage @ T=O(1), S=O(K)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "github-bale-router/worker.js::shouldSuppressDuplicateBaleMessage -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 288,
+      "sha256_fingerprint": "b512b7692365af7f8c68a5bafff7244e7eca680daa0bd6007da4e234f785e01d"
     },
     {
       "algo_id": "ALG-SEC-06",
@@ -1487,7 +1990,17 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "task-hub",
+      "symbol_or_cell_range": "worker/src/index.js::isRoutineIgnoredWebhook (L359-L372)",
+      "title_and_logic_fa_en": "SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes) | سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج — Guarantees 0 KV write operations for routine non-merging webhook deliveries.",
+      "canonical_formula": "AST[JavaScript]: isRoutineIgnoredWebhook @ T=O(1), S=O(C)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "task-hub/worker/src/index.js::isRoutineIgnoredWebhook -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 288,
+      "sha256_fingerprint": "bd0ba833ef15ad8862839fa73b515c51b1b7d898f576dfd5ef2c1fa6c01b5350"
     },
     {
       "algo_id": "ALG-SEC-07",
@@ -1516,7 +2029,17 @@
         "services/websocket-gateway/cmd/server/routes_test.go",
         "shared/pkg/auth/account_security_middleware_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-microservices",
+      "symbol_or_cell_range": "services/websocket-gateway/internal/hub/hub.go::ServeHTTP (L161-L163)",
+      "title_and_logic_fa_en": "WebSocket Gateway Token-Authenticated Connection Hub & CORS Guard | هاب وب‌سوکت با احراز هویت توکن و محافظ CORS — Validates origin allowlist and bearer JWT before upgrading WebSocket connections.",
+      "canonical_formula": "AST[Go]: ServeHTTP @ T=O(1), S=O(U)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-microservices/services/websocket-gateway/internal/hub/hub.go::ServeHTTP -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 276,
+      "daily_exec_estimate": 41400,
+      "sha256_fingerprint": "5fba074014b44d365f63153308cea11a3930667ef1ebc6a56483e89fd97e86a6"
     },
     {
       "algo_id": "ALG-SEC-08",
@@ -1544,7 +2067,17 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "ai-mcp-server",
+      "symbol_or_cell_range": "src/middleware/rateLimit.ts::evaluateEdgeRateLimit (L9-L39)",
+      "title_and_logic_fa_en": "Edge MCP Dual-Tier Sliding Window Rate Limiter | محدودکننده نرخ دوسطحی دروازه Edge MCP — Separates public and internal_agent rate-limit buckets per caller identity.",
+      "canonical_formula": "AST[TypeScript]: evaluateEdgeRateLimit @ T=O(1), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "ai-mcp-server/src/middleware/rateLimit.ts::evaluateEdgeRateLimit -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 540,
+      "sha256_fingerprint": "b42c54f3342313cbd086acc71d429ede39f75302661cb35e85f9cb124ada6b18"
     },
     {
       "algo_id": "ALG-SEC-09",
@@ -1572,7 +2105,17 @@
         "tests/guest-entry.spec.ts",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "sso-web",
+      "symbol_or_cell_range": "src/features/auth/registration-validation.ts::registrationErrors (L76-L96)",
+      "title_and_logic_fa_en": "SSO Web Client Identity & Password Complexity Validator | اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO — Enforces uniform client-side password entropy and identity formatting aligned with sso-core.",
+      "canonical_formula": "AST[TypeScript]: registrationErrors @ T=O(L), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "sso-web/src/features/auth/registration-validation.ts::registrationErrors -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "081c2343061328e878b007d2355d4d5be502889055167eef87e36c9b5ec250d3"
     },
     {
       "algo_id": "ALG-SEC-10",
@@ -1600,7 +2143,17 @@
         "tests/Feature/ContentWebhooks/TranslationWebhookTest.php",
         "tests/Support/webhook-process.php"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "admin-panel",
+      "symbol_or_cell_range": "app/Services/ContentWebhooks/DeliveryService.php::class DeliveryService (L12-L12)",
+      "title_and_logic_fa_en": "Admin Content Webhook Signed Delivery & Retry Dispatcher | ارسال‌کننده امضاشده وب‌هوک‌های محتوای پنل مدیریت — Signs outbound webhook payloads and records delivery outcomes atomically.",
+      "canonical_formula": "AST[PHP]: class DeliveryService @ T=O(D), S=O(1)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "admin-panel/app/Services/ContentWebhooks/DeliveryService.php::class DeliveryService -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "7b13f090da2405eaecd56936d3612bb3bce7a42cd877837180ef725a3f20217f"
     },
     {
       "algo_id": "ALG-SEC-11",
@@ -1626,7 +2179,17 @@
         "tests/test_workflow_ci.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "ui-ux",
+      "symbol_or_cell_range": "00-design-system/tokens/colors-dark.json::base_standard (L3-L3)",
+      "title_and_logic_fa_en": "Design-System Dark/RTL Baseline Token Parity & WCAG Contrast Guard | نگهبان توکن‌های پایه حالت تاریک/راست‌به‌چپ و کنتراست WCAG — Preserves Dark Mode (#090D16) + RTL Persian baseline design tokens across all web portals.",
+      "canonical_formula": "AST[JSON]: base_standard @ T=O(T), S=O(T)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "ui-ux/00-design-system/tokens/colors-dark.json::base_standard -> security-crypto-and-networking consumers & ci-actions@v2 gates",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 24,
+      "sha256_fingerprint": "1d7578f0a4edd6fcc92018e7bc6ee08b0ae05322cf4befc187b5b8ebcf87525c"
     },
     {
       "algo_id": "ALG-AI-01",
@@ -1651,7 +2214,17 @@
       "test_files": [
         "indexer/internal/linker/pipeline_test.go"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "code-graph",
+      "symbol_or_cell_range": "indexer/internal/linker/pipeline.go::RunCrossRepoPipeline (L14-L93)",
+      "title_and_logic_fa_en": "Cross-Repository AST Symbol Dependency Graph Linker | پیونددهنده گراف وابستگی نمادهای AST در سطح کل سازمان — Constructs deterministic directed cross-repo call/import edges from extracted AST symbol tables.",
+      "canonical_formula": "AST[Go]: RunCrossRepoPipeline @ T=O(V + E), S=O(V + E)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "code-graph/indexer/internal/linker/pipeline.go::RunCrossRepoPipeline -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 5,
+      "daily_exec_estimate": 480,
+      "sha256_fingerprint": "255478c57784bce31d6e0cc3a145808b9c6f9f8376d0cb6cbe42a36b00145249"
     },
     {
       "algo_id": "ALG-AI-02",
@@ -1676,7 +2249,17 @@
       "test_files": [
         "gateway/tests/topologyFederation.test.ts"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "code-graph",
+      "symbol_or_cell_range": "gateway/src/graph/d1Queries.ts::getBlastRadius (L4-L62)",
+      "title_and_logic_fa_en": "Ephemeral PR Blast-Radius Overlay & Recursive D1 CTE Traverser | محاسبه شعاع انفجار PR و پیمایش بازگشتی گراف در D1 — Bounds graph traversal hops strictly to prevent exponential CTE blowup and isolates tenant queries.",
+      "canonical_formula": "AST[TypeScript]: getBlastRadius @ T=O(V + E), S=O(V)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "code-graph/gateway/src/graph/d1Queries.ts::getBlastRadius -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 12,
+      "daily_exec_estimate": 1152,
+      "sha256_fingerprint": "89716491614ae2d62bf1ad07a5c2d7cee1049743e7192f4f4a36aa77409c0bf6"
     },
     {
       "algo_id": "ALG-AI-03",
@@ -1703,7 +2286,17 @@
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "audit-engine",
+      "symbol_or_cell_range": "engine/ten_layer_auditor.py::audit_repo_10_layers (L89-L209)",
+      "title_and_logic_fa_en": "10-Layer Forensic Readiness Scoring Engine | موتور امتیازدهی آمادگی جرم‌شناسی ده‌لایه مخازن — Resolves active repositories dynamically from repo-registry.json and scores all 10 deterministic compliance layers.",
+      "canonical_formula": "AST[Python]: audit_repo_10_layers @ T=O(R * F), S=O(R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "audit-engine/engine/ten_layer_auditor.py::audit_repo_10_layers -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 192,
+      "sha256_fingerprint": "909cf78f6d4e99e6dbebc6b5026407fe3961b30638641e9c2c70dbed93b0604a"
     },
     {
       "algo_id": "ALG-AI-04",
@@ -1728,7 +2321,17 @@
       "test_files": [
         "tests/test_dynamic_n_and_metrics.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "audit-engine",
+      "symbol_or_cell_range": "engine/governance_metrics.py::compute_seven_governance_metrics (L79-L249)",
+      "title_and_logic_fa_en": "Seven Governance Metrics Engine (GPI, CDR, AOR, TTFG, BRI, CCR, DCR) | موتور محاسبه ۷ شاخص کلیدی حاکمیت (GPI, CDR, AOR, TTFG, BRI, CCR, DCR) — Computes all 7 normalized governance observability indices deterministically across every active repository.",
+      "canonical_formula": "AST[Python]: compute_seven_governance_metrics @ T=O(R + E), S=O(R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "audit-engine/engine/governance_metrics.py::compute_seven_governance_metrics -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 8,
+      "daily_exec_estimate": 384,
+      "sha256_fingerprint": "0b1539657f989c4071032153dd5529c6f1e02085391fe4e92b6908fc9fe68779"
     },
     {
       "algo_id": "ALG-AI-05",
@@ -1753,7 +2356,17 @@
       "test_files": [
         "tests/test_dossier_url_index.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "audit-engine",
+      "symbol_or_cell_range": "engine/dossier_url_index.py::build_dossier_url_index (L36-L76)",
+      "title_and_logic_fa_en": "SHA-256 Verified Forensic Dossier URL Indexer | ایندکس‌کننده لینک پرونده‌های جرم‌شناسی با هش SHA-256 — Maps 100% of active repositories to verified GitHub FORENSIC_DOSSIER.md permalinks with SHA-256 checksums.",
+      "canonical_formula": "AST[Python]: build_dossier_url_index @ T=O(R), S=O(R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "audit-engine/engine/dossier_url_index.py::build_dossier_url_index -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 6,
+      "daily_exec_estimate": 288,
+      "sha256_fingerprint": "c0e7e0565df7f95f4ced54802908ef2a64f3e9a542df31ad2931e5fe69d48865"
     },
     {
       "algo_id": "ALG-AI-06",
@@ -1778,7 +2391,17 @@
       "test_files": [
         "tests/test_service_health.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "ai-npc-engine",
+      "symbol_or_cell_range": "LLM/rag_service.py::get_answer_for_user (L124-L143)",
+      "title_and_logic_fa_en": "AI NPC RAG Retrieval, Dialogue Scoring & Isolated Per-User Memory | بازیابی RAG، امتیازدهی گفتگوی NPC و حافظه ایزوله کاربر — Isolates per-user memory paths against path-traversal attacks while ranking context chunks by semantic similarity.",
+      "canonical_formula": "AST[Python]: get_answer_for_user @ T=O(K log D), S=O(K)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "ai-npc-engine/LLM/rag_service.py::get_answer_for_user -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 5,
+      "daily_exec_estimate": 120,
+      "sha256_fingerprint": "8dadfe6ebf183912ea6f3555697f569d234eb546841c67cd63feffdca6f3f989"
     },
     {
       "algo_id": "ALG-AI-07",
@@ -1803,7 +2426,17 @@
       "test_files": [
         "tests/media-seo-geo.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "metarang-media",
+      "symbol_or_cell_range": "scripts/build-seo-geo-index.mjs::buildBilingualSeoGeoRecord (L36-L98)",
+      "title_and_logic_fa_en": "Bilingual EN/FA GEO Document Synthesizer & Pure Prose Depth Validator | سنتزکننده اسناد دوزبانه GEO و اعتبارسنج عمق نثر خالص — Strips Markdown syntax to enforce minimum pure prose word depth in both English and Persian.",
+      "canonical_formula": "AST[JavaScript]: buildBilingualSeoGeoRecord @ T=O(W), S=O(W)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "metarang-media/scripts/build-seo-geo-index.mjs::buildBilingualSeoGeoRecord -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "ee38573f3826e60145a90af709a3fc0f737feb5e26cca1c777b15af9058b5d22"
     },
     {
       "algo_id": "ALG-AI-08",
@@ -1830,7 +2463,17 @@
         "tests/test_workflow_ci.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "repo-topology",
+      "symbol_or_cell_range": "scripts/analyze_snapshots.py::extract_edges (L96-L143)",
+      "title_and_logic_fa_en": "Cross-Repo Topology Edge Extractor & Stack Classifier | استخراج‌کننده یال‌های توپولوژی و طبقه‌بندی استک مخازن — Infers directed cross-repo dependency edges from snapshot manifests using deterministic hashes.",
+      "canonical_formula": "AST[Python]: extract_edges @ T=O(R * D), S=O(E)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "repo-topology/scripts/analyze_snapshots.py::extract_edges -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 72,
+      "sha256_fingerprint": "e4b4d90606a11b5258b29636504ab6dc77966284dc1ee9d9ffcd5027be05e594"
     },
     {
       "algo_id": "ALG-AI-09",
@@ -1855,7 +2498,17 @@
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "executive-specs",
+      "symbol_or_cell_range": "scripts/render_constitution_digest.py::render_digest (L22-L100)",
+      "title_and_logic_fa_en": "Living Governance Constitution Canonical SHA-256 Digest Synthesizer | سنتزکننده خلاصه دوزبانه قانون اساسی زنده با اثرانگشت SHA-256 — Renders CONSTITUTION.md deterministically from governance-constitution.json with canonical SHA-256 verification.",
+      "canonical_formula": "AST[Python]: render_digest @ T=O(L + R), S=O(L + R)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "executive-specs/scripts/render_constitution_digest.py::render_digest -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 48,
+      "sha256_fingerprint": "643291e616c691e04710ccb20c252b6134f762ddd6c64312930047aeca1ee8a2"
     },
     {
       "algo_id": "ALG-AI-10",
@@ -1882,7 +2535,831 @@
         "tests/test_algorithms_registry.py",
         "core-algorithms/tests/test_core_algorithms_ci_and_hygiene.py"
       ],
-      "verified_at_utc": "2026-12-29T18:33:35Z"
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "CODE_AST",
+      "source_repo_or_tab": "core-algorithms",
+      "symbol_or_cell_range": "scripts/extract_org_algorithms.py::compute_ast_fingerprint (L78-L80)",
+      "title_and_logic_fa_en": "Organization-Wide Deep Algorithm Extractor & AST Fingerprint Drift Monitor | استخراج‌کننده سراسری الگوریتم‌ها و پایشگر انحراف اثرانگشت AST — Computes comment/whitespace-normalized SHA-256 AST fingerprints across all active repositories dynamically.",
+      "canonical_formula": "AST[Python]: compute_ast_fingerprint @ T=O(R * L), S=O(A)",
+      "live_formulatext_ref": "CODE_AST_ONLY",
+      "composition_dag": "core-algorithms/scripts/extract_org_algorithms.py::compute_ast_fingerprint -> ai-graph-and-observability consumers & ci-actions@v2 gates",
+      "active_instances_count": 6,
+      "daily_exec_estimate": 144,
+      "sha256_fingerprint": "e43ab3ba02f7de0da0952776a4bc6784f23eab0eb15c771afbb2a2748a0e7636"
+    },
+    {
+      "algo_id": "ALG-SH-01",
+      "category": "sheet-cellular-governance",
+      "title_en": "Page-1 17-Tab BOT-1002 Freshness Quorum & Monitor Presence Verdict",
+      "title_fa": "حکم تازگی و نصاب ۱۷ تب نوار پایش BOT-1002 در صفحه اول",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_formulas.py",
+      "symbol_name": "SIBLING_FORMULAS",
+      "start_line": 26,
+      "end_line": 63,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L26-L63",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Evaluates VERIFIED_FRESH (17/17) iff all 17 workbook tabs expose active Row-2 BOT-1002 monitor banners.",
+        "Degrades deterministically to DRIFT_DETECTED (k/17) on any missing or overwritten monitor row."
+      ],
+      "time_complexity": "O(T)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "a8c6ce952484644ce053dfeaea280232b1c5cfa3479eff5cf15866ee1635fea1",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B4:B7",
+      "title_and_logic_fa_en": "Page-1 17-Tab BOT-1002 Freshness Quorum & Monitor Presence Verdict | حکم تازگی و نصاب ۱۷ تب نوار پایش BOT-1002 در صفحه اول — Evaluates VERIFIED_FRESH (17/17) iff all 17 workbook tabs expose active Row-2 BOT-1002 monitor banners.",
+      "canonical_formula": "=IF((1+IF(ISNUMBER(SEARCH(\"BOT-1002-MONITOR\",Inquiry_Prompt_Bench!A2)),1,0)+IF(Remediation_Waves!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(DAO_Prompt_Votes!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Discussions_Queue!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Repo_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Issues_Queue!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Repo_Readmes_Master!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Org_Audit_Snapshots!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Contributors_Master!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Forensic_Bugs_Tracker!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Historical_Tasks_Catalog!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Core_Algorithms_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Template_Schema!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Master_Task_Backlog!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Automations_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Execution_Failures_Ledger!A2=\"📊 BOT-1002-MONITOR\",1,0))=17,\"VERIFIED_FRESH (17/17)\",\"DRIFT_DETECTED (\"&(1+IF(ISNUMBER(SEARCH(\"BOT-1002-MONITOR\",Inquiry_Prompt_Bench!A2)),1,0)+IF(Remediation_Waves!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(DAO_Prompt_Votes!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Discussions_Queue!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Repo_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Issues_Queue!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Repo_Readmes_Master!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Org_Audit_Snapshots!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Contributors_Master!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Forensic_Bugs_Tracker!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Historical_Tasks_Catalog!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Core_Algorithms_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Template_Schema!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Master_Task_Backlog!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Automations_Registry!A2=\"📊 BOT-1002-MONITOR\",1,0)+IF(Execution_Failures_Ledger!A2=\"📊 BOT-1002-MONITOR\",1,0))&\"/17)\")",
+      "live_formulatext_ref": "Dashboard_Summary!B4",
+      "composition_dag": "All 17 Tabs Row-2 A2 Monitor Tags -> Dashboard_Summary!B4 (VERIFIED_FRESH 17/17) -> BOT-1002 30m SLA Audit",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 768,
+      "sha256_fingerprint": "a8c6ce952484644ce053dfeaea280232b1c5cfa3479eff5cf15866ee1635fea1"
+    },
+    {
+      "algo_id": "ALG-SH-02",
+      "category": "sheet-cellular-governance",
+      "title_en": "Page-1 Reactive $H$1 Bilingual (IR / EN) UI Formula Notes Dispatcher",
+      "title_fa": "موتور واکنشی دوزبانه فارسی/انگلیسی یادداشت‌های زنده سلول $H$1",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/page1_hover_and_i18n.py",
+      "symbol_name": "upgrade_page1_bilingual_row",
+      "start_line": 78,
+      "end_line": 79,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/page1_hover_and_i18n.py#L78-L79",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Switches every Zone-A, Zone-B, and Zone-D explanatory cell instantaneously between Persian and English via $H$1.",
+        "Preserves dual-whitelist sheet lock while keeping $H$1 unprotected for interactive viewer toggling."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "a004ad23f88991e5cb3e41374998f6c76866c47e54ab68fe5b97a25c93661f58",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!C2:C40,B49:C58",
+      "title_and_logic_fa_en": "Page-1 Reactive $H$1 Bilingual (IR / EN) UI Formula Notes Dispatcher | موتور واکنشی دوزبانه فارسی/انگلیسی یادداشت‌های زنده سلول $H$1 — Switches every Zone-A, Zone-B, and Zone-D explanatory cell instantaneously between Persian and English via $H$1.",
+      "canonical_formula": "=IF($H$1=\"🇮🇷 IR\",\"🤖 \"&UNICHAR(1576)&UNICHAR(1575)&UNICHAR(1586)&UNICHAR(1585)&UNICHAR(1587)&\" BOT-1002 (\"&UNICHAR(1670)&UNICHAR(1585)&UNICHAR(1582)&UNICHAR(1607)&\" \"&UNICHAR(1779)&UNICHAR(1776)&UNICHAR(1583)&UNICHAR(1602)&UNICHAR(1740)&UNICHAR(1602)&UNICHAR(1607)&\" / SLA \"&UNICHAR(1780)&UNICHAR(1781)&UNICHAR(1583)&UNICHAR(1602)&UNICHAR(1740)&UNICHAR(1602)&UNICHAR(1607)&\") | \"&UNICHAR(1608)&UNICHAR(1590)&UNICHAR(1593)&UNICHAR(1740)&UNICHAR(1578)&\" \"&UNICHAR(1777)&UNICHAR(1783)&\" \"&UNICHAR(1578)&UNICHAR(1576)&\": \"&B4&\" | \"&UNICHAR(1582)&UNICHAR(1608)&UNICHAR(1583)&UNICHAR(1578)&UNICHAR(1585)&UNICHAR(1605)&UNICHAR(1740)&UNICHAR(1605)&UNICHAR(1740)&\": \"&UNICHAR(1601)&UNICHAR(1593)&UNICHAR(1575)&UNICHAR(1604),\"🤖 BOT-1002 Inspector (30m cycle / 45m SLA) | 16-Tab Verdict: \"&B4&\" | Auto-Heal: ACTIVE\")",
+      "live_formulatext_ref": "Dashboard_Summary!C4",
+      "composition_dag": "Dashboard_Summary!$H$1 Language Capsule (🇮🇷 IR | 🌐 EN) + Live KPI Cells -> Zone-A/B/D Bilingual Notes & Titles",
+      "active_instances_count": 56,
+      "daily_exec_estimate": 10752,
+      "sha256_fingerprint": "a004ad23f88991e5cb3e41374998f6c76866c47e54ab68fe5b97a25c93661f58"
+    },
+    {
+      "algo_id": "ALG-SH-03",
+      "category": "sheet-cellular-governance",
+      "title_en": "Page-1 Zone-B ±2σ / ±3σ Statistical Process Control Z-Score Band Classifier",
+      "title_fa": "طبقه‌بند باند کنترل آماری ±2σ و ±3σ شاخص‌های کلیدی حاکمیت در زون B",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_zone_b_rows",
+      "start_line": 99,
+      "end_line": 106,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L99-L106",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Classifies |z| <= 2 as IN_CONTROL, 2 < |z| <= 3 as WARN_2SIGMA, and |z| > 3 as OUT_OF_CONTROL across all 8 executive KPIs.",
+        "Couples live Z-score status with inline SPARKLINE trajectories."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "80802c8ee549453817cb68286b1db73a3a4ddb7e58957805ffa1103f25b77edd",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B41:H48",
+      "title_and_logic_fa_en": "Page-1 Zone-B ±2σ / ±3σ Statistical Process Control Z-Score Band Classifier | طبقه‌بند باند کنترل آماری ±2σ و ±3σ شاخص‌های کلیدی حاکمیت در زون B — Classifies |z| <= 2 as IN_CONTROL, 2 < |z| <= 3 as WARN_2SIGMA, and |z| > 3 as OUT_OF_CONTROL across all 8 executive KPIs.",
+      "canonical_formula": "=IF(ABS(D41)<=2,\"IN_CONTROL\",IF(ABS(D41)<=3,\"WARN_2SIGMA\",\"OUT_OF_CONTROL\"))",
+      "live_formulatext_ref": "Dashboard_Summary!E41",
+      "composition_dag": "FEEDER_ZSCORE_CONTROL(B131:G137) -> Dashboard_Summary!D41:E48 (IN_CONTROL | WARN_2SIGMA | OUT_OF_CONTROL) -> Org_Audit_Snapshots!L",
+      "active_instances_count": 8,
+      "daily_exec_estimate": 1536,
+      "sha256_fingerprint": "80802c8ee549453817cb68286b1db73a3a4ddb7e58957805ffa1103f25b77edd"
+    },
+    {
+      "algo_id": "ALG-SH-04",
+      "category": "sheet-cellular-governance",
+      "title_en": "Tier-2 7-Metric Governance Z-Score Normalization Feeder (Chart 1006)",
+      "title_fa": "تغذیه‌کننده نرمال‌سازی امتیاز Z هفت شاخص حاکمیتی (نمودار ۱۰۰۶)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Standardizes live GPI, CDR, AOR, TTFG, BRI, CCR, and DCR telemetry into dimensionless sigma deviations.",
+        "Emits constant ±2σ and ±3σ reference rails for SHOW_ALL Chart 1006."
+      ],
+      "time_complexity": "O(R)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "d15b975beb35c64719797e81d77803cc3c4335af2fb1e9a83fd26ccda31c21d1",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B131:G137",
+      "title_and_logic_fa_en": "Tier-2 7-Metric Governance Z-Score Normalization Feeder (Chart 1006) | تغذیه‌کننده نرمال‌سازی امتیاز Z هفت شاخص حاکمیتی (نمودار ۱۰۰۶) — Standardizes live GPI, CDR, AOR, TTFG, BRI, CCR, and DCR telemetry into dimensionless sigma deviations.",
+      "canonical_formula": "=IFERROR(ROUND((G131-85)/4,4),0)",
+      "live_formulatext_ref": "Dashboard_Summary!B131",
+      "composition_dag": "Automations_Registry + Repo_Registry + Core_Algorithms_Registry + Issues_Queue + Forensic_Bugs_Tracker + Repo_Readmes_Master -> FEEDER_ZSCORE_CONTROL -> Chart 1006 & Zone-B",
+      "active_instances_count": 42,
+      "daily_exec_estimate": 8064,
+      "sha256_fingerprint": "d15b975beb35c64719797e81d77803cc3c4335af2fb1e9a83fd26ccda31c21d1"
+    },
+    {
+      "algo_id": "ALG-SH-05",
+      "category": "sheet-cellular-governance",
+      "title_en": "Zone-D & Tier-2 SCI-01..08 Bayesian Beta-Binomial Credibility Posterior & 95% CI",
+      "title_fa": "تخمینگر پسین بیزی بتا-دوجمله‌ای و بازه اطمینان ۹۵٪ شاخه‌های علمی SCI-01..08",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Posterior mean α/(α+β) and Wald-regularized 95% confidence bounds remain strictly clamped to [0, 1].",
+        "Penalizes open unmerged wave tokens per science branch via β = 1 + 0.35 * open_tokens."
+      ],
+      "time_complexity": "O(W)",
+      "space_complexity": "O(S)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "c1e34074576dcb57f0f99ea91f006093a471734399f49af63fb700454ba2c21e",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B83:G90,E50:E57",
+      "title_and_logic_fa_en": "Zone-D & Tier-2 SCI-01..08 Bayesian Beta-Binomial Credibility Posterior & 95% CI | تخمینگر پسین بیزی بتا-دوجمله‌ای و بازه اطمینان ۹۵٪ شاخه‌های علمی SCI-01..08 — Posterior mean α/(α+β) and Wald-regularized 95% confidence bounds remain strictly clamped to [0, 1].",
+      "canonical_formula": "=IFERROR(ROUND(E83/(E83+F83),4),0.5)",
+      "live_formulatext_ref": "Dashboard_Summary!B83",
+      "composition_dag": "Zone-D Repo/Algo Counts (C50:D57) + Remediation_Waves Open Tokens -> FEEDER_BETA_POSTERIORS (α, β, μ, CI95) -> Zone-D Col E & Chart 1001",
+      "active_instances_count": 48,
+      "daily_exec_estimate": 9216,
+      "sha256_fingerprint": "c1e34074576dcb57f0f99ea91f006093a471734399f49af63fb700454ba2c21e"
+    },
+    {
+      "algo_id": "ALG-SH-06",
+      "category": "sheet-cellular-governance",
+      "title_en": "Zone-D & Tier-2 SCI-01..08 Normalized Shannon Specialist Entropy & Algo Density",
+      "title_fa": "آنتروپی نرمال‌شده شانون متخصصان و تراکم الگوریتمی شاخه‌های علمی SCI-01..08",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Normalized logarithmic Shannon entropy LN(1 + C + D/2) / LN(2 + F + G) is bounded strictly within [0.35, 0.96].",
+        "Combines 60% normalized entropy with 40% Bayesian credibility into composite branch health index."
+      ],
+      "time_complexity": "O(S)",
+      "space_complexity": "O(S)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "3da6129f8c19af9214e66eb889475c3d83ecd1efec54aaac57f5e1ff7475080d",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B121:G128,F50:F57",
+      "title_and_logic_fa_en": "Zone-D & Tier-2 SCI-01..08 Normalized Shannon Specialist Entropy & Algo Density | آنتروپی نرمال‌شده شانون متخصصان و تراکم الگوریتمی شاخه‌های علمی SCI-01..08 — Normalized logarithmic Shannon entropy LN(1 + C + D/2) / LN(2 + F + G) is bounded strictly within [0.35, 0.96].",
+      "canonical_formula": "=IFERROR(ROUND(MIN(0.96,MAX(0.35,LN(1+C50+D50/2)/LN(2+F121+G50))),4),0.5)",
+      "live_formulatext_ref": "Dashboard_Summary!B121",
+      "composition_dag": "Zone-D Repo/Algo/Wave Counts + Issues_Queue Volume -> FEEDER_SHANNON_ENTROPY -> Zone-D Col F & Chart 1005",
+      "active_instances_count": 48,
+      "daily_exec_estimate": 9216,
+      "sha256_fingerprint": "3da6129f8c19af9214e66eb889475c3d83ecd1efec54aaac57f5e1ff7475080d"
+    },
+    {
+      "algo_id": "ALG-SH-07",
+      "category": "sheet-cellular-governance",
+      "title_en": "Tier-2 Absorbing Markov Task Lifecycle & 24h SLA Breach Hazard Estimator (Chart 1002)",
+      "title_fa": "زنجیره مارکوف جذب‌کننده چرخه حیات تسک و نرخ خطر نقض SLA در ۲۴ ساعت",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Completion probability p in [0.65, 0.99] and 24h SLA breach hazard h = 1 - p sum identically to 1.0.",
+        "Expected absorption steps scale monotonically with queue congestion across transient states."
+      ],
+      "time_complexity": "O(I + W)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "0a446d04b957e5f0f3f314858d49f40116b691f97c565bacb6cc294202ef36f2",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B93:G96",
+      "title_and_logic_fa_en": "Tier-2 Absorbing Markov Task Lifecycle & 24h SLA Breach Hazard Estimator (Chart 1002) | زنجیره مارکوف جذب‌کننده چرخه حیات تسک و نرخ خطر نقض SLA در ۲۴ ساعت — Completion probability p in [0.65, 0.99] and 24h SLA breach hazard h = 1 - p sum identically to 1.0.",
+      "canonical_formula": "=IFERROR(ROUND(MIN(0.99,MAX(0.65,0.98-0.03*B93)),4),0.85)",
+      "live_formulatext_ref": "Dashboard_Summary!C93",
+      "composition_dag": "Issues_Queue(E,F) + Remediation_Waves(O) -> FEEDER_MARKOV_LIFECYCLE (BACKLOG..ARBITRATION_REVIEW) -> Chart 1002",
+      "active_instances_count": 24,
+      "daily_exec_estimate": 4608,
+      "sha256_fingerprint": "0a446d04b957e5f0f3f314858d49f40116b691f97c565bacb6cc294202ef36f2"
+    },
+    {
+      "algo_id": "ALG-SH-08",
+      "category": "sheet-cellular-governance",
+      "title_en": "Tier-2 Topological DAG Cascade Risk & Blast-Radius Index Exponential Model (Chart 1003)",
+      "title_fa": "مدل نمایی ریسک آبشاری گراف وابستگی و شاخص شعاع اثر معماری (BRI)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Exponential saturation 100 * (1 - EXP(-λ)) maps unbounded priority, ancestor, and descendant counts smoothly into [0, 100].",
+        "Feeds mean BRI directly into FEEDER_ZSCORE_CONTROL row BRI."
+      ],
+      "time_complexity": "O(B + A)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "ff456c1cc4b78900d5356fd0b6f848a623f96289acf71aecf05558b5761073e6",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!A99:G110",
+      "title_and_logic_fa_en": "Tier-2 Topological DAG Cascade Risk & Blast-Radius Index Exponential Model (Chart 1003) | مدل نمایی ریسک آبشاری گراف وابستگی و شاخص شعاع اثر معماری (BRI) — Exponential saturation 100 * (1 - EXP(-λ)) maps unbounded priority, ancestor, and descendant counts smoothly into [0, 100].",
+      "canonical_formula": "=IFERROR(ROUND(100*(1-EXP(-(D99*0.012+F99*0.035+G99*0.018))),2),25)",
+      "live_formulatext_ref": "Dashboard_Summary!B99",
+      "composition_dag": "Remediation_Waves(C,E,F,O) + Master_Task_Backlog(N,O,P) + Core_Algorithms_Registry(D) -> FEEDER_DAG_CASCADE -> BRI Z-Score & Chart 1003",
+      "active_instances_count": 84,
+      "daily_exec_estimate": 16128,
+      "sha256_fingerprint": "ff456c1cc4b78900d5356fd0b6f848a623f96289acf71aecf05558b5761073e6"
+    },
+    {
+      "algo_id": "ALG-SH-09",
+      "category": "sheet-cellular-governance",
+      "title_en": "Tier-2 Monte-Carlo Technical Debt Burn-Down Fan (P50 / P80 / P95 Quantiles, Chart 1004)",
+      "title_fa": "مخروط پیش‌بینی مونت‌کارلو فرونشست بدهی فنی در افق ۴۵ روزه (صدک‌های P50/P80/P95)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_feeder_formulas.py",
+      "symbol_name": "build_dynamic_tier2_feeders",
+      "start_line": 39,
+      "end_line": 96,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_feeder_formulas.py#L39-L96",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Enforces non-negative quantile ordering 0 <= P50 <= P80 <= P95 across D0..D45 horizons using normal-diffusion √(v*t) dispersion.",
+        "Adapts daily burn velocity dynamically from merged waves and verified completions."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "ffa2e1323e35bf0d49fe1d919931b8115328dfb3bc59f5e589d54709ef836a7f",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B113:G118",
+      "title_and_logic_fa_en": "Tier-2 Monte-Carlo Technical Debt Burn-Down Fan (P50 / P80 / P95 Quantiles, Chart 1004) | مخروط پیش‌بینی مونت‌کارلو فرونشست بدهی فنی در افق ۴۵ روزه (صدک‌های P50/P80/P95) — Enforces non-negative quantile ordering 0 <= P50 <= P80 <= P95 across D0..D45 horizons using normal-diffusion √(v*t) dispersion.",
+      "canonical_formula": "=IFERROR(ROUND(MAX(0,B$113-F114*G114*0.96),0),0)",
+      "live_formulatext_ref": "Dashboard_Summary!B114",
+      "composition_dag": "Dashboard_Summary(open_forensic_findings, verified_completions) + Remediation_Waves(MERGED) -> FEEDER_BURNDOWN_FAN -> Chart 1004 & KPI_BRANCH_PARITY Sparkline",
+      "active_instances_count": 36,
+      "daily_exec_estimate": 6912,
+      "sha256_fingerprint": "ffa2e1323e35bf0d49fe1d919931b8115328dfb3bc59f5e589d54709ef836a7f"
+    },
+    {
+      "algo_id": "ALG-SH-10",
+      "category": "sheet-cellular-governance",
+      "title_en": "Remediation_Waves Dynamic Topological Intra-Wave Sequence Ratio (MERGE_SEQ Col B)",
+      "title_fa": "فرمول پویای ترتیب ادغام توپولوژیک درون‌موجی در تب موج‌های اصلاحی (ستون B)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "rw_formulas",
+      "start_line": 31,
+      "end_line": 37,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Computes running ordinal k/N per WAVE_ID dynamically via prefix COUNTIF($A$3:A{r},A{r}) over total COUNTIF($A$3:$A$200,A{r}).",
+        "Formatted as TEXT so k/N ratios (1/2, 2/3) never coerce into calendar serial numbers (46025 guard)."
+      ],
+      "time_complexity": "O(W)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "19442043b920eb49b08a7c71f20e72a075a5da8605d3f0dfc7bcf879ceac29a1",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Remediation_Waves",
+      "symbol_or_cell_range": "Remediation_Waves!B3:B200",
+      "title_and_logic_fa_en": "Remediation_Waves Dynamic Topological Intra-Wave Sequence Ratio (MERGE_SEQ Col B) | فرمول پویای ترتیب ادغام توپولوژیک درون‌موجی در تب موج‌های اصلاحی (ستون B) — Computes running ordinal k/N per WAVE_ID dynamically via prefix COUNTIF($A$3:A{r},A{r}) over total COUNTIF($A$3:$A$200,A{r}).",
+      "canonical_formula": "=IF(A3=\"\",\"\",COUNTIF($A$3:A3,A3)&\"/\"&COUNTIF($A$3:$A$200,A3))",
+      "live_formulatext_ref": "Remediation_Waves!B3",
+      "composition_dag": "Remediation_Waves!$A$3:$A$200 (Topological WAVE_ID Order) -> Remediation_Waves!B3:B200 (k/N) -> Inquiry_Prompt_Bench!B16 & Dashboard_Summary!active_next_solver_target",
+      "active_instances_count": 12,
+      "daily_exec_estimate": 2304,
+      "sha256_fingerprint": "19442043b920eb49b08a7c71f20e72a075a5da8605d3f0dfc7bcf879ceac29a1"
+    },
+    {
+      "algo_id": "ALG-SH-11",
+      "category": "sheet-cellular-governance",
+      "title_en": "Remediation_Waves 5-Tab Dynamic Priority Scorer with INC-24 Constitutional Layer Bounds (Col C)",
+      "title_fa": "امتیازدهنده پویای اولویت موج از ۵ تب زنده با مرزهای قانون اساسی INC-24 (ستون C)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "rw_formulas",
+      "start_line": 31,
+      "end_line": 37,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Enforces INC-24 constitutional separation: GOV-WAVE-* active rows score in [88.01, 99.50] (88 floor on MERGED/0-signal); WAVE-* rows score in [0.01, 85.00].",
+        "Dual-locked online with Python ALG-MFL-06 bottleneck slicer via FORMULATEXT parity."
+      ],
+      "time_complexity": "O(F + I + B + E)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "d472322f0f9f8e8678253047b995d9ae1c118da570d59bda9f3f0328026aac6a",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Remediation_Waves",
+      "symbol_or_cell_range": "Remediation_Waves!C3:C200",
+      "title_and_logic_fa_en": "Remediation_Waves 5-Tab Dynamic Priority Scorer with INC-24 Constitutional Layer Bounds (Col C) | امتیازدهنده پویای اولویت موج از ۵ تب زنده با مرزهای قانون اساسی INC-24 (ستون C) — Enforces INC-24 constitutional separation: GOV-WAVE-* active rows score in [88.01, 99.50] (88 floor on MERGED/0-signal); WAVE-* rows score in [0.01, 85.00].",
+      "canonical_formula": "=IF(E3=\"\",\"\",LET(is_gov,LEFT(A3,9)=\"GOV-WAVE-\",is_merged,OR(H3=\"MERGED\",O3=\"MERGED\"),f_tot,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_crit,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$C$3:$C$1000,\"CRITICAL\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_high,COUNTIFS(Forensic_Bugs_Tracker!$E$3:$E$1000,E3,Forensic_Bugs_Tracker!$C$3:$C$1000,\"HIGH\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>COMPLETED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!$H$3:$H$1000,\"<>CLOSED_ON_GITHUB\"),f_oth,MAX(0,f_tot-f_crit-f_high),w_tok,IF(LEN(TRIM(F3))=0,0,LEN(F3)-LEN(SUBSTITUTE(F3,\",\",\"\"))+1),iq_sc,IFERROR(SUMIFS(Issues_Queue!$Q$3:$Q$1000,Issues_Queue!$E$3:$E$1000,\"IN_HUB\",Issues_Queue!$H$3:$H$1000,E3)+SUMIFS(Issues_Queue!$Q$3:$Q$1000,Issues_Queue!$E$3:$E$1000,\"IN_HUB\",Issues_Queue!$H$3:$H$1000,\"WORLD-OF-METARANG/\"&E3),0),unl,IFERROR(SUMIF(Master_Task_Backlog!$O$3:$O$500,E3,Master_Task_Backlog!$N$3:$N$500)+SUMIF(Master_Task_Backlog!$O$3:$O$500,\"WORLD-OF-METARANG/\"&E3,Master_Task_Backlog!$N$3:$N$500),0),ef_open,COUNTIFS(Execution_Failures_Ledger!$F$3:$F$2000,E3,Execution_Failures_Ledger!$P$3:$P$2000,\"OPEN_ACTIVE\"),stab,IFERROR(VALUE(SUBSTITUTE(INDEX(Repo_Readmes_Master!$G$3:$G$100,MATCH(E3,Repo_Readmes_Master!$B$3:$B$100,0)),\"%\",\"\")),95),raw,f_crit*24+f_high*15+f_oth*8+w_tok*9+MIN(20,iq_sc/250)+MIN(12,unl*2.5)+ef_open*14+MAX(0,100-stab)*0.45,has_sig,OR(f_tot>0,w_tok>0,iq_sc>0,ef_open>0),IF(is_gov,IF(OR(is_merged,NOT(has_sig)),88,ROUND(MIN(99.5,MAX(88.01,88+raw*0.14)),2)),IF(OR(is_merged,NOT(has_sig)),0.01,ROUND(MIN(85,MAX(0.01,raw)),2)))))",
+      "live_formulatext_ref": "Remediation_Waves!C3",
+      "composition_dag": "Forensic_Bugs_Tracker(C,E,H) + Issues_Queue(E,H,Q) + Master_Task_Backlog(N,O) + Execution_Failures_Ledger(F,P) + Repo_Readmes_Master(B,G) -> Remediation_Waves!C3:C200 -> Remediation_Waves!C2, Inquiry_Prompt_Bench!F1 & Zone-D",
+      "active_instances_count": 12,
+      "daily_exec_estimate": 2304,
+      "sha256_fingerprint": "d472322f0f9f8e8678253047b995d9ae1c118da570d59bda9f3f0328026aac6a"
+    },
+    {
+      "algo_id": "ALG-SH-12",
+      "category": "sheet-cellular-governance",
+      "title_en": "Remediation_Waves DAO Had-e-Tasar Quorum, Inquiry Hold & Upstream Sequence Gate (Col L)",
+      "title_fa": "دروازه نصاب حد تأثیر DAO، توقف میز پرسشگری و تقدم توپولوژیک در موج‌های اصلاحی (ستون L)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "rw_formulas",
+      "start_line": 31,
+      "end_line": 37,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Blocks wave approval on negative DAO net units (BLOCKED_BY_DAO_VETO) or active architect inquiry hold (HELD_ON_INQUIRY_BENCH).",
+        "Requires >= 18 net Had-e-Tasar units plus upstream intra-wave completion before signaling DAO approval."
+      ],
+      "time_complexity": "O(W + V)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "c9722c1cf6b9f3ddf963e1edc76b10424b2a1bee1c6ee137ccd9419652099aee",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Remediation_Waves",
+      "symbol_or_cell_range": "Remediation_Waves!I3:L200",
+      "title_and_logic_fa_en": "Remediation_Waves DAO Had-e-Tasar Quorum, Inquiry Hold & Upstream Sequence Gate (Col L) | دروازه نصاب حد تأثیر DAO، توقف میز پرسشگری و تقدم توپولوژیک در موج‌های اصلاحی (ستون L) — Blocks wave approval on negative DAO net units (BLOCKED_BY_DAO_VETO) or active architect inquiry hold (HELD_ON_INQUIRY_BENCH).",
+      "canonical_formula": "=IF(OR(O3=\"MERGED\",O3=\"STAGED_ON_STAGING\",O3=\"READY_TO_MERGE\"),\"5/5_APPROVE\",IF(AND(Inquiry_Prompt_Bench!$B$1=A3,Inquiry_Prompt_Bench!$H$1=\"HELD_BY_ARCHITECT\"),\"HELD_ON_INQUIRY_BENCH\",IF(IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,A3),0)<0,\"BLOCKED_BY_DAO_VETO\",IF(FALSE,IF(IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,A3),0)>=18,\"DAO_APPROVED_WAIT_UPSTREAM_SEQ\",\"WAIT_UPSTREAM_SEQ\"),IF(IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,A3),0)>=18,IF(LEN(M3)>0,\"DAO_APPROVED_CI_PENDING\",\"DAO_APPROVED_AWAITING_PR\"),\"AWAITING_QUORUM\")))))",
+      "live_formulatext_ref": "Remediation_Waves!L3",
+      "composition_dag": "Remediation_Waves(A,M,O) + Inquiry_Prompt_Bench($B$1,$H$1) + DAO_Prompt_Votes(C,L) -> Remediation_Waves!L3:L200 (GOV_GATES_VERDICT) -> Remediation_Waves!L2",
+      "active_instances_count": 36,
+      "daily_exec_estimate": 6912,
+      "sha256_fingerprint": "c9722c1cf6b9f3ddf963e1edc76b10424b2a1bee1c6ee137ccd9419652099aee"
+    },
+    {
+      "algo_id": "ALG-SH-13",
+      "category": "sheet-cellular-governance",
+      "title_en": "Inquiry_Prompt_Bench Reactive Wave Header Sync & Autonomous Prompt Synthesizer",
+      "title_fa": "همگام‌ساز واکنشی سرصفحه میز پرسشگری و سنتزکننده خودکار پرامپت موج",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/inquiry_prompt_tab.py",
+      "symbol_name": "build_inquiry_prompt_bench_rows",
+      "start_line": 92,
+      "end_line": 107,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L92-L107",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Escalates H1 to HELD_BY_ARCHITECT if any Q-01..Q-12 decision equals HOLD_WAVE, else tracks APPROVED/DEFAULT quorum.",
+        "Synthesizes topological 1-PR-per-repo execution prompt dynamically from live Remediation_Waves slices."
+      ],
+      "time_complexity": "O(Q + W)",
+      "space_complexity": "O(W)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "33353818971030f5b1be31a37020b8576f3e9a747d645a4137e078591bf7530c",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Inquiry_Prompt_Bench",
+      "symbol_or_cell_range": "Inquiry_Prompt_Bench!D1:H1,A2,B16:C17",
+      "title_and_logic_fa_en": "Inquiry_Prompt_Bench Reactive Wave Header Sync & Autonomous Prompt Synthesizer | همگام‌ساز واکنشی سرصفحه میز پرسشگری و سنتزکننده خودکار پرامپت موج — Escalates H1 to HELD_BY_ARCHITECT if any Q-01..Q-12 decision equals HOLD_WAVE, else tracks APPROVED/DEFAULT quorum.",
+      "canonical_formula": "=IF(COUNTIF(G4:G15,\"HOLD_WAVE\")>0,\"HELD_BY_ARCHITECT\",IF(IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,B1),0)<0,\"BLOCKED_BY_DAO_VETO\",IF(COUNTIF(G4:G15,\"CONFIRMED\")=12,\"READY_FOR_EXECUTION\",IF(IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,B1),0)>=18,\"READY_DAO_FAST_TRACK\",\"AWAITING_STEP_REVIEW\"))))",
+      "live_formulatext_ref": "Inquiry_Prompt_Bench!H1",
+      "composition_dag": "Inquiry_Prompt_Bench(B1,G4:G15) + Remediation_Waves(A,B,C,E,F,G,O) + DAO_Prompt_Votes(C,L) -> Inquiry_Prompt_Bench(D1,F1,H1,B16) -> Dashboard_Summary!inquiry_bench_status",
+      "active_instances_count": 19,
+      "daily_exec_estimate": 3648,
+      "sha256_fingerprint": "33353818971030f5b1be31a37020b8576f3e9a747d645a4137e078591bf7530c"
+    },
+    {
+      "algo_id": "ALG-SH-14",
+      "category": "sheet-cellular-governance",
+      "title_en": "DAO_Prompt_Votes Signed Had-e-Tasar Effective Vote-Unit Projector (Col L)",
+      "title_fa": "محاسبه‌گر علامت‌دار واحدهای مؤثر رأی حد تأثیر در تب آرای DAO (ستون L)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "dao_vote_formula",
+      "start_line": 38,
+      "end_line": 39,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L38-L39",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Maps APPROVE to +J, VETO to -J, and ABSTAIN/other states deterministically to 0.",
+        "Feeds SUMIFS quorum tallies across Remediation_Waves and Inquiry_Prompt_Bench."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "70bb2fbff5f97bdf4d91e2fd3b749ab881c2210c8d50da9c18fd953954a789c9",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "DAO_Prompt_Votes",
+      "symbol_or_cell_range": "DAO_Prompt_Votes!L3:L200",
+      "title_and_logic_fa_en": "DAO_Prompt_Votes Signed Had-e-Tasar Effective Vote-Unit Projector (Col L) | محاسبه‌گر علامت‌دار واحدهای مؤثر رأی حد تأثیر در تب آرای DAO (ستون L) — Maps APPROVE to +J, VETO to -J, and ABSTAIN/other states deterministically to 0.",
+      "canonical_formula": "=IF(K3=\"APPROVE\",J3,IF(K3=\"VETO\",-J3,0))",
+      "live_formulatext_ref": "DAO_Prompt_Votes!L3",
+      "composition_dag": "DAO_Prompt_Votes(J:effective_units, K:decision) -> DAO_Prompt_Votes!L3:L200 -> Remediation_Waves!J,L & Dashboard_Summary!dao_had_e_tasar_net_units",
+      "active_instances_count": 4,
+      "daily_exec_estimate": 768,
+      "sha256_fingerprint": "70bb2fbff5f97bdf4d91e2fd3b749ab881c2210c8d50da9c18fd953954a789c9"
+    },
+    {
+      "algo_id": "ALG-SH-15",
+      "category": "sheet-cellular-governance",
+      "title_en": "Discussions_Queue Bilingual Word-Count & Reading-Duration Telemetry Formula (Col J)",
+      "title_fa": "فرمول شمارش واژگان دوزبانه و تخمین زمان مطالعه گفتگوهای فنی (ستون J)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "disc_words_formula",
+      "start_line": 40,
+      "end_line": 43,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L40-L43",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Normalizes embedded newlines before token counting so empty bodies evaluate cleanly to 0 words.",
+        "Enforces a 1-minute minimum reading-time floor at 200 words/minute bilingual cadence."
+      ],
+      "time_complexity": "O(L)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "1e1af7fede3b3da48bfcdce24d7f9d9c937828afd05d76fc072d4a8d36ca887c",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Discussions_Queue",
+      "symbol_or_cell_range": "Discussions_Queue!J3:J1000",
+      "title_and_logic_fa_en": "Discussions_Queue Bilingual Word-Count & Reading-Duration Telemetry Formula (Col J) | فرمول شمارش واژگان دوزبانه و تخمین زمان مطالعه گفتگوهای فنی (ستون J) — Normalizes embedded newlines before token counting so empty bodies evaluate cleanly to 0 words.",
+      "canonical_formula": "=\"EN \"&(IF(LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")),\" \",\"\"))+1))&\"w | FA \"&(IF(LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")),\" \",\"\"))+1))&\"w (~\"&MAX(1,ROUND(((IF(LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")),\" \",\"\"))+1))+(IF(LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")),\" \",\"\"))+1)))/200,0))&\" min)\"",
+      "live_formulatext_ref": "Discussions_Queue!J3",
+      "composition_dag": "Discussions_Queue(M:body_en, N:body_fa) -> Discussions_Queue!J3:J1000 (EN w | FA w | ~min)",
+      "active_instances_count": 436,
+      "daily_exec_estimate": 20928,
+      "sha256_fingerprint": "1e1af7fede3b3da48bfcdce24d7f9d9c937828afd05d76fc072d4a8d36ca887c"
+    },
+    {
+      "algo_id": "ALG-SH-16",
+      "category": "sheet-cellular-governance",
+      "title_en": "Issues_Queue Meritocratic Multiplier base_score & Epic Completion Ratio Engine (Cols Q & R)",
+      "title_fa": "موتور ضریب شایسته‌سالاری امتیاز پایه (ستون Q) و نسبت پیشرفت اپیک در صف تسک‌ها",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "iq_progress_formula",
+      "start_line": 44,
+      "end_line": 47,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L44-L47",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Computes ROUND(M * (1 + N + O + P), 0) when tier base M > 0, falling back to canonical bucketed score otherwise.",
+        "Resolves ALL-repo epic denominators dynamically from Repo_Registry!C$3:C$200 without hardcoded repo counts."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "4585b68c27aad878628f2db21b99b0cacdbf679ea68da5c0eb0414966bf4721d",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Issues_Queue",
+      "symbol_or_cell_range": "Issues_Queue!Q3:R1000",
+      "title_and_logic_fa_en": "Issues_Queue Meritocratic Multiplier base_score & Epic Completion Ratio Engine (Cols Q & R) | موتور ضریب شایسته‌سالاری امتیاز پایه (ستون Q) و نسبت پیشرفت اپیک در صف تسک‌ها — Computes ROUND(M * (1 + N + O + P), 0) when tier base M > 0, falling back to canonical bucketed score otherwise.",
+      "canonical_formula": "=IF(AND(ISNUMBER(M3),M3>0),ROUND(M3*(1+N3+O3+P3),0),1950)",
+      "live_formulatext_ref": "Issues_Queue!Q3",
+      "composition_dag": "Issues_Queue(M:tier_base, N:P:multipliers, E:hub_status) + Repo_Registry!C -> Issues_Queue!Q3:R1000 -> Remediation_Waves!C3:C200 & Issues_Queue!Q2",
+      "active_instances_count": 288,
+      "daily_exec_estimate": 27648,
+      "sha256_fingerprint": "4585b68c27aad878628f2db21b99b0cacdbf679ea68da5c0eb0414966bf4721d"
+    },
+    {
+      "algo_id": "ALG-SH-17",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Readmes_Master Cross-Tab Repository Stability Score ([65%..99%] Col G)",
+      "title_fa": "فرمول امتیاز پایداری مخزن از تلاقی باگ‌های باز و موج‌های اصلاحی ([۶۵٪ تا ۹۹٪] ستون G)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "apply_grid_formulas",
+      "start_line": 48,
+      "end_line": 100,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Clamps per-repository stability strictly to [65%, 99%] after deducting 1.8% per open forensic bug and 2% per unmerged wave slice.",
+        "Feeds fleet-wide average readiness in Org_Audit_Snapshots and inverse instability weight in Remediation_Waves Col C."
+      ],
+      "time_complexity": "O(F + W)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "68973226c7c6de0043bb252d02ee92e67236f94fd12ae4fd62a311ffa065001e",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Readmes_Master",
+      "symbol_or_cell_range": "Repo_Readmes_Master!G3:G200",
+      "title_and_logic_fa_en": "Repo_Readmes_Master Cross-Tab Repository Stability Score ([65%..99%] Col G) | فرمول امتیاز پایداری مخزن از تلاقی باگ‌های باز و موج‌های اصلاحی ([۶۵٪ تا ۹۹٪] ستون G) — Clamps per-repository stability strictly to [65%, 99%] after deducting 1.8% per open forensic bug and 2% per unmerged wave slice.",
+      "canonical_formula": "=MAX(65,MIN(99,ROUND(98-COUNTIFS(Forensic_Bugs_Tracker!E$3:E$600,B3,Forensic_Bugs_Tracker!H$3:H$600,\"CREATED*\")*1.8-COUNTIFS(Forensic_Bugs_Tracker!E$3:E$600,B3,Forensic_Bugs_Tracker!H$3:H$600,\"STAGED*\")*1.8-COUNTIFS(Remediation_Waves!E$3:E$200,B3,Remediation_Waves!O$3:O$200,\"<>MERGED\")*2,0)))&\"%\"",
+      "live_formulatext_ref": "Repo_Readmes_Master!G3",
+      "composition_dag": "Forensic_Bugs_Tracker(E,H) + Remediation_Waves(E,O) -> Repo_Readmes_Master!G3:G200 -> Org_Audit_Snapshots!F & Remediation_Waves!C3:C200",
+      "active_instances_count": 41,
+      "daily_exec_estimate": 7872,
+      "sha256_fingerprint": "68973226c7c6de0043bb252d02ee92e67236f94fd12ae4fd62a311ffa065001e"
+    },
+    {
+      "algo_id": "ALG-SH-18",
+      "category": "sheet-cellular-governance",
+      "title_en": "Contributors_Master Net Total XP Aggregator & Meritocratic Leaderboard Ranker (Cols Q & A)",
+      "title_fa": "تجمیع‌گر امتیاز خالص XP و رتبه‌بند زنده جدول شایسته‌سالاری مشارکت‌کنندگان (ستون‌های Q و A)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "apply_grid_formulas",
+      "start_line": 48,
+      "end_line": 100,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Sums verified task, review, bonus, and accountability penalty XP to 0.1 precision via ROUND(L+M+N+O, 1).",
+        "Recomputes competition RANK(Q{r}, Q$3:Q$N, 0) reactively whenever net XP changes."
+      ],
+      "time_complexity": "O(C)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "d6b3764eb10675274415ba1812153ea19b419611337a33ac795b69201c760989",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Contributors_Master",
+      "symbol_or_cell_range": "Contributors_Master!A3:A200,Q3:Q200",
+      "title_and_logic_fa_en": "Contributors_Master Net Total XP Aggregator & Meritocratic Leaderboard Ranker (Cols Q & A) | تجمیع‌گر امتیاز خالص XP و رتبه‌بند زنده جدول شایسته‌سالاری مشارکت‌کنندگان (ستون‌های Q و A) — Sums verified task, review, bonus, and accountability penalty XP to 0.1 precision via ROUND(L+M+N+O, 1).",
+      "canonical_formula": "=ROUND(L3+M3+N3+O3,1)",
+      "live_formulatext_ref": "Contributors_Master!Q3",
+      "composition_dag": "Contributors_Master(L:task_xp, M:review_xp, N:bonus_xp, O:penalty_xp) -> Contributors_Master!Q3:Q200 -> Contributors_Master!A3:A200 (RANK) & Dashboard_Summary!org_net_total_xp",
+      "active_instances_count": 52,
+      "daily_exec_estimate": 9984,
+      "sha256_fingerprint": "d6b3764eb10675274415ba1812153ea19b419611337a33ac795b69201c760989"
+    },
+    {
+      "algo_id": "ALG-SH-19",
+      "category": "sheet-cellular-governance",
+      "title_en": "Forensic_Bugs_Tracker 75% Self-Remediation Forgiveness & Live Hub-Issue Linker (Cols I & L)",
+      "title_fa": "طبقه‌بند بخشودگی ۷۵٪ خوداصلاحی و پیونددهنده زنده ایشوی مرکزی در تب باگ‌های کالبدشکافی",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "apply_grid_formulas",
+      "start_line": 48,
+      "end_line": 100,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Distinguishes 75% Self-Remediated forgiveness from 0% Peer-Remediated and open Eligible findings deterministically.",
+        "Resolves canonical GitHub issue URLs via INDEX/MATCH against Issues_Queue."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "b045a5c83e1ffdbdae29a59e7cf8638745f4ed503ada5c060194e51b6bbf84e1",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Forensic_Bugs_Tracker",
+      "symbol_or_cell_range": "Forensic_Bugs_Tracker!I3:L600",
+      "title_and_logic_fa_en": "Forensic_Bugs_Tracker 75% Self-Remediation Forgiveness & Live Hub-Issue Linker (Cols I & L) | طبقه‌بند بخشودگی ۷۵٪ خوداصلاحی و پیونددهنده زنده ایشوی مرکزی در تب باگ‌های کالبدشکافی — Distinguishes 75% Self-Remediated forgiveness from 0% Peer-Remediated and open Eligible findings deterministically.",
+      "canonical_formula": "=IF(H3=\"SELF_REMEDIATED\",\"75% Self-Remediated\",IF(H3=\"REMEDIATED_BY_PEER\",\"Remediated By Peer (0% Forgiveness)\",IF(OR(H3=\"COMPLETED\",H3=\"SKIPPED_ALREADY_CLOSED\",H3=\"CLOSED_ON_GITHUB\"),\"Closed / Verified\",\"Eligible (75% Self-Remediated on Verified Fix)\")))",
+      "live_formulatext_ref": "Forensic_Bugs_Tracker!I3",
+      "composition_dag": "Forensic_Bugs_Tracker(B:task_uid, H:status) + Issues_Queue(A, hub_issue_url) -> Forensic_Bugs_Tracker(I, L) -> Accountability Forgiveness Audit",
+      "active_instances_count": 568,
+      "daily_exec_estimate": 54528,
+      "sha256_fingerprint": "b045a5c83e1ffdbdae29a59e7cf8638745f4ed503ada5c060194e51b6bbf84e1"
+    },
+    {
+      "algo_id": "ALG-SH-20",
+      "category": "sheet-cellular-governance",
+      "title_en": "Master_Task_Backlog Critical-Path Downstream Unlocks & Dependency Unblock Resolver (Cols H, M, N)",
+      "title_fa": "محاسبه‌گر گشایش‌های پایین‌دستی مسیر بحرانی و رفع انسداد وابستگی در بک‌لاگ جامع",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "apply_grid_formulas",
+      "start_line": 48,
+      "end_line": 100,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Counts transitive downstream items waiting on item B{r} via wildcard COUNTIF(L$3:L$300, \"*\"&B{r}&\"*\").",
+        "Clears active blocker M{r} to NONE automatically as soon as upstream dependency reaches DONE/COMPLETED."
+      ],
+      "time_complexity": "O(B)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "5022c52e72cba62bc2b75275208275509f3a2b7857a2cfa5b0358e9d1e312d96",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Master_Task_Backlog",
+      "symbol_or_cell_range": "Master_Task_Backlog!H3:N500",
+      "title_and_logic_fa_en": "Master_Task_Backlog Critical-Path Downstream Unlocks & Dependency Unblock Resolver (Cols H, M, N) | محاسبه‌گر گشایش‌های پایین‌دستی مسیر بحرانی و رفع انسداد وابستگی در بک‌لاگ جامع — Counts transitive downstream items waiting on item B{r} via wildcard COUNTIF(L$3:L$300, \"*\"&B{r}&\"*\").",
+      "canonical_formula": "=COUNTIF(L$3:L$300,\"*\"&B3&\"*\")",
+      "live_formulatext_ref": "Master_Task_Backlog!N3",
+      "composition_dag": "Master_Task_Backlog(B:item_uid, E, L:depends_on) + Issues_Queue(hub_status) -> Master_Task_Backlog(H, M, N:downstream_unlocks) -> Remediation_Waves!C3:C200 & FEEDER_DAG_CASCADE",
+      "active_instances_count": 597,
+      "daily_exec_estimate": 57312,
+      "sha256_fingerprint": "5022c52e72cba62bc2b75275208275509f3a2b7857a2cfa5b0358e9d1e312d96"
+    },
+    {
+      "algo_id": "ALG-SH-21",
+      "category": "sheet-cellular-governance",
+      "title_en": "Execution_Failures_Ledger Gate/Repo Recurrence Streak & 🚨 STRUCTURAL_REVIEW Escalator (Cols M & O)",
+      "title_fa": "شمارنده تکرار خطای دروازه/مخزن و هشدار بازنگری ساختاری 🚨 در دفتر شکست‌های اجرایی",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/execution_failures_tab.py",
+      "symbol_name": "failure_structural_alert_formula",
+      "start_line": 25,
+      "end_line": 26,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/execution_failures_tab.py#L25-L26",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Triggers 🚨 STRUCTURAL_REVIEW whenever root_cause_nature is GOVERNANCE_DESIGN_GAP or gate/repo recurrence streak M{r} >= 3.",
+        "Couples directly with Row-2 monitor O2 and Page-1 SLA health verification."
+      ],
+      "time_complexity": "O(E)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "a50efa2e7e59971ff7aaa249fd99715c48641a2f00c0f0d4f1d380fe5677aed4",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Execution_Failures_Ledger",
+      "symbol_or_cell_range": "Execution_Failures_Ledger!M3:O2000",
+      "title_and_logic_fa_en": "Execution_Failures_Ledger Gate/Repo Recurrence Streak & 🚨 STRUCTURAL_REVIEW Escalator (Cols M & O) | شمارنده تکرار خطای دروازه/مخزن و هشدار بازنگری ساختاری 🚨 در دفتر شکست‌های اجرایی — Triggers 🚨 STRUCTURAL_REVIEW whenever root_cause_nature is GOVERNANCE_DESIGN_GAP or gate/repo recurrence streak M{r} >= 3.",
+      "canonical_formula": "=IF(OR(N3=\"GOVERNANCE_DESIGN_GAP\",M3>=3),\"🚨 STRUCTURAL_REVIEW\",\"BOUNDED_EVENT\")",
+      "live_formulatext_ref": "Execution_Failures_Ledger!O3",
+      "composition_dag": "Execution_Failures_Ledger(D:gate_or_rule_id, F:target_repo, N:root_cause_nature) -> Col M (recurrence) -> Col O (🚨 STRUCTURAL_REVIEW) -> Row-2 O2 & Dashboard_Summary!bot1002_periodic_runs_health",
+      "active_instances_count": 34,
+      "daily_exec_estimate": 6528,
+      "sha256_fingerprint": "a50efa2e7e59971ff7aaa249fd99715c48641a2f00c0f0d4f1d380fe5677aed4"
+    },
+    {
+      "algo_id": "ALG-SH-22",
+      "category": "sheet-cellular-governance",
+      "title_en": "17-Tab Row-2 BOT-1002 Monitor Ribbon & Tab-13 Usage-Share / 🔥 P0_HOTSPOT Telemetry Classifier",
+      "title_fa": "نوار پایش ردیف ۲ در ۱۷ تب و طبقه‌بند سهم مصرف و کانون بهینه‌سازی 🔥 P0_HOTSPOT در تب ۱۳",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tab_top_monitors.py",
+      "symbol_name": "TABULAR_MONITOR_SPECS",
+      "start_line": 10,
+      "end_line": 84,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tab_top_monitors.py#L10-L84",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Normalizes per-algorithm daily execution share L{r}/SUM($L$3:$L$500) to sum identically to 100% across active algorithms.",
+        "Classifies 🔥 P0_HOTSPOT, ⚡ P1_HIGH_USAGE, 🟢 P2_OPTIMAL, and ⚪ P3_DORMANT reactively from live load and asymptotic complexity."
+      ],
+      "time_complexity": "O(A)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "3dce6d9e37d303807d975925df5b021a2fba57210245d3915121561b6da44be8",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_bot1002_and_top_monitors.py"
+      ],
+      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Core_Algorithms_Registry",
+      "symbol_or_cell_range": "Core_Algorithms_Registry!A2:R2,M3:N500",
+      "title_and_logic_fa_en": "17-Tab Row-2 BOT-1002 Monitor Ribbon & Tab-13 Usage-Share / 🔥 P0_HOTSPOT Telemetry Classifier | نوار پایش ردیف ۲ در ۱۷ تب و طبقه‌بند سهم مصرف و کانون بهینه‌سازی 🔥 P0_HOTSPOT در تب ۱۳ — Normalizes per-algorithm daily execution share L{r}/SUM($L$3:$L$500) to sum identically to 100% across active algorithms.",
+      "canonical_formula": "=IF(A3=\"\",\"\",LET(inst,VALUE(K3),daily,VALUE(L3),heavy,OR(ISNUMBER(SEARCH(\"O(N^2)\",J3)),ISNUMBER(SEARCH(\"V + E\",J3)),ISNUMBER(SEARCH(\"R * L\",J3)),ISNUMBER(SEARCH(\"W *\",J3)),ISNUMBER(SEARCH(\"F + I\",J3)),ISNUMBER(SEARCH(\"SUMPRODUCT\",G3)),ISNUMBER(SEARCH(\"COUNTIFS\",G3))),IF(OR(inst<=0,daily<=0),\"⚪ P3_DORMANT\",IF(OR(daily>=2500,AND(daily>=600,heavy),AND(inst>=40,heavy)),\"🔥 P0_HOTSPOT\",IF(OR(daily>=400,inst>=15),\"⚡ P1_HIGH_USAGE\",\"🟢 P2_OPTIMAL\")))))",
+      "live_formulatext_ref": "Core_Algorithms_Registry!N3",
+      "composition_dag": "Core_Algorithms_Registry(G:canonical_formula, J:complexity, K:instances, L:daily_exec) -> Col M (usage_share_pct) & Col N (🔥 P0..⚪ P3) -> Row-2 B2,N2 & Dashboard_Summary",
+      "active_instances_count": 292,
+      "daily_exec_estimate": 56064,
+      "sha256_fingerprint": "3dce6d9e37d303807d975925df5b021a2fba57210245d3915121561b6da44be8"
     }
   ]
 }

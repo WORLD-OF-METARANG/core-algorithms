@@ -5,7 +5,8 @@ import unittest
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
-import registry_hygiene as rh
+import cellular_usage_enricher as cue  # noqa: E402
+import registry_hygiene as rh  # noqa: E402
 
 SPACE_PATH_ALGOS = ("ALG-TOK-05", "ALG-GIS-05", "ALG-GIS-06", "ALG-GIS-07")
 EXTENDED_VERIFIED_ALGOS = (
@@ -17,24 +18,45 @@ EXTENDED_VERIFIED_ALGOS = (
 
 
 class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
-    """Covers BUG-CA-REGISTRY-FRESHNESS-COV-01 across all 65 cataloged algorithms."""
+    """Covers all 87 cataloged algorithms (65 code/hybrid + 22 ALG-SH-* cellular formulas)."""
 
     def setUp(self):
         self.reg = json.loads((REPO_ROOT / "catalog" / "algorithms-registry.json").read_text(encoding="utf-8"))
         self.by_id = {e["algo_id"]: e for e in self.reg["algorithms"]}
 
-    def test_fresh_timestamps_and_65_of_65_full_coverage(self):
+    def test_fresh_timestamps_stage1_planes_and_87_of_87_full_coverage(self):
         self.assertGreater(self.reg["generated_at_utc"], "2026-12-22T21:35:10Z")
-        self.assertEqual(self.reg["summary"]["total_algorithms"], 65)
+        self.assertEqual(self.reg["summary"]["total_algorithms"], 87)
         self.assertEqual(self.reg["summary"]["invariant_locked_count"], 45)
-        self.assertEqual(self.reg["summary"]["covered_test_count"], 65)
+        self.assertEqual(self.reg["summary"]["covered_test_count"], 87)
         self.assertEqual(self.reg["summary"]["partial_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_algo_ids"], [])
+        self.assertEqual(
+            self.reg["summary"]["by_execution_plane"],
+            {"CODE_AST": 63, "SHEET_CELL_FORMULA": 22, "HYBRID_DUAL_LOCKED": 2},
+        )
+        for i in range(1, 23):
+            aid = f"ALG-SH-{i:02d}"
+            self.assertIn(aid, self.by_id)
+            sh = self.by_id[aid]
+            self.assertEqual(sh["execution_plane"], "SHEET_CELL_FORMULA")
+            self.assertIn("!", sh["live_formulatext_ref"])
+            self.assertTrue(sh["canonical_formula"].startswith("="))
+            self.assertEqual(sh["canonical_formula"].count("("), sh["canonical_formula"].count(")"), aid)
+            self.assertEqual(sh["canonical_formula"].count('"') % 2, 0, aid)
+            self.assertEqual(sh["sha256_fingerprint"], cue.compute_formula_fingerprint(sh["canonical_formula"]))
+        self.assertEqual(self.by_id["ALG-MFL-06"]["execution_plane"], "HYBRID_DUAL_LOCKED")
+        self.assertEqual(self.by_id["ALG-MFL-06"]["live_formulatext_ref"], "Remediation_Waves!C3")
+        self.assertEqual(self.by_id["ALG-XP-04"]["execution_plane"], "HYBRID_DUAL_LOCKED")
+        self.assertEqual(self.by_id["ALG-XP-04"]["live_formulatext_ref"], "Contributors_Master!Q3")
         for entry in self.reg["algorithms"]:
             self.assertGreater(entry["verified_at_utc"], "2026-12-22T21:35:10Z")
             self.assertEqual(entry["test_coverage_status"], "covered", entry["algo_id"])
             self.assertTrue(entry.get("test_files"), f"Missing test_files for {entry['algo_id']}")
+            self.assertIn("->", entry["composition_dag"])
+            self.assertGreater(entry["active_instances_count"], 0, entry["algo_id"])
+            self.assertGreater(entry["daily_exec_estimate"], 0, entry["algo_id"])
 
     def test_rfc3986_space_path_permalink_canonicalization(self):
         for aid in SPACE_PATH_ALGOS:
@@ -43,25 +65,19 @@ class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
             self.assertNotIn("%2520", entry["permalink"])
             self.assertNotIn(" ", entry["permalink"])
             self.assertEqual(rh.validate_permalink_parity(entry), [])
-        # Idempotency on already-encoded segments
         idem = rh.canonicalize_rfc3986_permalink(
             "WORLD-OF-METARANG", "contracts-sovereign-assets", "Ariyana%20tower/AriyanaTower.sol", 58, 93
         )
         self.assertEqual(idem, self.by_id["ALG-TOK-05"]["permalink"])
 
     def test_invariants_for_vesting_contracts_gis_security_and_topology(self):
-        # ALG-TOK-03 linear cliff vesting monotonicity & cap
         self.assertEqual(rh.linear_vesting_releasable(1_000, 100, 50, 200, 140, 0), 0)
         mid = rh.linear_vesting_releasable(1_000, 100, 50, 200, 200, 100)
         end = rh.linear_vesting_releasable(1_000, 100, 50, 200, 400, 100)
         self.assertEqual((mid, end), (400, 900))
-
-        # ALG-TOK-10, ALG-MFL-07, ALG-MFL-09, ALG-AI-08 deterministic SHA-256 contract/edge digests
         d1 = rh.deterministic_edge_digest("shared-contracts", "shared-sdk", "LOCKSTEP")
         self.assertEqual(len(d1), 64)
         self.assertEqual(d1, rh.deterministic_edge_digest("shared-contracts", "shared-sdk", "LOCKSTEP"))
-
-        # ALG-GIS-01..04, ALG-GIS-09, ALG-TOK-05, ALG-TOK-09, ALG-XP-08, ALG-SEC-08,09,11 registry invariants
         for aid in EXTENDED_VERIFIED_ALGOS:
             entry = self.by_id[aid]
             self.assertGreaterEqual(len(entry["invariants"]), 1)
