@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>شایسته‌سالاری، امتیاز XP نسبی و پاسخ‌گویی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-29T18:33:35Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -13,7 +13,7 @@
 | **`ALG-XP-05`** | FAQHub Q&A Author Reputation & Bounty Scoring Ranker<br/>رتبه‌بندی امتیاز و پاداش پاسخ‌دهندگان مرکز پرسش و پاسخ | [`faqhub-api/app/Http/Controllers/Api/AuthorController.php#L12-L12`](https://github.com/WORLD-OF-METARANG/faqhub-api/blob/main/app/Http/Controllers/Api/AuthorController.php#L12-L12) | `PHP` | `O(A log A)` / `O(A)` | 🔓 Tracked | ✅ covered | `7f85255dfba5ad9d` |
 | **`ALG-XP-06`** | Citizen Level Threshold & Dynasty Progression Service<br/>سرویس آستانه سطح شهروندی و سلسله خاندانی | [`core-microservices/services/levels-service/internal/service/level_service.go#L54-L91`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/levels-service/internal/service/level_service.go#L54-L91) | `Go` | `O(L)` / `O(1)` | 🔓 Tracked | ✅ covered | `62a32eaaf55c2bda` |
 | **`ALG-XP-07`** | Dynasty Creation, Membership & Permission Governance Engine<br/>موتور تشکیل خاندان، عضویت و مجوزهای دودمانی | [`core-microservices/services/dynasty-service/internal/service/dynasty_service.go#L43-L87`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/dynasty-service/internal/service/dynasty_service.go#L43-L87) | `Go` | `O(1)` / `O(1)` | 🔓 Tracked | ✅ covered | `6905450ae15d8d3a` |
-| **`ALG-XP-08`** | FAQHub Client-Side Debounced Q&A Search & Ranking<br/>جستجو و رتبه‌بندی بهینه پرسش و پاسخ در کلاینت وب | [`faqhub-web/src/components/SearchComponent.tsx#L26-L275`](https://github.com/WORLD-OF-METARANG/faqhub-web/blob/main/src/components/SearchComponent.tsx#L26-L275) | `TypeScript` | `O(Q)` / `O(Q)` | 🔓 Tracked | 🔴 uncovered | `d2020c6e8db9e067` |
+| **`ALG-XP-08`** | FAQHub Client-Side Debounced Q&A Search & Ranking<br/>جستجو و رتبه‌بندی بهینه پرسش و پاسخ در کلاینت وب | [`faqhub-web/src/components/SearchComponent.tsx#L26-L275`](https://github.com/WORLD-OF-METARANG/faqhub-web/blob/main/src/components/SearchComponent.tsx#L26-L275) | `TypeScript` | `O(Q)` / `O(Q)` | 🔓 Tracked | ✅ covered | `d2020c6e8db9e067` |
 
 ## Mathematical & Logical Invariants
 
@@ -64,5 +64,5 @@
 ### `ALG-XP-08` — FAQHub Client-Side Debounced Q&A Search & Ranking
 - **Source:** [`faqhub-web/src/components/SearchComponent.tsx#L26-L275`](https://github.com/WORLD-OF-METARANG/faqhub-web/blob/main/src/components/SearchComponent.tsx#L26-L275) (`SearchComponent`)
 - **SHA-256 AST Fingerprint:** `d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af`
-- **Test Coverage:** `uncovered`
+- **Test Coverage:** `covered` (`core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Debounces keystrokes to bound API fan-out while preserving deterministic relevance order.

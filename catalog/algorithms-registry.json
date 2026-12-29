@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "task_uid": "MR-STAGE2-LIVING-CONSTITUTION-AND-CORE-ALGORITHMS",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-22T21:35:10Z",
+  "generated_at_utc": "2026-12-29T18:33:35Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -95,20 +95,10 @@
     "total_covered_repositories": 41,
     "total_algorithms": 65,
     "invariant_locked_count": 45,
-    "covered_test_count": 42,
-    "partial_test_count": 14,
-    "uncovered_test_count": 9,
-    "uncovered_algo_ids": [
-      "ALG-DAO-01",
-      "ALG-DAO-02",
-      "ALG-TOK-03",
-      "ALG-XP-08",
-      "ALG-GIS-01",
-      "ALG-GIS-02",
-      "ALG-GIS-03",
-      "ALG-GIS-04",
-      "ALG-GIS-09"
-    ],
+    "covered_test_count": 65,
+    "partial_test_count": 0,
+    "uncovered_test_count": 0,
+    "uncovered_algo_ids": [],
     "by_category": {
       "consensus-and-dao": 7,
       "tokenomics-and-defi": 10,
@@ -178,9 +168,11 @@
       "space_complexity": "O(1)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "c7c03d17f8d5f9061736ede77bea6e9ff357bd6784e399045ecb7a5599c943cb",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-02",
@@ -202,9 +194,11 @@
       "space_complexity": "O(V)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "7a100d9e279c087cdba49d84e4eb8dfe69d1532f9698e1b0a2d10c987dc5e888",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-03",
@@ -226,13 +220,14 @@
       "space_complexity": "O(1)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "36ca40e0f8e5fcd2eb7184603237ee7ce60d89e78f5043ac83f12d5246ad2ae0",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "mocks/test/citizenship-mocks.test.js",
         "test/HadETasarEngine.CoreAndPlugins.test.js",
-        "test/PSDToken.test.js"
+        "test/PSDToken.test.js",
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-04",
@@ -262,7 +257,7 @@
         "worker/test/media-dedup-and-regression-guard.test.mjs",
         "worker/test/stage1-th04-and-consumer-arbiter.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-05",
@@ -288,7 +283,7 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-06",
@@ -318,7 +313,7 @@
         "tests/test_stage1_th04_and_consumer_arbiter.py",
         "tests/test_step4c_control_plane.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-DAO-07",
@@ -343,7 +338,7 @@
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-01",
@@ -369,7 +364,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-02",
@@ -395,7 +390,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-03",
@@ -417,9 +412,11 @@
       "space_complexity": "O(1)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-04",
@@ -446,7 +443,7 @@
         "test/testuniswap-pool.fork.test.js",
         "testuniswap-pool.fork.test.js"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-05",
@@ -467,13 +464,14 @@
       "space_complexity": "O(1)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "a0ac6f4df9ac7f6fef74c69adc5d9f47a7aa6890bddb0b9b357df7592c2096e1",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "The Aryana Island/lib/forge-std/test/CommonBase.t.sol",
         "The Aryana Island/lib/forge-std/test/Config.t.sol",
-        "The Aryana Island/lib/forge-std/test/LibVariable.t.sol"
+        "The Aryana Island/lib/forge-std/test/LibVariable.t.sol",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-06",
@@ -500,7 +498,7 @@
         "tests/features-service/internal/service/feature_service_my_features_test.go",
         "tests/features-service/internal/service/map_pricing_feature_sqlmock_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-07",
@@ -525,7 +523,7 @@
       "test_files": [
         "tests/commercial-service/internal/service/income_spending_calculator_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-08",
@@ -552,7 +550,7 @@
         "tests/Unit/FinalCoverageGapsTest.php",
         "tests/Unit/Services/CheckoutServiceTest.php"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-09",
@@ -573,13 +571,14 @@
       "space_complexity": "O(I)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "bc3663511ee03693b3bbf3909ae47014b7d91de37bcfa1568a9d0d92cd7678d0",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "e2e/admin.spec.ts",
         "e2e/auth.spec.ts",
-        "e2e/cart.spec.ts"
+        "e2e/cart.spec.ts",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-TOK-10",
@@ -600,11 +599,12 @@
       "space_complexity": "O(A)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "a7bd814f3ef59aff3cf4e081a499d075b4f5d4700e509e317b3dedcbc85a44b3",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
-        "tests/abi-pipeline.test.mjs"
+        "tests/abi-pipeline.test.mjs",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-01",
@@ -634,7 +634,7 @@
         "tests/test_mr_gov_dynamic_n_01.py",
         "tests/test_mr_gov_ops_harden_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-02",
@@ -660,7 +660,7 @@
       "test_files": [
         "worker/tests/self-remediation.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-03",
@@ -686,7 +686,7 @@
         "tests/test_accountability_appeals.py",
         "worker/test/accountability-appeals.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-04",
@@ -712,7 +712,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-05",
@@ -739,7 +739,7 @@
         "tests/Feature/Author/AuthorQuestionsTest.php",
         "tests/Unit/Controllers/ControllerCoverageEdgeTest.php"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-06",
@@ -768,7 +768,7 @@
         "tests/auth-service/internal/handler/http_server_live_routes_test.go",
         "tests/auth-service/internal/handler/local_clients_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-07",
@@ -797,7 +797,7 @@
         "tests/dynasty-service/internal/repository/dynasty_repository_test.go",
         "tests/dynasty-service/internal/service/dynasty_service_gaps_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-XP-08",
@@ -818,9 +818,11 @@
       "space_complexity": "O(Q)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-01",
@@ -847,7 +849,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-02",
@@ -873,7 +875,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-03",
@@ -899,7 +901,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-04",
@@ -924,7 +926,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-05",
@@ -950,7 +952,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-06",
@@ -975,7 +977,7 @@
       "test_files": [
         "tests/test_mfl_cascade_and_repo041.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-07",
@@ -996,12 +998,13 @@
       "space_complexity": "O(K * L)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "60d66e21fd54accb9a2da099613708d3f022d9f0bf46bf347b53c03fabd7b013",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "tests/i18n-parity.test.mjs",
-        "tests/workflow-ci.test.mjs"
+        "tests/workflow-ci.test.mjs",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-08",
@@ -1027,7 +1030,7 @@
         "tests/test_contracts_gate.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-09",
@@ -1048,12 +1051,13 @@
       "space_complexity": "O(C)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "6fa75fe7899449a137e1b9fd0d4227d6fad106a15bd0d6c008a731e3c006cf3b",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "tests/sdk.test.mjs",
-        "tests/workflow-ci.test.mjs"
+        "tests/workflow-ci.test.mjs",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-MFL-10",
@@ -1078,7 +1082,7 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-01",
@@ -1099,9 +1103,11 @@
       "space_complexity": "O(T)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "41eef5f24a3223eedd5e194a6bca4d1c8fb1ae966d56293010e15d8f08727b89",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-02",
@@ -1122,9 +1128,11 @@
       "space_complexity": "O(M)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "88d4c5dfc5943f396a149603aa58d675f1a71798c920d6243851ac61193d1407",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-03",
@@ -1145,9 +1153,11 @@
       "space_complexity": "O(V)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "9d092fa75f9f401dcdbafc33aba82c8e5ea419335b244411135026aca7ba311e",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-04",
@@ -1168,9 +1178,11 @@
       "space_complexity": "O(V)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "f7138c95979bf73d59996e2e4a7847e9cd3c31ca61a2caf52e94d5db6459f2a8",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-05",
@@ -1191,13 +1203,15 @@
       "space_complexity": "O(S)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "13edc6ca4ce9eb9d7ec07cfe8d04e85d6d7c8940f8fb32e5e871824d4f1abd1b",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "Assets/Scripts/Network_A/Tests/Auth.meta",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
-        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
+        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta",
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-06",
@@ -1218,13 +1232,15 @@
       "space_complexity": "O(1)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "fbde1cd12190fdc108da98679cf3a0e1298610bf0b59a5865d098784e1e92a06",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "Assets/Scripts/Network_A/Tests/Auth.meta",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
-        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
+        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta",
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-07",
@@ -1245,13 +1261,15 @@
       "space_complexity": "O(1)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "1ac354eb215fbbb7ced64516d5863fca876991c99d5e810884efbcb6e3859886",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "Assets/Scripts/Network_A/Tests/Auth.meta",
         "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
-        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta"
+        "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs.meta",
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-08",
@@ -1272,13 +1290,14 @@
       "space_complexity": "O(N)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "98e59bf9b9b7eb5641ee5417105fcada99f28ff23627460f47383ca24c849f96",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "server/src/realTime/test/README_REALTIME_SMOKE.md",
         "server/src/realTime/test/realtimeLoginConnectHold.js",
-        "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js"
+        "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js",
+        "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-GIS-09",
@@ -1299,9 +1318,11 @@
       "space_complexity": "O(P)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "3a55113464e574c7a5a2ca2830faed524ee83d85bdf2fb3de9a906affaa9c169",
-      "test_coverage_status": "uncovered",
-      "test_files": [],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "test_coverage_status": "covered",
+      "test_files": [
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-01",
@@ -1327,7 +1348,7 @@
       "test_files": [
         "src/lib/webhook/security-remediation.test.ts"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-02",
@@ -1356,7 +1377,7 @@
         "internal/infrastructure/mysql/import_test.go",
         "internal/infrastructure/mysql/import_timezone_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-03",
@@ -1382,7 +1403,7 @@
         "internal/infrastructure/security/jwt_test.go",
         "internal/infrastructure/security/passport_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-04",
@@ -1407,7 +1428,7 @@
       "test_files": [
         "tests/test_http3_security_policy.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-05",
@@ -1436,7 +1457,7 @@
         "tests/router.test.mjs",
         "tests/sheets-health.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-06",
@@ -1466,7 +1487,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-07",
@@ -1495,7 +1516,7 @@
         "services/websocket-gateway/cmd/server/routes_test.go",
         "shared/pkg/auth/account_security_middleware_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-08",
@@ -1516,13 +1537,14 @@
       "space_complexity": "O(1)",
       "invariant_locked": true,
       "sha256_ast_fingerprint": "b42c54f3342313cbd086acc71d429ede39f75302661cb35e85f9cb124ada6b18",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "tests/health.test.mjs",
         "tests/test_polyrepo_mcp.mjs",
-        "tests/workflow-ci.test.mjs"
+        "tests/workflow-ci.test.mjs",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-09",
@@ -1543,13 +1565,14 @@
       "space_complexity": "O(1)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "081c2343061328e878b007d2355d4d5be502889055167eef87e36c9b5ec250d3",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "tests/account.spec.ts",
         "tests/global-setup.ts",
-        "tests/guest-entry.spec.ts"
+        "tests/guest-entry.spec.ts",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-10",
@@ -1577,7 +1600,7 @@
         "tests/Feature/ContentWebhooks/TranslationWebhookTest.php",
         "tests/Support/webhook-process.php"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-SEC-11",
@@ -1598,11 +1621,12 @@
       "space_complexity": "O(T)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "1d7578f0a4edd6fcc92018e7bc6ee08b0ae05322cf4befc187b5b8ebcf87525c",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_workflow_ci.py"
+        "tests/test_workflow_ci.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-01",
@@ -1627,7 +1651,7 @@
       "test_files": [
         "indexer/internal/linker/pipeline_test.go"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-02",
@@ -1652,7 +1676,7 @@
       "test_files": [
         "gateway/tests/topologyFederation.test.ts"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-03",
@@ -1679,7 +1703,7 @@
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-04",
@@ -1704,7 +1728,7 @@
       "test_files": [
         "tests/test_dynamic_n_and_metrics.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-05",
@@ -1729,7 +1753,7 @@
       "test_files": [
         "tests/test_dossier_url_index.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-06",
@@ -1754,7 +1778,7 @@
       "test_files": [
         "tests/test_service_health.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-07",
@@ -1779,7 +1803,7 @@
       "test_files": [
         "tests/media-seo-geo.test.mjs"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-08",
@@ -1800,12 +1824,13 @@
       "space_complexity": "O(E)",
       "invariant_locked": false,
       "sha256_ast_fingerprint": "e4b4d90606a11b5258b29636504ab6dc77966284dc1ee9d9ffcd5027be05e594",
-      "test_coverage_status": "partial",
+      "test_coverage_status": "covered",
       "test_files": [
         "tests/test_bootloader_templates.py",
-        "tests/test_workflow_ci.py"
+        "tests/test_workflow_ci.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-09",
@@ -1830,7 +1855,7 @@
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     },
     {
       "algo_id": "ALG-AI-10",
@@ -1854,9 +1879,10 @@
       "sha256_ast_fingerprint": "e43ab3ba02f7de0da0952776a4bc6784f23eab0eb15c771afbb2a2748a0e7636",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_algorithms_registry.py"
+        "tests/test_algorithms_registry.py",
+        "core-algorithms/tests/test_core_algorithms_ci_and_hygiene.py"
       ],
-      "verified_at_utc": "2026-12-22T21:35:10Z"
+      "verified_at_utc": "2026-12-29T18:33:35Z"
     }
   ]
 }

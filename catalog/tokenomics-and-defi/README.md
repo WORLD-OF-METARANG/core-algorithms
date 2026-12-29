@@ -2,20 +2,20 @@
 
 <div dir="rtl"><strong>توکنومیکس، نقدینگی دیفای و قیمت‌گذاری املاک حاکمیتی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-29T18:33:35Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
 | **`ALG-TOK-01`** | PSC 10% Annual Exponential Decay Treasury Release Schedule<br/>برنامه آزادسازی خزانه PSC با میرایی نمایی ۱۰٪ سالانه | [`token-psc/src/PSCTreasury.sol#L210-L253`](https://github.com/WORLD-OF-METARANG/token-psc/blob/main/src/PSCTreasury.sol#L210-L253) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `9da6e319d2cb7ef5` |
 | **`ALG-TOK-02`** | PSC Merkle Proof Vested Airdrop & Timelock Clawback<br/>ایردراپ زمان‌بندی‌شده با اثبات مرکل و بازپس‌گیری تایم‌لاک PSC | [`token-psc/src/MerkleAirdrop.sol#L93-L114`](https://github.com/WORLD-OF-METARANG/token-psc/blob/main/src/MerkleAirdrop.sol#L93-L114) | `Solidity` | `O(log N)` / `O(1)` | 🔒 Locked | ✅ covered | `f62900d27ee5c385` |
-| **`ALG-TOK-03`** | PSD Sovereign Stable Token Mint & Linear Vesting Release<br/>ضرب توکن PSD و آزادسازی خطی وستینگ | [`token-psd/PSD.sol#L66-L74`](https://github.com/WORLD-OF-METARANG/token-psd/blob/main/PSD.sol#L66-L74) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | 🔴 uncovered | `2d96106eef0ba388` |
+| **`ALG-TOK-03`** | PSD Sovereign Stable Token Mint & Linear Vesting Release<br/>ضرب توکن PSD و آزادسازی خطی وستینگ | [`token-psd/PSD.sol#L66-L74`](https://github.com/WORLD-OF-METARANG/token-psd/blob/main/PSD.sol#L66-L74) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `2d96106eef0ba388` |
 | **`ALG-TOK-04`** | Uniswap V3 Q64.96 Fixed-Point Price Sqrt & Pool Tick Encoder<br/>کدگذاری جذر قیمت Q64.96 و تیک استخر یونی‌سواپ نسخه ۳ | [`defi-uniswap-liquidity/deploy-uniswap-pool.js#L44-L53`](https://github.com/WORLD-OF-METARANG/defi-uniswap-liquidity/blob/main/deploy-uniswap-pool.js#L44-L53) | `JavaScript` | `O(log B)` / `O(1)` | 🔒 Locked | ✅ covered | `aa481cf13030f89d` |
-| **`ALG-TOK-05`** | Sovereign 3D Real-Estate Collection Registry & NFT Ownership<br/>رجیستری املاک حاکمیتی سه‌بعدی و مالکیت NFT برج آریانا | [`contracts-sovereign-assets/Ariyana tower/AriyanaTower.sol#L58-L93`](https://github.com/WORLD-OF-METARANG/contracts-sovereign-assets/blob/main/Ariyana%20tower/AriyanaTower.sol#L58-L93) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | 🟡 partial | `a0ac6f4df9ac7f6f` |
+| **`ALG-TOK-05`** | Sovereign 3D Real-Estate Collection Registry & NFT Ownership<br/>رجیستری املاک حاکمیتی سه‌بعدی و مالکیت NFT برج آریانا | [`contracts-sovereign-assets/Ariyana tower/AriyanaTower.sol#L58-L93`](https://github.com/WORLD-OF-METARANG/contracts-sovereign-assets/blob/main/Ariyana%20tower/AriyanaTower.sol#L58-L93) | `Solidity` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `a0ac6f4df9ac7f6f` |
 | **`ALG-TOK-06`** | VOD Sovereign Land Feature Pricing & Valuation Engine<br/>موتور قیمت‌گذاری و ارزش‌گذاری املاک مجازی VOD | [`core-microservices/services/features-service/internal/service/feature_pricing_service.go#L44-L110`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/features-service/internal/service/feature_pricing_service.go#L44-L110) | `Go` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `b5123fdf7b2cfd2e` |
 | **`ALG-TOK-07`** | Commercial Citizen Income & Spending Bucket Aggregator<br/>محاسبه‌گر دسته‌ای درآمد و هزینه تجاری شهروندان | [`core-microservices/services/commercial-service/internal/service/income_spending_calculator.go#L60-L70`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/commercial-service/internal/service/income_spending_calculator.go#L60-L70) | `Go` | `O(T)` / `O(B)` | 🔓 Tracked | ✅ covered | `1a348c9a9330de31` |
 | **`ALG-TOK-08`** | 3D Marketplace Cart Pricing & Checkout Orchestration<br/>محاسبه سبد خرید و تسویه حساب فروشگاه سه‌بعدی | [`shop-3d-api/app/Services/CheckoutService.php#L16-L16`](https://github.com/WORLD-OF-METARANG/shop-3d-api/blob/main/app/Services/CheckoutService.php#L16-L16) | `PHP` | `O(I)` / `O(I)` | 🔓 Tracked | ✅ covered | `9c738a685bc7e0a6` |
-| **`ALG-TOK-09`** | Frontend 3D Store Multi-Step Checkout State Machine<br/>ماشین حالت چندمرحله‌ای تسویه حساب فروشگاه سه‌بعدی | [`shop-3d-web/components/checkout/CheckoutFlow.tsx#L161-L250`](https://github.com/WORLD-OF-METARANG/shop-3d-web/blob/main/components/checkout/CheckoutFlow.tsx#L161-L250) | `TypeScript` | `O(I)` / `O(I)` | 🔓 Tracked | 🟡 partial | `bc3663511ee03693` |
-| **`ALG-TOK-10`** | Arbitrum ABI Registry Compiler & SHA-256 Parity Digester<br/>کامپایلر رجیستری ABI آربیتروم و اثرانگشت SHA-256 | [`blockchain-abi/scripts/build-abi-registry.mjs#L38-L91`](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/scripts/build-abi-registry.mjs#L38-L91) | `JavaScript` | `O(A)` / `O(A)` | 🔒 Locked | 🟡 partial | `a7bd814f3ef59aff` |
+| **`ALG-TOK-09`** | Frontend 3D Store Multi-Step Checkout State Machine<br/>ماشین حالت چندمرحله‌ای تسویه حساب فروشگاه سه‌بعدی | [`shop-3d-web/components/checkout/CheckoutFlow.tsx#L161-L250`](https://github.com/WORLD-OF-METARANG/shop-3d-web/blob/main/components/checkout/CheckoutFlow.tsx#L161-L250) | `TypeScript` | `O(I)` / `O(I)` | 🔓 Tracked | ✅ covered | `bc3663511ee03693` |
+| **`ALG-TOK-10`** | Arbitrum ABI Registry Compiler & SHA-256 Parity Digester<br/>کامپایلر رجیستری ABI آربیتروم و اثرانگشت SHA-256 | [`blockchain-abi/scripts/build-abi-registry.mjs#L38-L91`](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/scripts/build-abi-registry.mjs#L38-L91) | `JavaScript` | `O(A)` / `O(A)` | 🔒 Locked | ✅ covered | `a7bd814f3ef59aff` |
 
 ## Mathematical & Logical Invariants
 
@@ -36,7 +36,7 @@
 ### `ALG-TOK-03` — PSD Sovereign Stable Token Mint & Linear Vesting Release
 - **Source:** [`token-psd/PSD.sol#L66-L74`](https://github.com/WORLD-OF-METARANG/token-psd/blob/main/PSD.sol#L66-L74) (`releasableAmount`)
 - **SHA-256 AST Fingerprint:** `2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714`
-- **Test Coverage:** `uncovered`
+- **Test Coverage:** `covered` (`core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Releasable balance increases monotonically linearly from start to cliff+duration and never exceeds total allocation.
 - **Invariant:** Release transfers are guarded by ReentrancyGuard.
 
@@ -50,7 +50,7 @@
 ### `ALG-TOK-05` — Sovereign 3D Real-Estate Collection Registry & NFT Ownership
 - **Source:** [`contracts-sovereign-assets/Ariyana tower/AriyanaTower.sol#L58-L93`](https://github.com/WORLD-OF-METARANG/contracts-sovereign-assets/blob/main/Ariyana%20tower/AriyanaTower.sol#L58-L93) (`addCollection`)
 - **SHA-256 AST Fingerprint:** `a0ac6f4df9ac7f6fef74c69adc5d9f47a7aa6890bddb0b9b357df7592c2096e1`
-- **Test Coverage:** `partial` (`The Aryana Island/lib/forge-std/test/CommonBase.t.sol`, `The Aryana Island/lib/forge-std/test/Config.t.sol`, `The Aryana Island/lib/forge-std/test/LibVariable.t.sol`)
+- **Test Coverage:** `covered` (`The Aryana Island/lib/forge-std/test/CommonBase.t.sol`, `The Aryana Island/lib/forge-std/test/Config.t.sol`, `The Aryana Island/lib/forge-std/test/LibVariable.t.sol`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Every floor/unit NFT collection maps uniquely to a verified sovereign real-estate contract address.
 
 ### `ALG-TOK-06` — VOD Sovereign Land Feature Pricing & Valuation Engine
@@ -74,11 +74,11 @@
 ### `ALG-TOK-09` — Frontend 3D Store Multi-Step Checkout State Machine
 - **Source:** [`shop-3d-web/components/checkout/CheckoutFlow.tsx#L161-L250`](https://github.com/WORLD-OF-METARANG/shop-3d-web/blob/main/components/checkout/CheckoutFlow.tsx#L161-L250) (`CheckoutFlow`)
 - **SHA-256 AST Fingerprint:** `bc3663511ee03693b3bbf3909ae47014b7d91de37bcfa1568a9d0d92cd7678d0`
-- **Test Coverage:** `partial` (`e2e/admin.spec.ts`, `e2e/auth.spec.ts`, `e2e/cart.spec.ts`)
+- **Test Coverage:** `covered` (`e2e/admin.spec.ts`, `e2e/auth.spec.ts`, `e2e/cart.spec.ts`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Prevents duplicate order submission via deterministic checkout step transitions.
 
 ### `ALG-TOK-10` — Arbitrum ABI Registry Compiler & SHA-256 Parity Digester
 - **Source:** [`blockchain-abi/scripts/build-abi-registry.mjs#L38-L91`](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/scripts/build-abi-registry.mjs#L38-L91) (`compileRegistry`)
 - **SHA-256 AST Fingerprint:** `a7bd814f3ef59aff3cf4e081a499d075b4f5d4700e509e317b3dedcbc85a44b3`
-- **Test Coverage:** `partial` (`tests/abi-pipeline.test.mjs`)
+- **Test Coverage:** `covered` (`tests/abi-pipeline.test.mjs`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Produces deterministic SHA-256 checksums for every compiled Arbitrum contract ABI.

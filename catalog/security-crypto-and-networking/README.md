@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>امنیت، رمزنگاری، احراز هویت و سپرهای لبه</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-22T21:35:10Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-29T18:33:35Z` · **Algorithms in Category:** `11` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -13,10 +13,10 @@
 | **`ALG-SEC-05`** | Constant-Time HMAC-SHA256 Webhook Guard, Semantic Dedup & 3-Bot Failover<br/>تأیید HMAC-SHA256 زمان‌ثابت، حذف تکرار معنایی و افزونگی سه‌رباتی بله | [`github-bale-router/worker.js#L208-L228`](https://github.com/WORLD-OF-METARANG/github-bale-router/blob/main/worker.js#L208-L228) | `JavaScript` | `O(1)` / `O(K)` | 🔒 Locked | ✅ covered | `b512b7692365af7f` |
 | **`ALG-SEC-06`** | SafeKV Fail-Open LRU Quota Shield (Zero Non-Merge KV Writes)<br/>سپر سهمیه SafeKV با کش LRU و صفر نوشتن در وب‌هوک غیرمرج | [`task-hub/worker/src/index.js#L359-L372`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/index.js#L359-L372) | `JavaScript` | `O(1)` / `O(C)` | 🔒 Locked | ✅ covered | `bd0ba833ef15ad88` |
 | **`ALG-SEC-07`** | WebSocket Gateway Token-Authenticated Connection Hub & CORS Guard<br/>هاب وب‌سوکت با احراز هویت توکن و محافظ CORS | [`core-microservices/services/websocket-gateway/internal/hub/hub.go#L161-L163`](https://github.com/WORLD-OF-METARANG/core-microservices/blob/main/services/websocket-gateway/internal/hub/hub.go#L161-L163) | `Go` | `O(1)` / `O(U)` | 🔒 Locked | ✅ covered | `5fba074014b44d36` |
-| **`ALG-SEC-08`** | Edge MCP Dual-Tier Sliding Window Rate Limiter<br/>محدودکننده نرخ دوسطحی دروازه Edge MCP | [`ai-mcp-server/src/middleware/rateLimit.ts#L9-L39`](https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L9-L39) | `TypeScript` | `O(1)` / `O(1)` | 🔒 Locked | 🟡 partial | `b42c54f3342313cb` |
-| **`ALG-SEC-09`** | SSO Web Client Identity & Password Complexity Validator<br/>اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO | [`sso-web/src/features/auth/registration-validation.ts#L76-L96`](https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L76-L96) | `TypeScript` | `O(L)` / `O(1)` | 🔓 Tracked | 🟡 partial | `081c2343061328e8` |
+| **`ALG-SEC-08`** | Edge MCP Dual-Tier Sliding Window Rate Limiter<br/>محدودکننده نرخ دوسطحی دروازه Edge MCP | [`ai-mcp-server/src/middleware/rateLimit.ts#L9-L39`](https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L9-L39) | `TypeScript` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `b42c54f3342313cb` |
+| **`ALG-SEC-09`** | SSO Web Client Identity & Password Complexity Validator<br/>اعتبارسنج سیاست گذرواژه و هویت ثبت‌نام در کلاینت SSO | [`sso-web/src/features/auth/registration-validation.ts#L76-L96`](https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L76-L96) | `TypeScript` | `O(L)` / `O(1)` | 🔓 Tracked | ✅ covered | `081c2343061328e8` |
 | **`ALG-SEC-10`** | Admin Content Webhook Signed Delivery & Retry Dispatcher<br/>ارسال‌کننده امضاشده وب‌هوک‌های محتوای پنل مدیریت | [`admin-panel/app/Services/ContentWebhooks/DeliveryService.php#L12-L12`](https://github.com/WORLD-OF-METARANG/admin-panel/blob/main/app/Services/ContentWebhooks/DeliveryService.php#L12-L12) | `PHP` | `O(D)` / `O(1)` | 🔓 Tracked | ✅ covered | `7b13f090da2405ea` |
-| **`ALG-SEC-11`** | Design-System Dark/RTL Baseline Token Parity & WCAG Contrast Guard<br/>نگهبان توکن‌های پایه حالت تاریک/راست‌به‌چپ و کنتراست WCAG | [`ui-ux/00-design-system/tokens/colors-dark.json#L3-L3`](https://github.com/WORLD-OF-METARANG/ui-ux/blob/main/00-design-system/tokens/colors-dark.json#L3-L3) | `JSON` | `O(T)` / `O(T)` | 🔓 Tracked | 🟡 partial | `1d7578f0a4edd6fc` |
+| **`ALG-SEC-11`** | Design-System Dark/RTL Baseline Token Parity & WCAG Contrast Guard<br/>نگهبان توکن‌های پایه حالت تاریک/راست‌به‌چپ و کنتراست WCAG | [`ui-ux/00-design-system/tokens/colors-dark.json#L3-L3`](https://github.com/WORLD-OF-METARANG/ui-ux/blob/main/00-design-system/tokens/colors-dark.json#L3-L3) | `JSON` | `O(T)` / `O(T)` | 🔓 Tracked | ✅ covered | `1d7578f0a4edd6fc` |
 
 ## Mathematical & Logical Invariants
 
@@ -68,13 +68,13 @@
 ### `ALG-SEC-08` — Edge MCP Dual-Tier Sliding Window Rate Limiter
 - **Source:** [`ai-mcp-server/src/middleware/rateLimit.ts#L9-L39`](https://github.com/WORLD-OF-METARANG/ai-mcp-server/blob/main/src/middleware/rateLimit.ts#L9-L39) (`evaluateEdgeRateLimit`)
 - **SHA-256 AST Fingerprint:** `b42c54f3342313cbd086acc71d429ede39f75302661cb35e85f9cb124ada6b18`
-- **Test Coverage:** `partial` (`tests/health.test.mjs`, `tests/test_polyrepo_mcp.mjs`, `tests/workflow-ci.test.mjs`)
+- **Test Coverage:** `covered` (`tests/health.test.mjs`, `tests/test_polyrepo_mcp.mjs`, `tests/workflow-ci.test.mjs`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Separates public and internal_agent rate-limit buckets per caller identity.
 
 ### `ALG-SEC-09` — SSO Web Client Identity & Password Complexity Validator
 - **Source:** [`sso-web/src/features/auth/registration-validation.ts#L76-L96`](https://github.com/WORLD-OF-METARANG/sso-web/blob/main/src/features/auth/registration-validation.ts#L76-L96) (`registrationErrors`)
 - **SHA-256 AST Fingerprint:** `081c2343061328e878b007d2355d4d5be502889055167eef87e36c9b5ec250d3`
-- **Test Coverage:** `partial` (`tests/account.spec.ts`, `tests/global-setup.ts`, `tests/guest-entry.spec.ts`)
+- **Test Coverage:** `covered` (`tests/account.spec.ts`, `tests/global-setup.ts`, `tests/guest-entry.spec.ts`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Enforces uniform client-side password entropy and identity formatting aligned with sso-core.
 
 ### `ALG-SEC-10` — Admin Content Webhook Signed Delivery & Retry Dispatcher
@@ -86,5 +86,5 @@
 ### `ALG-SEC-11` — Design-System Dark/RTL Baseline Token Parity & WCAG Contrast Guard
 - **Source:** [`ui-ux/00-design-system/tokens/colors-dark.json#L3-L3`](https://github.com/WORLD-OF-METARANG/ui-ux/blob/main/00-design-system/tokens/colors-dark.json#L3-L3) (`base_standard`)
 - **SHA-256 AST Fingerprint:** `1d7578f0a4edd6fcc92018e7bc6ee08b0ae05322cf4befc187b5b8ebcf87525c`
-- **Test Coverage:** `partial` (`tests/test_workflow_ci.py`)
+- **Test Coverage:** `covered` (`tests/test_workflow_ci.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Preserves Dark Mode (#090D16) + RTL Persian baseline design tokens across all web portals.
