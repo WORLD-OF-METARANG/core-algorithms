@@ -1,6 +1,6 @@
 # WORLD-OF-METARANG — Master Algorithms Catalog (کاتالوگ جامع الگوریتم‌های سازمان)
 
-> **Generated (UTC):** `2026-12-30T11:10:13Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `110` · **Invariant-Locked:** `45`
+> **Generated (UTC):** `2026-12-30T15:17:29Z` · **Active Repositories:** `41` · **Covered Repositories:** `41` · **Cataloged Algorithms:** `117` · **Invariant-Locked:** `45`
 > **Dynamic Registry Source:** Resolved dynamically from [`WORLD-OF-METARANG/task-hub/schema/repo-registry.json`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/schema/repo-registry.json).
 
 | Category | عنوان فارسی | Count | Dossier |
@@ -12,7 +12,7 @@
 | `spatial-3d-and-gis` — Spatial 3D World, GIS Tile Pyramids, LOD & Kinematics | دنیای سه‌بعدی، نقشه GIS، سطوح جزئیات LOD و کینماتیک | `9` | [`catalog/spatial-3d-and-gis/README.md`](./spatial-3d-and-gis/README.md) |
 | `security-crypto-and-networking` — Security, Cryptography, Zero-Trust Auth & Edge Quota Shields | امنیت، رمزنگاری، احراز هویت و سپرهای لبه | `11` | [`catalog/security-crypto-and-networking/README.md`](./security-crypto-and-networking/README.md) |
 | `ai-graph-and-observability` — AST Code Graph, 10-Layer Forensics, AI NPC & GEO Observability | گراف کد AST، ممیزی ده‌لایه، هوش مصنوعی و رصدپذیری | `10` | [`catalog/ai-graph-and-observability/README.md`](./ai-graph-and-observability/README.md) |
-| `sheet-cellular-governance` — Sheet Cellular & Composed Formula Governance | حاکمیت فرمول‌های سلولی و ترکیبی کاربرگ جامع | `45` | [`catalog/sheet-cellular-governance/README.md`](./sheet-cellular-governance/README.md) |
+| `sheet-cellular-governance` — Sheet Cellular & Composed Formula Governance | حاکمیت فرمول‌های سلولی و ترکیبی کاربرگ جامع | `52` | [`catalog/sheet-cellular-governance/README.md`](./sheet-cellular-governance/README.md) |
 
 ## Test Coverage Audit
-- **Covered:** `110` · **Partial:** `0` · **Uncovered:** `0`
+- **Covered:** `117` · **Partial:** `0` · **Uncovered:** `0`

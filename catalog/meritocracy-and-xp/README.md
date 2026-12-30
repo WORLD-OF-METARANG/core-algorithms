@@ -2,11 +2,11 @@
 
 <div dir="rtl"><strong>شایسته‌سالاری، امتیاز XP نسبی و پاسخ‌گویی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-30T11:10:13Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-30T15:17:29Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **`ALG-XP-01`** | Meritocracy Ledger: Multi-Author Proportional Split, +20% Supervisor Credit & Flat Profiles<br/>دفترکل شایسته‌سالاری: تقسیم نسبی نویسندگان، پاداش ۲۰٪ ناظر و پروفایل یکتا | [`task-hub/scripts/rebuild_ledgers.py#L79-L101`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L79-L101) | `Python` | `O(E log E)` / `O(E + U)` | 🔒 Locked | ✅ covered | `d53ec30a704c2536` |
+| **`ALG-XP-01`** | Meritocracy Ledger: Multi-Author Proportional Split, +20% Supervisor Credit & Flat Profiles<br/>دفترکل شایسته‌سالاری: تقسیم نسبی نویسندگان، پاداش ۲۰٪ ناظر و پروفایل یکتا | [`task-hub/scripts/rebuild_ledgers.py#L57-L79`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L57-L79) | `Python` | `O(E log E)` / `O(E + U)` | 🔒 Locked | ✅ covered | `d53ec30a704c2536` |
 | **`ALG-XP-02`** | 75% Self-Remediated Penalty Forgiveness & Regression Verification Engine<br/>موتور بخشش ۷۵٪ خوداصلاحی و راستی‌آزمایی تست رگرسیون | [`task-hub/worker/src/self-remediation.js#L52-L75`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/self-remediation.js#L52-L75) | `JavaScript` | `O(C + F)` / `O(C)` | 🔒 Locked | ✅ covered | `426869fcd8e1f1c7` |
 | **`ALG-XP-03`** | Owner-Authenticated Accountability Defense Appeal Verifier<br/>راستی‌آزمای احرازهویت‌شده اعتراض و دفاعیه پاسخ‌گویی | [`task-hub/worker/src/accountability-appeals.js#L33-L48`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/worker/src/accountability-appeals.js#L33-L48) | `JavaScript` | `O(I)` / `O(1)` | 🔒 Locked | ✅ covered | `f37b9900024e4e3f` |
 | **`ALG-XP-04`** | Chronological Fault Escalation Multiplier (1.0x -> 1.5x -> 2.25x -> 3.5x)<br/>ضریب تشدید خطای تکرارشونده زمانی (1.0x -> 1.5x -> 2.25x -> 3.5x) | [`task-hub/scripts/mfl_parallel_engine.py#L117-L124`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L117-L124) | `Python` | `O(1)` / `O(1)` | 🔒 Locked | ✅ covered | `20bd2fd618419360` |
@@ -18,7 +18,7 @@
 ## Mathematical & Logical Invariants
 
 ### `ALG-XP-01` — Meritocracy Ledger: Multi-Author Proportional Split, +20% Supervisor Credit & Flat Profiles
-- **Source:** [`task-hub/scripts/rebuild_ledgers.py#L79-L101`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L79-L101) (`filter_verified_appeals_for_owner`)
+- **Source:** [`task-hub/scripts/rebuild_ledgers.py#L57-L79`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/rebuild_ledgers.py#L57-L79) (`filter_verified_appeals_for_owner`)
 - **SHA-256 AST Fingerprint:** `d53ec30a704c25361205d32ff1732a4837b8e91d49e363a1f48ea904211a3496`
 - **Test Coverage:** `covered` (`tests/test_accountability_appeals.py`, `tests/test_mfl_blame_calibration.py`, `tests/test_mr_deep_historical_tasks_41repos.py`, `tests/test_mr_gov_dynamic_n_01.py`, `tests/test_mr_gov_ops_harden_01.py`)
 - **Invariant:** Maintains strict 1-account-1-profile flat files under contributors/profiles/ with Evolves-From: HT-* lineage.
