@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>شایسته‌سالاری، امتیاز XP نسبی و پاسخ‌گویی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-30T06:31:30Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-30T11:10:13Z` · **Algorithms in Category:** `8` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -40,7 +40,7 @@
 ### `ALG-XP-04` — Chronological Fault Escalation Multiplier (1.0x -> 1.5x -> 2.25x -> 3.5x)
 - **Source:** [`task-hub/scripts/mfl_parallel_engine.py#L117-L124`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_parallel_engine.py#L117-L124) (`repeat_multiplier`)
 - **SHA-256 AST Fingerprint:** `20bd2fd618419360256013376642d60f8fe80acd49834337251be6974dbed7c0`
-- **Test Coverage:** `covered` (`tests/test_mfl_blame_calibration.py`, `tests/test_mr_gov_dynamic_n_01.py`)
+- **Test Coverage:** `covered` (`tests/test_mfl_blame_calibration.py`, `tests/test_mr_gov_dynamic_n_01.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Escalates repeated defect penalties strictly monotonically along [1.0, 1.5, 2.25, 3.5] capped at 3.5x.
 
 ### `ALG-XP-05` — FAQHub Q&A Author Reputation & Bounty Scoring Ranker

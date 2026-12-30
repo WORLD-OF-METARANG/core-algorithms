@@ -8,6 +8,7 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 import cellular_usage_enricher as cue  # noqa: E402
 import registry_hygiene as rh  # noqa: E402
 
+TABS7_17_ALGOS = ("ALG-SH-32", "ALG-SH-33", "ALG-SH-34", "ALG-SH-35", "ALG-SH-36", "ALG-SH-37", "ALG-SH-38", "ALG-SH-39", "ALG-SH-40", "ALG-SH-41", "ALG-SH-42", "ALG-SH-43", "ALG-SH-44", "ALG-SH-45")
 SPACE_PATH_ALGOS = ("ALG-TOK-05", "ALG-GIS-05", "ALG-GIS-06", "ALG-GIS-07")
 EXTENDED_VERIFIED_ALGOS = (
     "ALG-TOK-03", "ALG-TOK-05", "ALG-TOK-09", "ALG-TOK-10",
@@ -18,7 +19,7 @@ EXTENDED_VERIFIED_ALGOS = (
 
 
 class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
-    """Covers all 96 cataloged algorithms (65 code/hybrid + 31 ALG-SH-* cellular formulas)."""
+    """Covers all 110 cataloged algorithms (65 code/hybrid + 45 ALG-SH-* cellular formulas: ALG-SH-01..ALG-SH-45)."""
 
     def setUp(self):
         self.reg = json.loads((REPO_ROOT / "catalog" / "algorithms-registry.json").read_text(encoding="utf-8"))
@@ -26,17 +27,17 @@ class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
 
     def test_fresh_timestamps_stage1_planes_and_87_of_87_full_coverage(self):
         self.assertGreater(self.reg["generated_at_utc"], "2026-12-22T21:35:10Z")
-        self.assertEqual(self.reg["summary"]["total_algorithms"], 96)
+        self.assertEqual(self.reg["summary"]["total_algorithms"], 110)
         self.assertEqual(self.reg["summary"]["invariant_locked_count"], 45)
-        self.assertEqual(self.reg["summary"]["covered_test_count"], 96)
+        self.assertEqual(self.reg["summary"]["covered_test_count"], 110)
         self.assertEqual(self.reg["summary"]["partial_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_algo_ids"], [])
         self.assertEqual(
             self.reg["summary"]["by_execution_plane"],
-            {"CODE_AST": 63, "SHEET_CELL_FORMULA": 31, "HYBRID_DUAL_LOCKED": 2},
+            {"CODE_AST": 63, "SHEET_CELL_FORMULA": 45, "HYBRID_DUAL_LOCKED": 2},
         )
-        for i in range(1, 32):
+        for i in range(1, 46):
             aid = f"ALG-SH-{i:02d}"
             self.assertIn(aid, self.by_id)
             sh = self.by_id[aid]
