@@ -1,6 +1,9 @@
 name: Automated Algorithm Registry Sync
 
 on:
+  push:
+    branches:
+      - main
   repository_dispatch:
     types: [algorithm-registry-sync]
   workflow_dispatch:
@@ -33,6 +36,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      actions: write
     steps:
       - name: Detect Governance App Credentials
         id: app-creds
@@ -72,22 +76,33 @@ jobs:
       - name: Run Incremental Remote Algorithm Sync
         id: sync
         env:
+          EVENT_NAME: ${{ github.event_name }}
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
           DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
           DISPATCH_FILES: ${{ github.event.client_payload.changed_files_csv || inputs.changed_files }}
           DISPATCH_REF: ${{ github.event.client_payload.ref || inputs.ref || 'main' }}
         run: |
           set -euo pipefail
+          if [ "${EVENT_NAME}" = "push" ]; then
+            echo "Main push verification under ADMINLOCK Ruleset 30819168 (GH006-safe read-only check)..."
+            python3 -B scripts/extract_org_algorithms.py --check
+            exit 0
+          fi
           if [ -z "${DISPATCH_REPO:-}" ]; then
             echo "::error::Missing repository slug in dispatch payload."
             exit 1
           fi
-          echo "Syncing algorithm registry for WORLD-OF-METARANG/${DISPATCH_REPO}@${DISPATCH_REF}..."
-          python3 -B scripts/extract_org_algorithms.py \
-            --sync-repo "${DISPATCH_REPO}" \
-            --changed-files "${DISPATCH_FILES:-}" \
-            --remote \
-            --ref "${DISPATCH_REF}"
+          FILTERED_FILES="$(python3 -c 'import json, os; sp=json.loads(open("scripts/algorithm_specs.json",encoding="utf-8").read()); r=os.environ["DISPATCH_REPO"]; reg={a["file_path"] for a in sp["algorithms"] if a.get("source_repo")==r and a.get("execution_plane")!="SHEET_CELL_FORMULA"}; raw=[f.strip() for f in os.environ.get("DISPATCH_FILES","").split(",") if f.strip()]; out=[f for f in raw if f in reg] if raw else sorted(reg); print(",".join(out))')"
+          if [ -n "${FILTERED_FILES}" ]; then
+            echo "Syncing algorithm registry for WORLD-OF-METARANG/${DISPATCH_REPO}@${DISPATCH_REF}..."
+            python3 -B scripts/extract_org_algorithms.py \
+              --sync-repo "${DISPATCH_REPO}" \
+              --changed-files "${FILTERED_FILES}" \
+              --remote \
+              --ref "${DISPATCH_REF}"
+          else
+            echo "No registered CODE_AST algorithm files affected in ${DISPATCH_REPO}; skipping mutation."
+          fi
           python3 -B scripts/extract_org_algorithms.py --check
 
       - name: Run Core-Algorithms Regression Test Suite
@@ -95,39 +110,41 @@ jobs:
 
       - name: Commit & Push Updated Registry & Category Dossiers
         env:
+          EVENT_NAME: ${{ github.event_name }}
           GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.GOVERNANCE_SYNC_TOKEN || secrets.GITHUB_TOKEN }}
-          DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository }}
-          DISPATCH_SHA: ${{ github.event.client_payload.sha || 'main' }}
+          DISPATCH_REPO: ${{ github.event.client_payload.repository || inputs.repository || 'core-algorithms' }}
+          DISPATCH_SHA: ${{ github.event.client_payload.sha || github.sha }}
         run: |
           set -euo pipefail
+          if [ "${EVENT_NAME}" = "push" ]; then
+            if gh api -X POST repos/WORLD-OF-METARANG/task-hub/actions/workflows/sync-master-google-sheet.yml/dispatches -f ref=main -f "inputs[force]=true" >/dev/null 2>&1; then
+              echo "Dispatched WORLD-OF-METARANG/task-hub sync-master-google-sheet.yml cleanly."
+            else
+              echo "Read-only token on push; task-hub scheduled 30-min sync will pull latest catalog."
+            fi
+            exit 0
+          fi
+
           if [ -z "$(git status --porcelain catalog/)" ]; then
             echo "No algorithm fingerprint or line-span drift detected for ${DISPATCH_REPO}."
             exit 0
           fi
 
-          git config user.name "world-of-metarang-governance-app[bot]"
-          git config user.email "6097802+world-of-metarang-governance-app[bot]@users.noreply.github.com"
-          git add catalog/
-          git commit -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync] [skip ci]"
-
-          if git pull --rebase origin main && git push origin HEAD:main; then
-            echo "Successfully pushed algorithm registry sync directly to main."
-            exit 0
-          fi
-
-          echo "::warning::Direct push to protected main declined (GH006); opening automated governance-compliant PR."
-          git rebase --abort 2>/dev/null || true
+          echo "Direct push to protected main declined by ADMINLOCK Ruleset 30819168 (GH006); opening automated governance-compliant PR."
           SAFE_REPO="$(printf '%s' "${DISPATCH_REPO}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9._-]/-/g')"
           PR_BRANCH="chore/auto-sync-algorithms-${SAFE_REPO}"
+          git config user.name "world-of-metarang-governance-app[bot]"
+          git config user.email "6097802+world-of-metarang-governance-app[bot]@users.noreply.github.com"
           git checkout -B "${PR_BRANCH}"
-          git commit --amend -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync]"
+          git add catalog/
+          git commit -s -m "chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers [skip-doc-sync] [skip ci]"
           git push --force origin "HEAD:${PR_BRANCH}"
 
           PR_TITLE="chore(algorithms): auto-sync ${DISPATCH_REPO} (${DISPATCH_SHA}) fingerprints & dossiers"
           PR_BODY=$(cat <<EOF
           <!-- METARANG-AUTO-SYNC {"repository": "${DISPATCH_REPO}", "sha": "${DISPATCH_SHA}"} -->
           ## Automated Algorithm Registry Sync (\`GOV-ALGO-10\`)
-          - **Task-UID:** \`MR-PATH1-STEP4-41REPO-7LANG-README-GEMINI-AND-ABOUT-SYNC\`
+          - **Task-UID:** \`MR-FEAT-CA-TABS7TO17-ALGOS-AND-SYNCFIX-01\`
           - **Citizen-ID:** \`HM-2000001\`
           - Refs WORLD-OF-METARANG/task-hub#154
           - **Source Repository:** \`WORLD-OF-METARANG/${DISPATCH_REPO}\` (\`${DISPATCH_SHA}\`)

@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>حاکمیت فرمول‌های سلولی و ترکیبی کاربرگ جامع</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-30T06:31:30Z` · **Algorithms in Category:** `31` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-30T11:10:13Z` · **Algorithms in Category:** `45` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -29,7 +29,7 @@
 | **`ALG-SH-21`** | Execution_Failures_Ledger Gate/Repo Recurrence Streak & 🚨 STRUCTURAL_REVIEW Escalator (Cols M & O)<br/>شمارنده تکرار خطای دروازه/مخزن و هشدار بازنگری ساختاری 🚨 در دفتر شکست‌های اجرایی | [`task-hub/scripts/sheets_compiler/execution_failures_tab.py#L25-L26`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/execution_failures_tab.py#L25-L26) | `GoogleSheetsFormula` | `O(E)` / `O(1)` | 🔓 Tracked | ✅ covered | `a50efa2e7e59971f` |
 | **`ALG-SH-22`** | 17-Tab Row-2 BOT-1002 Monitor Ribbon & Tab-13 Usage-Share / 🔥 P0_HOTSPOT Telemetry Classifier<br/>نوار پایش ردیف ۲ در ۱۷ تب و طبقه‌بند سهم مصرف و کانون بهینه‌سازی 🔥 P0_HOTSPOT در تب ۱۳ | [`task-hub/scripts/sheets_compiler/core_algorithms_stage1.py#L69-L76`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L69-L76) | `GoogleSheetsFormula` | `O(A)` / `O(1)` | 🔓 Tracked | ✅ covered | `a045f3fd6f9bea9a` |
 | **`ALG-SH-23`** | Page-1 Zone-A O(1) Row-2 Monitor Linker & 4-Plane Citizen Quorum Rollup<br/>پیونددهنده O(1) نوارهای پایش ردیف ۲ و تجمیع‌گر نصاب ۴ صفحه کنترلی در صفحه اول | [`task-hub/scripts/sheets_compiler/dashboard_formulas.py#L24-L61`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61) | `GoogleSheetsFormula` | `O(1)` / `O(1)` | 🔓 Tracked | ✅ covered | `728ccff0301584f1` |
-| **`ALG-SH-24`** | Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup<br/>تجمیع‌گر زنده پیشرفت امواج اصلاحی و وضعیت تکمیل بک‌لاگ جامع در صفحه اول | [`task-hub/scripts/sheets_compiler/dashboard_formulas.py#L24-L61`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61) | `GoogleSheetsFormula` | `O(W)` / `O(1)` | 🔓 Tracked | ✅ covered | `663bc3eb8c68e314` |
+| **`ALG-SH-24`** | Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup<br/>تجمیع‌گر زنده پیشرفت امواج اصلاحی و وضعیت تکمیل بک‌لاگ جامع در صفحه اول | [`task-hub/scripts/sheets_compiler/dashboard_formulas.py#L24-L61`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61) | `GoogleSheetsFormula` | `O(W)` / `O(1)` | 🔓 Tracked | ✅ covered | `f3eea1a81ed23f3d` |
 | **`ALG-SH-25`** | Inquiry_Prompt_Bench Dynamic Active-Wave Banner & Decision-Driven STEP_STAGE Classifier<br/>بنر پویای موج فعال و طبقه‌بند مرحله گام (STEP_STAGE) مبتنی بر تصمیم معمار در میز پرسشگری | [`task-hub/scripts/sheets_compiler/inquiry_prompt_tab.py#L38-L39`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L38-L39) | `GoogleSheetsFormula` | `O(1)` / `O(1)` | 🔓 Tracked | ✅ covered | `6292aa7cd5cdbd87` |
 | **`ALG-SH-26`** | Inquiry_Prompt_Bench Live Wave Context, DAO Net-Units & Failure-Ledger Overlay<br/>سنتزگر بافت زنده موج، واحدهای خالص رأی DAO و شمارشگر خطاهای اجرایی در میز پرسشگری | [`task-hub/scripts/sheets_compiler/inquiry_prompt_tab.py#L63-L81`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L63-L81) | `GoogleSheetsFormula` | `O(W + E)` / `O(W)` | 🔓 Tracked | ✅ covered | `94337d6b3fca0f83` |
 | **`ALG-SH-27`** | DAO_Prompt_Votes Row-2 Approve/Veto/Net Monitor & Live Discussion-URL Fallback Resolver<br/>نوار پایش ردیف ۲ آرای موافق/وتو/خالص DAO و بازیاب زنده لینک گفتگوی گیت‌هاب با حفظ قفل وزن رأی | [`task-hub/scripts/sheets_compiler/core_algorithms_stage1.py#L24-L28`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L24-L28) | `GoogleSheetsFormula` | `O(V)` / `O(1)` | 🔓 Tracked | ✅ covered | `152afd39c4628bdf` |
@@ -37,13 +37,27 @@
 | **`ALG-SH-29`** | Repo_Registry O(1) Hoisted ci-actions@v2 Drift Anchor (H2 -> H3:H200)<br/>لنگر تجمیعی O(1) نسخه ci-actions@v2 از ردیف پایش H2 به تمام مخازن (حذف ۴۰ جستجوی MATCH تکراری) | [`task-hub/scripts/sheets_compiler/core_algorithms_stage1.py#L29-L30`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L29-L30) | `GoogleSheetsFormula` | `O(1)` / `O(1)` | 🔓 Tracked | ✅ covered | `a359d671ab234ace` |
 | **`ALG-SH-30`** | Repo_Registry Live Issue-Guard Error & Open Execution-Failure Overlay (Col I)<br/>پایشگر زنده وضعیت محافظ ایشو با تلفیق خطاهای Issues_Queue!AF و شکست‌های باز اجرایی (ستون I) | [`task-hub/scripts/sheets_compiler/core_algorithms_stage1.py#L31-L39`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L31-L39) | `GoogleSheetsFormula` | `O(I + E)` / `O(1)` | 🔓 Tracked | ✅ covered | `ac5e21d1d8000852` |
 | **`ALG-SH-31`** | Repo_Registry Composite Wave-State, Readme Readiness % & Open Forensic-Bug Status (Col J)<br/>وضعیت ترکیبی موج اصلاحی، درصد آمادگی مستندات و شمارش باگ‌های باز کالبدشکافی مخزن (ستون J) | [`task-hub/scripts/sheets_compiler/core_algorithms_stage1.py#L40-L46`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L40-L46) | `GoogleSheetsFormula` | `O(F + W)` / `O(1)` | 🔓 Tracked | ✅ covered | `593a8e521c580839` |
+| **`ALG-SH-32`** | Issues_Queue Epic & Multi-Repo Fanout Completion Progress Ratio (Col W)<br/>نسبت پیشرفت تکمیل اپیک‌ها و تسک‌های چندمخزنی در صف ایشوها (ستون W) | [`task-hub/scripts/sheets_compiler/workbook_tab_formulas.py#L39-L42`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L39-L42) | `GoogleSheetsFormula` | `O(I + R)` / `O(1)` | 🔓 Tracked | ✅ covered | `0606b1e3a06e6454` |
+| **`ALG-SH-33`** | Issues_Queue ISO-8601 UTC SLA Deadline Synthesizer (Col AA)<br/>محاسبه‌گر خودکار سررسید SLA استاندارد ISO-8601 از زمان اعزام و تخمین روز (ستون AA) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L47-L48`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L47-L48) | `GoogleSheetsFormula` | `O(1)` / `O(1)` | 🔓 Tracked | ✅ covered | `b22f85b77161545b` |
+| **`ALG-SH-34`** | Issues_Queue Hybrid Citizen-ID Roster XLOOKUP & Repo-Join Parity Guard (Col AC & H2)<br/>جستجوی ترکیبی شناسه شهروندی از جدول مشارکت‌کنندگان با پشتیبان امن و پایشگر تطابق مخزن (ستون AC و H2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L50-L54`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L50-L54) | `GoogleSheetsFormula` | `O(C)` / `O(1)` | 🔓 Tracked | ✅ covered | `c4c754d9e71a66ac` |
+| **`ALG-SH-35`** | Repo_Readmes_Master Hybrid Forensic Dossier Findings Counter (Col I)<br/>شمارنده ترکیبی وضعیت پرونده کالبدشکافی و یافته‌های ثبت‌شده هر مخزن (ستون I) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L56-L57`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L56-L57) | `GoogleSheetsFormula` | `O(F)` / `O(1)` | 🔓 Tracked | ✅ covered | `f2f11a95552a4a07` |
+| **`ALG-SH-36`** | Repo_Readmes_Master Row-2 Fleet Readiness Mean Monitor (Cell G2)<br/>پایشگر ردیف ۲ میانگین درصد آمادگی مستندات و پایداری کل مخازن (سلول G2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L17-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L17-L43) | `GoogleSheetsFormula` | `O(R)` / `O(R)` | 🔓 Tracked | ✅ covered | `0d0014ffe2de93f1` |
+| **`ALG-SH-37`** | Org_Audit_Snapshots Historical Value-Freeze & Latest Health Pointer (Cell H2 & Newest Row)<br/>قفل انجماد مقادیر تاریخی اسنپ‌شات‌ها و اشاره‌گر سلامت آخرین ممیزی زنده (سلول H2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L18-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L18-L43) | `GoogleSheetsFormula` | `O(S)` / `O(1)` | 🔓 Tracked | ✅ covered | `182da50d5cb62af8` |
+| **`ALG-SH-38`** | Contributors_Master 200-Row Dynamic Rank & Split-Credit Reconciliation (Col A & Cell J2)<br/>رتبه‌بندی پویای ۲۰۰ ردیفه مشارکت‌کنندگان بدون سقف ۲۸تایی و تطبیق تسهیم امتیاز تاریخی (ستون A و J2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L59-L60`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L59-L60) | `GoogleSheetsFormula` | `O(C)` / `O(1)` | 🔓 Tracked | ✅ covered | `abe4d9088f8a09e8` |
+| **`ALG-SH-39`** | Forensic_Bugs_Tracker Pure XLOOKUP Hub-Issue Linker & Pre-Dispatch Monitor (Col L & L2)<br/>پیونددهنده خالص XLOOKUP ایشوی مرکزی یافته‌های کالبدشکافی و پایشگر پیشا-اعزام (ستون L و L2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L62-L63`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L62-L63) | `GoogleSheetsFormula` | `O(I)` / `O(1)` | 🔓 Tracked | ✅ covered | `c3949f26219bec51` |
+| **`ALG-SH-40`** | Historical_Tasks_Catalog Prefix-Stripped Lineage Verifier & Pool-XP Monitor (Cells L2 & J2)<br/>راستی‌آزمای زنجیره تبارنامه تسک‌های تاریخی با حذف پیشوند Evolves-From و تطبیق ۵۳۰٬۰۷۵ XP (سلول L2 و J2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L22-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L22-L43) | `GoogleSheetsFormula` | `O(H)` / `O(H)` | 🔓 Tracked | ✅ covered | `e35cc7236feaeb72` |
+| **`ALG-SH-41`** | Master_Task_Backlog Live DONE Critical-Path & Done+Open=Total Reconciler (Col H & E2/H2)<br/>تطبیق‌گر زنده مسیر بحرانی و تساوی Done+Open=Total در بک‌لاگ جامع تسک‌ها (ستون H و E2/H2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L65-L66`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L65-L66) | `GoogleSheetsFormula` | `O(I)` / `O(1)` | 🔓 Tracked | ✅ covered | `863b4195c207ee71` |
+| **`ALG-SH-42`** | Master_Task_Backlog Transitive Unmet-Dependency Blocker Resolver (Col M)<br/>رفع‌کننده خودکار وابستگی‌های باز پس از تکمیل تسک پیش‌نیاز در گراف بک‌لاگ (ستون M) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L68-L69`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L68-L69) | `GoogleSheetsFormula` | `O(B)` / `O(1)` | 🔓 Tracked | ✅ covered | `9aa87353fc9d6c9b` |
+| **`ALG-SH-43`** | Master_Task_Backlog Cross-Tab Template_Schema & Remediation_Waves FK Guard (Cells Q2 & G2)<br/>محافظ کلید خارجی قالب‌های Tab-14 و امواج اصلاحی Tab-2 در بک‌لاگ جامع (سلول‌های Q2 و G2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L24-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L24-L43) | `GoogleSheetsFormula` | `O(B * T)` / `O(B)` | 🔓 Tracked | ✅ covered | `e4f75450f11bf449` |
+| **`ALG-SH-44`** | Automations_Registry Live Health & Tab-17 Open Execution-Failure Classifier (Col B & Cell E2)<br/>طبقه‌بند زنده سلامت اتوماسیون‌ها با اتصال مستقیم به شکست‌های باز اجرایی تب ۱۷ (ستون B و E2) | [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L71-L72`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L71-L72) | `GoogleSheetsFormula` | `O(E)` / `O(1)` | 🔓 Tracked | ✅ covered | `8d7bf231560f8918` |
+| **`ALG-SH-45`** | Execution_Failures_Ledger 41-Repo Gate-by-Repo Recurrence Streak Counter (Col M)<br/>شمارنده تکرار خطای گیت به تفکیک مخزن در دفتر کل شکست‌های ۴۱ مخزنی (ستون M) | [`task-hub/scripts/sheets_compiler/execution_failures_tab.py#L21-L22`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/execution_failures_tab.py#L21-L22) | `GoogleSheetsFormula` | `O(E)` / `O(1)` | 🔓 Tracked | ✅ covered | `363ef8b0ed2511fb` |
 
 ## Mathematical & Logical Invariants
 
 ### `ALG-SH-01` — Page-1 17-Tab BOT-1002 Freshness Quorum & Monitor Presence Verdict
 - **Source:** [`task-hub/scripts/sheets_compiler/dashboard_formulas.py#L24-L61`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61) (`SIBLING_FORMULAS`)
 - **SHA-256 AST Fingerprint:** `a8c6ce952484644ce053dfeaea280232b1c5cfa3479eff5cf15866ee1635fea1`
-- **Test Coverage:** `covered` (`tests/test_dynamic_dashboard_and_wave_solver.py`, `tests/test_full_sheet_dynamic_formulas_and_charts.py`, `tests/test_page1_i18n_and_hover_notes_lock.py`)
+- **Test Coverage:** `covered` (`tests/test_dynamic_dashboard_and_wave_solver.py`, `tests/test_full_sheet_dynamic_formulas_and_charts.py`, `tests/test_page1_i18n_and_hover_notes_lock.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Evaluates VERIFIED_FRESH (17/17) iff all 17 workbook tabs expose active Row-2 BOT-1002 monitor banners.
 - **Invariant:** Degrades deterministically to DRIFT_DETECTED (k/17) on any missing or overwritten monitor row.
 
@@ -203,7 +217,7 @@
 
 ### `ALG-SH-24` — Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup
 - **Source:** [`task-hub/scripts/sheets_compiler/dashboard_formulas.py#L24-L61`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61) (`SIBLING_FORMULAS`)
-- **SHA-256 AST Fingerprint:** `663bc3eb8c68e314971bf793408abbb7e8a27bb69eb3c9cf3bbc66614d531e60`
+- **SHA-256 AST Fingerprint:** `f3eea1a81ed23f3ddf4bfd9cefa941be5e2d5991d640dc144ddc3432d319095d`
 - **Test Coverage:** `covered` (`tests/test_dynamic_dashboard_and_wave_solver.py`, `tests/test_full_sheet_dynamic_formulas_and_charts.py`, `tests/test_page1_i18n_and_hover_notes_lock.py`)
 - **Invariant:** Synthesizes merged/staged, open, and ready wave counts directly from Remediation_Waves!A$3:O$200.
 - **Invariant:** Links Master_Task_Backlog!B2,E2,H2 Done/Open Row-2 monitors in O(1) without 2D full-grid INDEX scans.
@@ -256,3 +270,98 @@
 - **Test Coverage:** `covered` (`tests/test_m09_tabs1to6_formulas_and_algo_sync.py`, `tests/test_workbook_16tab_complete_hardening.py`)
 - **Invariant:** Composes WAVE_OPEN/CLEAN state, live Repo_Readmes_Master!G readiness percentage, and open Forensic_Bugs_Tracker count in-place in Col J.
 - **Invariant:** Preserves [stage:staging] tags for GOV-STAGE-11 Dokploy repositories and downstream Page-1 exemption tallies.
+
+### `ALG-SH-32` — Issues_Queue Epic & Multi-Repo Fanout Completion Progress Ratio (Col W)
+- **Source:** [`task-hub/scripts/sheets_compiler/workbook_tab_formulas.py#L39-L42`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L39-L42) (`iq_progress_formula`)
+- **SHA-256 AST Fingerprint:** `0606b1e3a06e64549da09f07acc04a5167a92c068b5102153e7fe092b667dc57`
+- **Test Coverage:** `covered` (`tests/test_full_sheet_dynamic_formulas_and_charts.py`, `tests/test_gov_wave01_taskhub_remediations.py`, `tests/test_m09_tabs1to6_formulas_and_algo_sync.py`, `tests/test_tab17_execution_failures_ledger.py`, `tests/test_tabs7_to_17_m12.py`)
+- **Invariant:** Resolves ALL-N-REPOS, comma-delimited multi-repo fanout, and EP-* child-task completion counts dynamically.
+- **Invariant:** Normalizes WORLD-OF-METARANG/ prefix on target_repo so self-inclusion is never double-counted.
+
+### `ALG-SH-33` — Issues_Queue ISO-8601 UTC SLA Deadline Synthesizer (Col AA)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L47-L48`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L47-L48) (`iq_sla_due_formula`)
+- **SHA-256 AST Fingerprint:** `b22f85b77161545b47a045dc3478bf240216b8432723d9819ffdc51177c008bf`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Derives deterministic YYYY-MM-DDT23:59:59Z SLA deadlines from populated Col G dispatch_at timestamps plus Col Z estimated_days (>= 1 day).
+- **Invariant:** Degrades cleanly to SLA_UNSET without #VALUE! when dispatch_at is shorter than 10 chars.
+
+### `ALG-SH-34` — Issues_Queue Hybrid Citizen-ID Roster XLOOKUP & Repo-Join Parity Guard (Col AC & H2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L50-L54`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L50-L54) (`iq_citizen_id_formula`)
+- **SHA-256 AST Fingerprint:** `c4c754d9e71a66ac2f0c6ad4ff7a20e8663ae40f29f6f88cb5d6855215f19b01`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Resolves claimed HM-* Citizen-IDs live via XLOOKUP on Contributors_Master!D->B while preserving verified stored HM-* fallbacks for pending-claim roster specialists.
+- **Invariant:** Couples with Issues_Queue!H2 normalized slug join monitor against Repo_Registry!C.
+
+### `ALG-SH-35` — Repo_Readmes_Master Hybrid Forensic Dossier Findings Counter (Col I)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L56-L57`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L56-L57) (`rrm_dossier_status_formula`)
+- **SHA-256 AST Fingerprint:** `f2f11a95552a4a071f8be0798d356b6560144f8150fe95bd5c3b508b2e779967`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Emits STAGED (n findings) dynamically from Forensic_Bugs_Tracker!E while preserving STAGED* prefix compatibility for Org_Audit_Snapshots!I and DCR Z-score.
+- **Invariant:** Maintains 14-column Repo_Readmes_Master schema with zero shadow columns.
+
+### `ALG-SH-36` — Repo_Readmes_Master Row-2 Fleet Readiness Mean Monitor (Cell G2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L17-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L17-L43) (`RRM_G2_MONITOR`)
+- **SHA-256 AST Fingerprint:** `0d0014ffe2de93f151f741b5eb484563d2fb664ac1f1bc26184c14b4d904d02a`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Separates F2 audit_version monitor from G2 numeric percentage readiness mean across all active repositories.
+- **Invariant:** Matches Org_Audit_Snapshots!F latest readiness rollup to 0.1% precision.
+
+### `ALG-SH-37` — Org_Audit_Snapshots Historical Value-Freeze & Latest Health Pointer (Cell H2 & Newest Row)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L18-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L18-L43) (`OAS_H2_MONITOR`)
+- **SHA-256 AST Fingerprint:** `182da50d5cb62af8dbc10acd3944d73c912cfe1ff4177e2368fcbc9c4f3fcd6c`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Freezes all historical rows (idx < newest) to immutable static snapshot values while keeping live cross-tab formulas exclusively on the newest snapshot row.
+- **Invariant:** Anchors FORMULATEXT on frozen Row-2 monitor cell H2 so multi-snapshot history expansion never invalidates Tab 13 parity.
+
+### `ALG-SH-38` — Contributors_Master 200-Row Dynamic Rank & Split-Credit Reconciliation (Col A & Cell J2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L59-L60`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L59-L60) (`cm_rank_formula`)
+- **SHA-256 AST Fingerprint:** `abe4d9088f8a09e83a6bccb0324d09bfdc200b1cb81f990e3bf7a9a0b76e1dd1`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Eliminates the legacy Q$3:Q$28 rank ceiling via =IF(Q{r}="","",RANK(Q{r},Q$3:Q$200,0)) while keeping Col L live_xp locked to verified-completions.json.
+- **Invariant:** Reconciles 1,688 contributor task credits vs 1,676 unique historical tasks (Δ=+12 multi-author split-credit tasks, 530,075.0 XP exact parity) in J2.
+
+### `ALG-SH-39` — Forensic_Bugs_Tracker Pure XLOOKUP Hub-Issue Linker & Pre-Dispatch Monitor (Col L & L2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L62-L63`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L62-L63) (`fbt_hub_link_formula`)
+- **SHA-256 AST Fingerprint:** `c3949f26219bec51f64a511462ab30458a60bb7a41b089a4e83bb5ff6f4f53fa`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Enforces 100% pure formulaic XLOOKUP across Col L (0 mixed static/formula cells) and drops per-row header MATCH overhead.
+- **Invariant:** Tracks InHub vs PreDispatch task_uid counts live in L2 while preserving numeric B2 for Page-1 open/closed subtraction.
+
+### `ALG-SH-40` — Historical_Tasks_Catalog Prefix-Stripped Lineage Verifier & Pool-XP Monitor (Cells L2 & J2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L22-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L22-L43) (`HTC_L2_MONITOR`)
+- **SHA-256 AST Fingerprint:** `e35cc7236feaeb7217904db31c03e936565acbc9452355322a0408707ac91fda`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Strips 'Evolves-From: ' via SUBSTITUTE before matching parent anchors against Col A while keeping all 1,676 historical rows and 530,075 XP strictly immutable.
+- **Invariant:** Surfaces 1,676 unique tasks vs 1,688 contributor credits split-credit reconciliation in J2.
+
+### `ALG-SH-41` — Master_Task_Backlog Live DONE Critical-Path & Done+Open=Total Reconciler (Col H & E2/H2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L65-L66`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L65-L66) (`mtb_crit_path_formula`)
+- **SHA-256 AST Fingerprint:** `863b4195c207ee71a8688220833127206b327b3066e62acfbb9523b7772c71d2`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Reconciles lifecycle_status_tag (Col E) with live Issues_Queue!E COMPLETED state via XLOOKUP without header MATCH.
+- **Invariant:** Scopes E2 and H2 Row-2 monitors with COUNTIFS(B3:B500,"<>",...) so blank trailing rows never inflate Open and Done + Open == Total holds strictly.
+
+### `ALG-SH-42` — Master_Task_Backlog Transitive Unmet-Dependency Blocker Resolver (Col M)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L68-L69`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L68-L69) (`mtb_unmet_deps_formula`)
+- **SHA-256 AST Fingerprint:** `9aa87353fc9d6c9b5e5056f006830ad3bec21fc6e80abd9afdc730eea481eebf`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Clears unmet_deps to NONE automatically whenever the task itself or its upstream dependency in Col B transitions to H="DONE".
+
+### `ALG-SH-43` — Master_Task_Backlog Cross-Tab Template_Schema & Remediation_Waves FK Guard (Cells Q2 & G2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L24-L43`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L24-L43) (`MTB_Q2_MONITOR`)
+- **SHA-256 AST Fingerprint:** `e4f75450f11bf4493d308669faf6da10819f66dd4c01158ca1954731d453797c`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Verifies TplFK_Orphans=0 across all 10 canonical Template_Schema IDs (including 02-backend-golang-task, 03-3d-asset-task, 05-devops-infra) and wave FK linkage to Tab 2.
+
+### `ALG-SH-44` — Automations_Registry Live Health & Tab-17 Open Execution-Failure Classifier (Col B & Cell E2)
+- **Source:** [`task-hub/scripts/sheets_compiler/tabs7_to_17_formulas.py#L71-L72`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L71-L72) (`ar_status_class_formula`)
+- **SHA-256 AST Fingerprint:** `8d7bf231560f8918b8b87266634c04269de22bbc22e5ec4d50ae972b6f8bc84b`
+- **Test Coverage:** `covered` (`tests/test_tabs7_to_17_m12.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Automatically downgrades an automation's status_class to IMPLEMENTED_NEEDS_FIX whenever Execution_Failures_Ledger records an OPEN_ACTIVE failure on its host_repo or L flags drift/error.
+- **Invariant:** Exposes fleet-wide matched failure-repo coverage and open failure counts in Automations_Registry!E2.
+
+### `ALG-SH-45` — Execution_Failures_Ledger 41-Repo Gate-by-Repo Recurrence Streak Counter (Col M)
+- **Source:** [`task-hub/scripts/sheets_compiler/execution_failures_tab.py#L21-L22`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/execution_failures_tab.py#L21-L22) (`failure_recurrence_formula`)
+- **SHA-256 AST Fingerprint:** `363ef8b0ed2511fb0af9b3198c76cc421c0a95fe818a1b4841dd3d9fbacb9fd4`
+- **Test Coverage:** `covered` (`tests/test_tab17_execution_failures_ledger.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
+- **Invariant:** Computes exact per-(gate_or_rule_id, target_repo) recurrence streaks across 41 harvested repositories, triggering Col O 🚨 STRUCTURAL_REVIEW at M >= 3.

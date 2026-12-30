@@ -2,7 +2,7 @@
 
 <div dir="rtl"><strong>کامپایلر MFL، فریم‌بندی اینترنت اشیا و زمان‌بندی موازی</strong> — رده تخصصی الگوریتم‌های استخراج‌شده از مخازن فعال سازمان <code>WORLD-OF-METARANG</code></div>
 
-> **Verified At (UTC):** `2026-12-30T06:31:30Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
+> **Verified At (UTC):** `2026-12-30T11:10:13Z` · **Algorithms in Category:** `10` · **Registry:** [`../algorithms-registry.json`](../algorithms-registry.json)
 
 | Algo ID | Title (EN / FA) | Repo & Permalink | Lang | Complexity (T / S) | Lock | Test Coverage | SHA-256 AST Fingerprint |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -54,7 +54,7 @@
 ### `ALG-MFL-06` — Quadratic 2 -> 4 -> 16 Bottleneck Repository Slicer
 - **Source:** [`task-hub/scripts/mfl_bottleneck_slicer.py#L47-L92`](https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/mfl_bottleneck_slicer.py#L47-L92) (`score_repo_bottleneck`)
 - **SHA-256 AST Fingerprint:** `6dd752e35ea7be8ea900c38df6a2fd26268dbd64d1f166c1af0579a9c0b67703`
-- **Test Coverage:** `covered` (`tests/test_mfl_cascade_and_repo041.py`)
+- **Test Coverage:** `covered` (`tests/test_mfl_cascade_and_repo041.py`, `core-algorithms/tests/test_registry_freshness_and_coverage.py`)
 - **Invariant:** Slices high-defect / high-symbol bottleneck repositories into parallel independent execution shards along 2 -> 4 -> 16 progression.
 
 ### `ALG-MFL-07` — Deterministic 7-Locale i18n Dictionary Bundler & SHA-256 Parity Engine

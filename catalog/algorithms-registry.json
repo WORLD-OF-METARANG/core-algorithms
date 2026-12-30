@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "task_uid": "MR-FEAT-CA-CELLULAR-ALGOS-USAGE-01",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-30T06:31:30Z",
+  "generated_at_utc": "2026-12-30T11:10:13Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -93,9 +93,9 @@
   "summary": {
     "total_active_repositories": 41,
     "total_covered_repositories": 41,
-    "total_algorithms": 96,
+    "total_algorithms": 110,
     "invariant_locked_count": 45,
-    "covered_test_count": 96,
+    "covered_test_count": 110,
     "partial_test_count": 0,
     "uncovered_test_count": 0,
     "uncovered_algo_ids": [],
@@ -107,15 +107,15 @@
       "spatial-3d-and-gis": 9,
       "security-crypto-and-networking": 11,
       "ai-graph-and-observability": 10,
-      "sheet-cellular-governance": 31
+      "sheet-cellular-governance": 45
     },
     "by_execution_plane": {
       "CODE_AST": 63,
-      "SHEET_CELL_FORMULA": 31,
+      "SHEET_CELL_FORMULA": 45,
       "HYBRID_DUAL_LOCKED": 2
     },
-    "total_active_instances": 5492,
-    "total_daily_exec_estimate": 474010,
+    "total_active_instances": 7109,
+    "total_daily_exec_estimate": 826382,
     "code_graph_symbols_inspected": 9301
   },
   "categories": [
@@ -185,7 +185,7 @@
       "test_files": [
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "dao-governance",
       "symbol_or_cell_range": "workers/index.ts::computeProgressiveVoteImpact (L162-L181)",
@@ -194,7 +194,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "dao-governance/workers/index.ts::computeProgressiveVoteImpact -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 300,
       "sha256_fingerprint": "c7c03d17f8d5f9061736ede77bea6e9ff357bd6784e399045ecb7a5599c943cb"
     },
     {
@@ -221,7 +221,7 @@
       "test_files": [
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "dao-governance",
       "symbol_or_cell_range": "workers/index.ts::evaluateCollusionRiskScore (L186-L221)",
@@ -230,7 +230,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "dao-governance/workers/index.ts::evaluateCollusionRiskScore -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 200,
       "sha256_fingerprint": "7a100d9e279c087cdba49d84e4eb8dfe69d1532f9698e1b0a2d10c987dc5e888"
     },
     {
@@ -260,7 +260,7 @@
         "test/PSDToken.test.js",
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "contracts-citizen-levels",
       "symbol_or_cell_range": "ProductionLevelSystem.sol::advanceStep (L69-L79)",
@@ -269,7 +269,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "contracts-citizen-levels/ProductionLevelSystem.sol::advanceStep -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "36ca40e0f8e5fcd2eb7184603237ee7ce60d89e78f5043ac83f12d5246ad2ae0"
     },
     {
@@ -300,7 +300,7 @@
         "worker/test/media-dedup-and-regression-guard.test.mjs",
         "worker/test/stage1-th04-and-consumer-arbiter.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "worker/src/arbitration-council.js::resolveTh04PriorityLease (L744-L862)",
@@ -309,7 +309,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/worker/src/arbitration-council.js::resolveTh04PriorityLease -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 7,
-      "daily_exec_estimate": 1008,
+      "daily_exec_estimate": 6748,
       "sha256_fingerprint": "fb6dc752a0ec2805c4e97ea13bb0cfb838eb9460db70f4e37305ba62ec850e96"
     },
     {
@@ -336,7 +336,7 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "worker/src/cross-repo-consumer-arbiter.js::evaluateCrossRepoConsumerArbiters (L316-L468)",
@@ -345,7 +345,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/worker/src/cross-repo-consumer-arbiter.js::evaluateCrossRepoConsumerArbiters -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 7,
-      "daily_exec_estimate": 1008,
+      "daily_exec_estimate": 6748,
       "sha256_fingerprint": "ee1646f13ad72dd7083b753a7fc77d22ca7d05214b08ba85d984df55809f6634"
     },
     {
@@ -376,7 +376,7 @@
         "tests/test_stage1_th04_and_consumer_arbiter.py",
         "tests/test_step4c_control_plane.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "ci-actions",
       "symbol_or_cell_range": "scripts/arbitration_quorum_gate.py::evaluate_arbitration_quorum (L703-L952)",
@@ -385,7 +385,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "ci-actions/scripts/arbitration_quorum_gate.py::evaluate_arbitration_quorum -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 51,
-      "daily_exec_estimate": 4896,
+      "daily_exec_estimate": 30600,
       "sha256_fingerprint": "e44481055c0bcde935e40749e03783b9c8b16c532e2aed565c2be5d658bc7252"
     },
     {
@@ -411,7 +411,7 @@
       "test_files": [
         "tests/test_workflows_and_scripts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": ".github",
       "symbol_or_cell_range": "scripts/configure_repo_standards.py::configure_one (L150-L210)",
@@ -420,7 +420,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": ".github/scripts/configure_repo_standards.py::configure_one -> consensus-and-dao consumers & ci-actions@v2 gates",
       "active_instances_count": 9,
-      "daily_exec_estimate": 216,
+      "daily_exec_estimate": 252,
       "sha256_fingerprint": "483b70b93709d680017907d8a29bb340ae152e92495a936b9fc864aca9dd9bdf"
     },
     {
@@ -447,7 +447,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "token-psc",
       "symbol_or_cell_range": "src/PSCTreasury.sol::releaseAnnual (L210-L253)",
@@ -456,7 +456,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "token-psc/src/PSCTreasury.sol::releaseAnnual -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "9da6e319d2cb7ef5cda93c1b14a9dc0a017551f0e153f86ca36ea56f5f84bd1a"
     },
     {
@@ -483,7 +483,7 @@
       "test_files": [
         "src/testPSC.t.sol"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "token-psc",
       "symbol_or_cell_range": "src/MerkleAirdrop.sol::claimAirdrop (L93-L114)",
@@ -492,7 +492,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "token-psc/src/MerkleAirdrop.sol::claimAirdrop -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "f62900d27ee5c385fd178d5ce324d995c64164a26ac26b4fe2a795eba66fc312"
     },
     {
@@ -519,7 +519,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "token-psd",
       "symbol_or_cell_range": "PSD.sol::releasableAmount (L66-L74)",
@@ -528,7 +528,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "token-psd/PSD.sol::releasableAmount -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "2d96106eef0ba3883f5dae2a721247d9cc8f1d925190b419e85883582a325714"
     },
     {
@@ -556,7 +556,7 @@
         "test/testuniswap-pool.fork.test.js",
         "testuniswap-pool.fork.test.js"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "defi-uniswap-liquidity",
       "symbol_or_cell_range": "deploy-uniswap-pool.js::encodePriceSqrt (L44-L53)",
@@ -565,7 +565,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "defi-uniswap-liquidity/deploy-uniswap-pool.js::encodePriceSqrt -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 8,
-      "daily_exec_estimate": 192,
+      "daily_exec_estimate": 224,
       "sha256_fingerprint": "aa481cf13030f89d1e393aade1ace503aecc6b0696be82810ae6c5483dce4632"
     },
     {
@@ -594,7 +594,7 @@
         "The Aryana Island/lib/forge-std/test/LibVariable.t.sol",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "contracts-sovereign-assets",
       "symbol_or_cell_range": "Ariyana tower/AriyanaTower.sol::addCollection (L58-L93)",
@@ -603,7 +603,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "contracts-sovereign-assets/Ariyana tower/AriyanaTower.sol::addCollection -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 96,
+      "daily_exec_estimate": 112,
       "sha256_fingerprint": "a0ac6f4df9ac7f6fef74c69adc5d9f47a7aa6890bddb0b9b357df7592c2096e1"
     },
     {
@@ -631,7 +631,7 @@
         "tests/features-service/internal/service/feature_service_my_features_test.go",
         "tests/features-service/internal/service/map_pricing_feature_sqlmock_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-microservices",
       "symbol_or_cell_range": "services/features-service/internal/service/feature_pricing_service.go::UpdateFeaturePricing (L44-L110)",
@@ -640,7 +640,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-microservices/services/features-service/internal/service/feature_pricing_service.go::UpdateFeaturePricing -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 7,
-      "daily_exec_estimate": 1050,
+      "daily_exec_estimate": 1176,
       "sha256_fingerprint": "b5123fdf7b2cfd2ed69239124d552c7d55be9da517b9b855cbe3169c971dde88"
     },
     {
@@ -666,7 +666,7 @@
       "test_files": [
         "tests/commercial-service/internal/service/income_spending_calculator_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-microservices",
       "symbol_or_cell_range": "services/commercial-service/internal/service/income_spending_calculator.go::CalcIncomeBuckets (L60-L70)",
@@ -675,7 +675,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-microservices/services/commercial-service/internal/service/income_spending_calculator.go::CalcIncomeBuckets -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 600,
+      "daily_exec_estimate": 672,
       "sha256_fingerprint": "1a348c9a9330de31df54afdf971be3a4c71a75f5af376529f4fad190b44fc769"
     },
     {
@@ -703,7 +703,7 @@
         "tests/Unit/FinalCoverageGapsTest.php",
         "tests/Unit/Services/CheckoutServiceTest.php"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "shop-3d-api",
       "symbol_or_cell_range": "app/Services/CheckoutService.php::class CheckoutService (L16-L16)",
@@ -712,7 +712,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "shop-3d-api/app/Services/CheckoutService.php::class CheckoutService -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "9c738a685bc7e0a686c637ecf7d79fd13f22ce0633e877c0c24f3e39aa70f705"
     },
     {
@@ -741,7 +741,7 @@
         "e2e/cart.spec.ts",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "shop-3d-web",
       "symbol_or_cell_range": "components/checkout/CheckoutFlow.tsx::CheckoutFlow (L161-L250)",
@@ -750,7 +750,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "shop-3d-web/components/checkout/CheckoutFlow.tsx::CheckoutFlow -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 96,
+      "daily_exec_estimate": 112,
       "sha256_fingerprint": "bc3663511ee03693b3bbf3909ae47014b7d91de37bcfa1568a9d0d92cd7678d0"
     },
     {
@@ -777,7 +777,7 @@
         "tests/abi-pipeline.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "blockchain-abi",
       "symbol_or_cell_range": "scripts/build-abi-registry.mjs::compileRegistry (L38-L91)",
@@ -786,7 +786,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "blockchain-abi/scripts/build-abi-registry.mjs::compileRegistry -> tokenomics-and-defi consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "a7bd814f3ef59aff3cf4e081a499d075b4f5d4700e509e317b3dedcbc85a44b3"
     },
     {
@@ -817,7 +817,7 @@
         "tests/test_mr_gov_dynamic_n_01.py",
         "tests/test_mr_gov_ops_harden_01.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "scripts/rebuild_ledgers.py::filter_verified_appeals_for_owner (L79-L101)",
@@ -826,7 +826,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/scripts/rebuild_ledgers.py::filter_verified_appeals_for_owner -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 288,
+      "daily_exec_estimate": 1928,
       "sha256_fingerprint": "d53ec30a704c25361205d32ff1732a4837b8e91d49e363a1f48ea904211a3496"
     },
     {
@@ -853,7 +853,7 @@
       "test_files": [
         "worker/tests/self-remediation.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "worker/src/self-remediation.js::didCiCheckRunsPass (L52-L75)",
@@ -862,7 +862,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/worker/src/self-remediation.js::didCiCheckRunsPass -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 16,
-      "daily_exec_estimate": 2304,
+      "daily_exec_estimate": 15424,
       "sha256_fingerprint": "426869fcd8e1f1c79668ec8ca4121e1351446d69965c65de12d7f816ba7b9ed1"
     },
     {
@@ -889,7 +889,7 @@
         "tests/test_accountability_appeals.py",
         "worker/test/accountability-appeals.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "worker/src/accountability-appeals.js::isAccountabilityAppealIssue (L33-L48)",
@@ -898,7 +898,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/worker/src/accountability-appeals.js::isAccountabilityAppealIssue -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 7,
-      "daily_exec_estimate": 1008,
+      "daily_exec_estimate": 6748,
       "sha256_fingerprint": "f37b9900024e4e3fee9d33360616434713c8912002acc22de422e293ddb8e076"
     },
     {
@@ -923,9 +923,10 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_mfl_blame_calibration.py",
-        "tests/test_mr_gov_dynamic_n_01.py"
+        "tests/test_mr_gov_dynamic_n_01.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "HYBRID_DUAL_LOCKED",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "scripts/mfl_parallel_engine.py::repeat_multiplier <-> Contributors_Master!Q3",
@@ -934,7 +935,7 @@
       "live_formulatext_ref": "Contributors_Master!Q3",
       "composition_dag": "Verified Completions (repeat_multiplier decay) + Contributors_Master(L:O) -> Contributors_Master!Q3:Q200 (net_total_xp) -> Contributors_Master!A3:A200 (RANK) & Dashboard_Summary!org_net_total_xp",
       "active_instances_count": 31,
-      "daily_exec_estimate": 4464,
+      "daily_exec_estimate": 29884,
       "sha256_fingerprint": "20bd2fd618419360256013376642d60f8fe80acd49834337251be6974dbed7c0"
     },
     {
@@ -962,7 +963,7 @@
         "tests/Feature/Author/AuthorQuestionsTest.php",
         "tests/Unit/Controllers/ControllerCoverageEdgeTest.php"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "faqhub-api",
       "symbol_or_cell_range": "app/Http/Controllers/Api/AuthorController.php::class AuthorController (L12-L12)",
@@ -971,7 +972,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "faqhub-api/app/Http/Controllers/Api/AuthorController.php::class AuthorController -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "7f85255dfba5ad9db9b68c76005dbe45ee13dee34567636a44bb79dbce5bfa03"
     },
     {
@@ -1001,7 +1002,7 @@
         "tests/auth-service/internal/handler/http_server_live_routes_test.go",
         "tests/auth-service/internal/handler/local_clients_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-microservices",
       "symbol_or_cell_range": "services/levels-service/internal/service/level_service.go::GetUserLevel (L54-L91)",
@@ -1010,7 +1011,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-microservices/services/levels-service/internal/service/level_service.go::GetUserLevel -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 89,
-      "daily_exec_estimate": 13350,
+      "daily_exec_estimate": 14952,
       "sha256_fingerprint": "62a32eaaf55c2bdae61679e1299331e4dbfcea49602b9b8d7e9813219085ac2a"
     },
     {
@@ -1040,7 +1041,7 @@
         "tests/dynasty-service/internal/repository/dynasty_repository_test.go",
         "tests/dynasty-service/internal/service/dynasty_service_gaps_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-microservices",
       "symbol_or_cell_range": "services/dynasty-service/internal/service/dynasty_service.go::CreateDynasty (L43-L87)",
@@ -1049,7 +1050,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-microservices/services/dynasty-service/internal/service/dynasty_service.go::CreateDynasty -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 41,
-      "daily_exec_estimate": 6150,
+      "daily_exec_estimate": 6888,
       "sha256_fingerprint": "6905450ae15d8d3a54e8891f88813b1bd58175c8278f2e0525222c183f668a8e"
     },
     {
@@ -1075,7 +1076,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "faqhub-web",
       "symbol_or_cell_range": "src/components/SearchComponent.tsx::SearchComponent (L26-L275)",
@@ -1084,7 +1085,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "faqhub-web/src/components/SearchComponent.tsx::SearchComponent -> meritocracy-and-xp consumers & ci-actions@v2 gates",
       "active_instances_count": 50,
-      "daily_exec_estimate": 1200,
+      "daily_exec_estimate": 1400,
       "sha256_fingerprint": "d2020c6e8db9e067523700c904ccf5db77ceee4e3dfa425baebaf34098d519af"
     },
     {
@@ -1112,7 +1113,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "multiverse-foundation",
       "symbol_or_cell_range": "src/mflc/engine.py::encode_binary_frame (L27-L48)",
@@ -1121,7 +1122,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "multiverse-foundation/src/mflc/engine.py::encode_binary_frame -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 5,
-      "daily_exec_estimate": 120,
+      "daily_exec_estimate": 140,
       "sha256_fingerprint": "0a0be6d8307ea89f80819ef47bdae6c80c98768f81e46ca062fbf76d2d427d20"
     },
     {
@@ -1148,7 +1149,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "multiverse-foundation",
       "symbol_or_cell_range": "src/mflc/synthesizer.py::_emit_tier2_gateway (L119-L129)",
@@ -1157,7 +1158,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "multiverse-foundation/src/mflc/synthesizer.py::_emit_tier2_gateway -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "ada9b2e63d71bca4b691cf3d24bf83a48e593be7c784ea7455960e5d973403c1"
     },
     {
@@ -1184,7 +1185,7 @@
         "tests/test_mflc_core.py",
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "multiverse-foundation",
       "symbol_or_cell_range": "src/mflc/parser.py::parse_mfl (L89-L164)",
@@ -1193,7 +1194,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "multiverse-foundation/src/mflc/parser.py::parse_mfl -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 15,
-      "daily_exec_estimate": 360,
+      "daily_exec_estimate": 420,
       "sha256_fingerprint": "999238ab3d53683effa286c84fca09c9d701a964f278a19483cfb231658ee95e"
     },
     {
@@ -1219,7 +1220,7 @@
       "test_files": [
         "tests/test_mflc_synthesizer_and_commonality.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "multiverse-foundation",
       "symbol_or_cell_range": "src/mflc/commonality_analyzer.py::extract_repo_commonality (L64-L119)",
@@ -1228,7 +1229,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "multiverse-foundation/src/mflc/commonality_analyzer.py::extract_repo_commonality -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 9,
-      "daily_exec_estimate": 216,
+      "daily_exec_estimate": 252,
       "sha256_fingerprint": "5f352b9d038aefbb4e9dec7f5e7bcf77b81ba26b38f349468bf97d358bec79c8"
     },
     {
@@ -1255,7 +1256,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "scripts/mfl_parallel_engine.py::classify_tech_cluster (L94-L114)",
@@ -1264,7 +1265,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/scripts/mfl_parallel_engine.py::classify_tech_cluster -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 432,
+      "daily_exec_estimate": 2892,
       "sha256_fingerprint": "61acbc5de705bd94d43b9b553a151f0d24508c4b3a879d0b06efbbad65ef7c05"
     },
     {
@@ -1288,9 +1289,10 @@
       "sha256_ast_fingerprint": "6dd752e35ea7be8ea900c38df6a2fd26268dbd64d1f166c1af0579a9c0b67703",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_mfl_cascade_and_repo041.py"
+        "tests/test_mfl_cascade_and_repo041.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "HYBRID_DUAL_LOCKED",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "scripts/mfl_bottleneck_slicer.py::score_repo_bottleneck <-> Remediation_Waves!C3",
@@ -1299,7 +1301,7 @@
       "live_formulatext_ref": "Remediation_Waves!C3",
       "composition_dag": "Forensic_Bugs_Tracker(C,E,H) + Issues_Queue(E,H,Q) + Master_Task_Backlog(N,O) + Execution_Failures_Ledger(F,P) + Repo_Readmes_Master(B,G) -> score_repo_bottleneck & Remediation_Waves!C3:C200 -> Inquiry_Prompt_Bench!F1 & FEEDER_DAG_CASCADE",
       "active_instances_count": 14,
-      "daily_exec_estimate": 2016,
+      "daily_exec_estimate": 13496,
       "sha256_fingerprint": "6dd752e35ea7be8ea900c38df6a2fd26268dbd64d1f166c1af0579a9c0b67703"
     },
     {
@@ -1327,7 +1329,7 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "i18n-engine",
       "symbol_or_cell_range": "scripts/sync-i18n-keys.mjs::sha256Hex (L19-L21)",
@@ -1336,7 +1338,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "i18n-engine/scripts/sync-i18n-keys.mjs::sha256Hex -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 8,
-      "daily_exec_estimate": 192,
+      "daily_exec_estimate": 224,
       "sha256_fingerprint": "60d66e21fd54accb9a2da099613708d3f022d9f0bf46bf347b53c03fabd7b013"
     },
     {
@@ -1363,7 +1365,7 @@
         "tests/test_contracts_gate.py",
         "tests/test_workflow_ci.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "shared-contracts",
       "symbol_or_cell_range": "scripts/validate_contracts.py::main (L100-L107)",
@@ -1371,8 +1373,8 @@
       "canonical_formula": "AST[Python]: main @ T=O(C), S=O(C)",
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "shared-contracts/scripts/validate_contracts.py::main -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
-      "active_instances_count": 1770,
-      "daily_exec_estimate": 42480,
+      "active_instances_count": 1769,
+      "daily_exec_estimate": 99064,
       "sha256_fingerprint": "95b16c662d0b815c272ba9a82a76206e903d4e4be1ba193ac33ca34d8d67dc04"
     },
     {
@@ -1400,7 +1402,7 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "shared-sdk",
       "symbol_or_cell_range": "scripts/sync-contracts.mjs::abiIndexFp (L7-L19)",
@@ -1409,7 +1411,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "shared-sdk/scripts/sync-contracts.mjs::abiIndexFp -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "6fa75fe7899449a137e1b9fd0d4227d6fad106a15bd0d6c008a731e3c006cf3b"
     },
     {
@@ -1435,7 +1437,7 @@
       "test_files": [
         "tests/test_constitution_arbiter_parity.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "ci-actions",
       "symbol_or_cell_range": "scripts/cross_repo_contract_arbiter.py::evaluate_consumer_arbiters (L374-L522)",
@@ -1444,7 +1446,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "ci-actions/scripts/cross_repo_contract_arbiter.py::evaluate_consumer_arbiters -> compilers-iot-and-parallelism consumers & ci-actions@v2 gates",
       "active_instances_count": 7,
-      "daily_exec_estimate": 672,
+      "daily_exec_estimate": 4200,
       "sha256_fingerprint": "e433b883d8dfc2544438ac1b4a50aa5837721056a9f001f93449cb72f5d90d6b"
     },
     {
@@ -1470,7 +1472,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "map-api",
       "symbol_or_cell_range": "index.js::downloadTile (L70-L78)",
@@ -1479,7 +1481,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "map-api/index.js::downloadTile -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "41eef5f24a3223eedd5e194a6bca4d1c8fb1ae966d56293010e15d8f08727b89"
     },
     {
@@ -1505,7 +1507,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "map-web",
       "symbol_or_cell_range": "src/main.js::createFbxLayer (L161-L314)",
@@ -1514,7 +1516,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "map-web/src/main.js::createFbxLayer -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "88d4c5dfc5943f396a149603aa58d675f1a71798c920d6243851ac61193d1407"
     },
     {
@@ -1540,7 +1542,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "geo-maps",
       "symbol_or_cell_range": "Earh/AryanaIsland/Airport/airport.geojson::FeatureCollection (L2-L4)",
@@ -1549,7 +1551,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "geo-maps/Earh/AryanaIsland/Airport/airport.geojson::FeatureCollection -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 11,
-      "daily_exec_estimate": 264,
+      "daily_exec_estimate": 308,
       "sha256_fingerprint": "9d092fa75f9f401dcdbafc33aba82c8e5ea419335b244411135026aca7ba311e"
     },
     {
@@ -1575,7 +1577,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "assets-3d-models",
       "symbol_or_cell_range": "scripts/analyze_3d_model.py::parse_texture_specs (L101-L117)",
@@ -1584,7 +1586,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "assets-3d-models/scripts/analyze_3d_model.py::parse_texture_specs -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "f7138c95979bf73d59996e2e4a7847e9cd3c31ca61a2caf52e94d5db6459f2a8"
     },
     {
@@ -1614,7 +1616,7 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "world-3d-client",
       "symbol_or_cell_range": "Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs::class Meta_SpawnManager (L5-L80)",
@@ -1623,7 +1625,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "world-3d-client/Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs::class Meta_SpawnManager -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "13edc6ca4ce9eb9d7ec07cfe8d04e85d6d7c8940f8fb32e5e871824d4f1abd1b"
     },
     {
@@ -1653,7 +1655,7 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "world-3d-client",
       "symbol_or_cell_range": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs::class Meta_PlayerAudioController (L14-L59)",
@@ -1662,7 +1664,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "world-3d-client/Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs::class Meta_PlayerAudioController -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "fbde1cd12190fdc108da98679cf3a0e1298610bf0b59a5865d098784e1e92a06"
     },
     {
@@ -1692,7 +1694,7 @@
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "world-3d-client",
       "symbol_or_cell_range": "Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs::Meta_VehicleSpawnController (L286-L534)",
@@ -1701,7 +1703,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "world-3d-client/Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs::Meta_VehicleSpawnController -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 56,
       "sha256_fingerprint": "1ac354eb215fbbb7ced64516d5863fca876991c99d5e810884efbcb6e3859886"
     },
     {
@@ -1730,7 +1732,7 @@
         "server/src/realTime/test/realtimeLoginConnectHold_AutoRegister.js",
         "core-algorithms/tests/test_had_e_tasar_and_spatial_proofs.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "world-3d-server",
       "symbol_or_cell_range": "server/src/gameServerControl/allocation/gameServerAllocator.js::getAssignedRooms (L36-L40)",
@@ -1739,7 +1741,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "world-3d-server/server/src/gameServerControl/allocation/gameServerAllocator.js::getAssignedRooms -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 600,
+      "daily_exec_estimate": 636,
       "sha256_fingerprint": "98e59bf9b9b7eb5641ee5417105fcada99f28ff23627460f47383ca24c849f96"
     },
     {
@@ -1765,7 +1767,7 @@
       "test_files": [
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "app-reactjs",
       "symbol_or_cell_range": "src/layouts/map/MapPolygons.jsx::MapPolygons (L67-L310)",
@@ -1774,7 +1776,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "app-reactjs/src/layouts/map/MapPolygons.jsx::MapPolygons -> spatial-3d-and-gis consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "3a55113464e574c7a5a2ca2830faed524ee83d85bdf2fb3de9a906affaa9c169"
     },
     {
@@ -1801,7 +1803,7 @@
       "test_files": [
         "src/lib/webhook/security-remediation.test.ts"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "web-nextjs",
       "symbol_or_cell_range": "src/components/utils/SafeHtml.tsx::parseAttributes (L101-L126)",
@@ -1810,7 +1812,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "web-nextjs/src/components/utils/SafeHtml.tsx::parseAttributes -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 132,
       "sha256_fingerprint": "a9c98f770084ac8693b2d10104ecaaf101cbc115f27fc3f9714af5d1eeb319ee"
     },
     {
@@ -1840,7 +1842,7 @@
         "internal/infrastructure/mysql/import_test.go",
         "internal/infrastructure/mysql/import_timezone_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "sso-core",
       "symbol_or_cell_range": "internal/application/oauth.go::SupportsGrant (L33-L43)",
@@ -1849,7 +1851,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "sso-core/internal/application/oauth.go::SupportsGrant -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 640,
+      "daily_exec_estimate": 688,
       "sha256_fingerprint": "2e01e9bc5f647096880241fff859fadb4f8272356294e6c2e522b6b996f5f553"
     },
     {
@@ -1876,7 +1878,7 @@
         "internal/infrastructure/security/jwt_test.go",
         "internal/infrastructure/security/passport_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "sso-core",
       "symbol_or_cell_range": "internal/infrastructure/security/jwt.go::VerifyAccess (L98-L135)",
@@ -1885,7 +1887,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "sso-core/internal/infrastructure/security/jwt.go::VerifyAccess -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 9,
-      "daily_exec_estimate": 1440,
+      "daily_exec_estimate": 1548,
       "sha256_fingerprint": "52bfad209877af91bbeca63ce73e69afa5461d4ebe33e75764ae51c47ebec34f"
     },
     {
@@ -1911,7 +1913,7 @@
       "test_files": [
         "tests/test_http3_security_policy.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "security-http3-api",
       "symbol_or_cell_range": "scripts/validate_http3_security.py::validate_policy_dict (L7-L34)",
@@ -1920,7 +1922,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "security-http3-api/scripts/validate_http3_security.py::validate_policy_dict -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 960,
+      "daily_exec_estimate": 1008,
       "sha256_fingerprint": "93c0b4ae13c788898c390ac834c07093cec20fb01085f34b9d39fc2ce626478e"
     },
     {
@@ -1950,7 +1952,7 @@
         "tests/router.test.mjs",
         "tests/sheets-health.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "github-bale-router",
       "symbol_or_cell_range": "worker.js::shouldSuppressDuplicateBaleMessage (L208-L228)",
@@ -1959,7 +1961,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "github-bale-router/worker.js::shouldSuppressDuplicateBaleMessage -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 288,
+      "daily_exec_estimate": 432,
       "sha256_fingerprint": "b512b7692365af7f8c68a5bafff7244e7eca680daa0bd6007da4e234f785e01d"
     },
     {
@@ -1990,7 +1992,7 @@
         "tests/test_mfl_blame_calibration.py",
         "tests/test_mr_gov_dynamic_n_01.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "task-hub",
       "symbol_or_cell_range": "worker/src/index.js::isRoutineIgnoredWebhook (L359-L372)",
@@ -1999,7 +2001,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "task-hub/worker/src/index.js::isRoutineIgnoredWebhook -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 288,
+      "daily_exec_estimate": 1928,
       "sha256_fingerprint": "bd0ba833ef15ad8862839fa73b515c51b1b7d898f576dfd5ef2c1fa6c01b5350"
     },
     {
@@ -2029,7 +2031,7 @@
         "services/websocket-gateway/cmd/server/routes_test.go",
         "shared/pkg/auth/account_security_middleware_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-microservices",
       "symbol_or_cell_range": "services/websocket-gateway/internal/hub/hub.go::ServeHTTP (L161-L163)",
@@ -2038,7 +2040,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-microservices/services/websocket-gateway/internal/hub/hub.go::ServeHTTP -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 276,
-      "daily_exec_estimate": 41400,
+      "daily_exec_estimate": 46368,
       "sha256_fingerprint": "5fba074014b44d365f63153308cea11a3930667ef1ebc6a56483e89fd97e86a6"
     },
     {
@@ -2067,7 +2069,7 @@
         "tests/workflow-ci.test.mjs",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "ai-mcp-server",
       "symbol_or_cell_range": "src/middleware/rateLimit.ts::evaluateEdgeRateLimit (L9-L39)",
@@ -2076,7 +2078,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "ai-mcp-server/src/middleware/rateLimit.ts::evaluateEdgeRateLimit -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 540,
+      "daily_exec_estimate": 810,
       "sha256_fingerprint": "b42c54f3342313cbd086acc71d429ede39f75302661cb35e85f9cb124ada6b18"
     },
     {
@@ -2105,7 +2107,7 @@
         "tests/guest-entry.spec.ts",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "sso-web",
       "symbol_or_cell_range": "src/features/auth/registration-validation.ts::registrationErrors (L76-L96)",
@@ -2114,7 +2116,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "sso-web/src/features/auth/registration-validation.ts::registrationErrors -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "081c2343061328e878b007d2355d4d5be502889055167eef87e36c9b5ec250d3"
     },
     {
@@ -2143,7 +2145,7 @@
         "tests/Feature/ContentWebhooks/TranslationWebhookTest.php",
         "tests/Support/webhook-process.php"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "admin-panel",
       "symbol_or_cell_range": "app/Services/ContentWebhooks/DeliveryService.php::class DeliveryService (L12-L12)",
@@ -2152,7 +2154,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "admin-panel/app/Services/ContentWebhooks/DeliveryService.php::class DeliveryService -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "7b13f090da2405eaecd56936d3612bb3bce7a42cd877837180ef725a3f20217f"
     },
     {
@@ -2179,7 +2181,7 @@
         "tests/test_workflow_ci.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "ui-ux",
       "symbol_or_cell_range": "00-design-system/tokens/colors-dark.json::base_standard (L3-L3)",
@@ -2188,7 +2190,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "ui-ux/00-design-system/tokens/colors-dark.json::base_standard -> security-crypto-and-networking consumers & ci-actions@v2 gates",
       "active_instances_count": 1,
-      "daily_exec_estimate": 24,
+      "daily_exec_estimate": 28,
       "sha256_fingerprint": "1d7578f0a4edd6fcc92018e7bc6ee08b0ae05322cf4befc187b5b8ebcf87525c"
     },
     {
@@ -2214,7 +2216,7 @@
       "test_files": [
         "indexer/internal/linker/pipeline_test.go"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "code-graph",
       "symbol_or_cell_range": "indexer/internal/linker/pipeline.go::RunCrossRepoPipeline (L14-L93)",
@@ -2223,7 +2225,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "code-graph/indexer/internal/linker/pipeline.go::RunCrossRepoPipeline -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 5,
-      "daily_exec_estimate": 480,
+      "daily_exec_estimate": 1050,
       "sha256_fingerprint": "255478c57784bce31d6e0cc3a145808b9c6f9f8376d0cb6cbe42a36b00145249"
     },
     {
@@ -2249,7 +2251,7 @@
       "test_files": [
         "gateway/tests/topologyFederation.test.ts"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "code-graph",
       "symbol_or_cell_range": "gateway/src/graph/d1Queries.ts::getBlastRadius (L4-L62)",
@@ -2258,7 +2260,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "code-graph/gateway/src/graph/d1Queries.ts::getBlastRadius -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 12,
-      "daily_exec_estimate": 1152,
+      "daily_exec_estimate": 2520,
       "sha256_fingerprint": "89716491614ae2d62bf1ad07a5c2d7cee1049743e7192f4f4a36aa77409c0bf6"
     },
     {
@@ -2286,7 +2288,7 @@
         "tests/test_dynamic_n_and_metrics.py",
         "tests/test_evidence_pack.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "audit-engine",
       "symbol_or_cell_range": "engine/ten_layer_auditor.py::audit_repo_10_layers (L89-L209)",
@@ -2295,7 +2297,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "audit-engine/engine/ten_layer_auditor.py::audit_repo_10_layers -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 4,
-      "daily_exec_estimate": 192,
+      "daily_exec_estimate": 1472,
       "sha256_fingerprint": "909cf78f6d4e99e6dbebc6b5026407fe3961b30638641e9c2c70dbed93b0604a"
     },
     {
@@ -2321,7 +2323,7 @@
       "test_files": [
         "tests/test_dynamic_n_and_metrics.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "audit-engine",
       "symbol_or_cell_range": "engine/governance_metrics.py::compute_seven_governance_metrics (L79-L249)",
@@ -2330,7 +2332,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "audit-engine/engine/governance_metrics.py::compute_seven_governance_metrics -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 8,
-      "daily_exec_estimate": 384,
+      "daily_exec_estimate": 2944,
       "sha256_fingerprint": "0b1539657f989c4071032153dd5529c6f1e02085391fe4e92b6908fc9fe68779"
     },
     {
@@ -2356,7 +2358,7 @@
       "test_files": [
         "tests/test_dossier_url_index.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "audit-engine",
       "symbol_or_cell_range": "engine/dossier_url_index.py::build_dossier_url_index (L36-L76)",
@@ -2365,7 +2367,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "audit-engine/engine/dossier_url_index.py::build_dossier_url_index -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 6,
-      "daily_exec_estimate": 288,
+      "daily_exec_estimate": 2208,
       "sha256_fingerprint": "c0e7e0565df7f95f4ced54802908ef2a64f3e9a542df31ad2931e5fe69d48865"
     },
     {
@@ -2391,7 +2393,7 @@
       "test_files": [
         "tests/test_service_health.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "ai-npc-engine",
       "symbol_or_cell_range": "LLM/rag_service.py::get_answer_for_user (L124-L143)",
@@ -2400,7 +2402,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "ai-npc-engine/LLM/rag_service.py::get_answer_for_user -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 5,
-      "daily_exec_estimate": 120,
+      "daily_exec_estimate": 140,
       "sha256_fingerprint": "8dadfe6ebf183912ea6f3555697f569d234eb546841c67cd63feffdca6f3f989"
     },
     {
@@ -2426,7 +2428,7 @@
       "test_files": [
         "tests/media-seo-geo.test.mjs"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "metarang-media",
       "symbol_or_cell_range": "scripts/build-seo-geo-index.mjs::buildBilingualSeoGeoRecord (L36-L98)",
@@ -2435,7 +2437,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "metarang-media/scripts/build-seo-geo-index.mjs::buildBilingualSeoGeoRecord -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 84,
       "sha256_fingerprint": "ee38573f3826e60145a90af709a3fc0f737feb5e26cca1c777b15af9058b5d22"
     },
     {
@@ -2463,7 +2465,7 @@
         "tests/test_workflow_ci.py",
         "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "repo-topology",
       "symbol_or_cell_range": "scripts/analyze_snapshots.py::extract_edges (L96-L143)",
@@ -2472,7 +2474,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "repo-topology/scripts/analyze_snapshots.py::extract_edges -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 3,
-      "daily_exec_estimate": 72,
+      "daily_exec_estimate": 138,
       "sha256_fingerprint": "e4b4d90606a11b5258b29636504ab6dc77966284dc1ee9d9ffcd5027be05e594"
     },
     {
@@ -2498,7 +2500,7 @@
       "test_files": [
         "tests/test_living_constitution.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "executive-specs",
       "symbol_or_cell_range": "scripts/render_constitution_digest.py::render_digest (L22-L100)",
@@ -2507,7 +2509,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "executive-specs/scripts/render_constitution_digest.py::render_digest -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 2,
-      "daily_exec_estimate": 48,
+      "daily_exec_estimate": 112,
       "sha256_fingerprint": "643291e616c691e04710ccb20c252b6134f762ddd6c64312930047aeca1ee8a2"
     },
     {
@@ -2535,7 +2537,7 @@
         "tests/test_algorithms_registry.py",
         "core-algorithms/tests/test_core_algorithms_ci_and_hygiene.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "CODE_AST",
       "source_repo_or_tab": "core-algorithms",
       "symbol_or_cell_range": "scripts/extract_org_algorithms.py::compute_ast_fingerprint (L78-L80)",
@@ -2544,7 +2546,7 @@
       "live_formulatext_ref": "CODE_AST_ONLY",
       "composition_dag": "core-algorithms/scripts/extract_org_algorithms.py::compute_ast_fingerprint -> ai-graph-and-observability consumers & ci-actions@v2 gates",
       "active_instances_count": 6,
-      "daily_exec_estimate": 144,
+      "daily_exec_estimate": 252,
       "sha256_fingerprint": "e43ab3ba02f7de0da0952776a4bc6784f23eab0eb15c771afbb2a2748a0e7636"
     },
     {
@@ -2571,9 +2573,10 @@
       "test_files": [
         "tests/test_dynamic_dashboard_and_wave_solver.py",
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_page1_i18n_and_hover_notes_lock.py"
+        "tests/test_page1_i18n_and_hover_notes_lock.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B4:B7",
@@ -2609,7 +2612,7 @@
       "test_files": [
         "tests/test_page1_i18n_and_hover_notes_lock.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!C2:C40,B49:C58",
@@ -2645,7 +2648,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B41:H48",
@@ -2681,7 +2684,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B131:G137",
@@ -2717,7 +2720,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B83:G90,E50:E57",
@@ -2753,7 +2756,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B121:G128,F50:F57",
@@ -2789,7 +2792,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B93:G96",
@@ -2825,7 +2828,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!A99:G110",
@@ -2861,7 +2864,7 @@
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B113:G118",
@@ -2900,7 +2903,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!B3:B200",
@@ -2939,7 +2942,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!C3:C200",
@@ -2978,7 +2981,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!I3:L200",
@@ -3016,7 +3019,7 @@
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
         "tests/test_remediation_waves_and_inquiry.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Inquiry_Prompt_Bench",
       "symbol_or_cell_range": "Inquiry_Prompt_Bench!D1:H1,A2,B16:C17",
@@ -3055,7 +3058,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "DAO_Prompt_Votes",
       "symbol_or_cell_range": "DAO_Prompt_Votes!L3:L200",
@@ -3094,7 +3097,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Discussions_Queue",
       "symbol_or_cell_range": "Discussions_Queue!J3:J1000",
@@ -3133,7 +3136,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Issues_Queue",
       "symbol_or_cell_range": "Issues_Queue!Q3:R1000",
@@ -3172,7 +3175,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Repo_Readmes_Master",
       "symbol_or_cell_range": "Repo_Readmes_Master!G3:G200",
@@ -3211,7 +3214,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Contributors_Master",
       "symbol_or_cell_range": "Contributors_Master!A3:A200,Q3:Q200",
@@ -3250,7 +3253,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Forensic_Bugs_Tracker",
       "symbol_or_cell_range": "Forensic_Bugs_Tracker!I3:L600",
@@ -3289,7 +3292,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Master_Task_Backlog",
       "symbol_or_cell_range": "Master_Task_Backlog!H3:N500",
@@ -3325,7 +3328,7 @@
       "test_files": [
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Execution_Failures_Ledger",
       "symbol_or_cell_range": "Execution_Failures_Ledger!M3:O2000",
@@ -3362,7 +3365,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Core_Algorithms_Registry",
       "symbol_or_cell_range": "Core_Algorithms_Registry!A2:R2,M3:N500",
@@ -3400,7 +3403,7 @@
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
         "tests/test_page1_i18n_and_hover_notes_lock.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B8,B10:B13,B18,B22,B24,B31,B34",
@@ -3431,24 +3434,24 @@
       "time_complexity": "O(W)",
       "space_complexity": "O(1)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "663bc3eb8c68e314971bf793408abbb7e8a27bb69eb3c9cf3bbc66614d531e60",
+      "sha256_ast_fingerprint": "f3eea1a81ed23f3ddf4bfd9cefa941be5e2d5991d640dc144ddc3432d319095d",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_dynamic_dashboard_and_wave_solver.py",
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
         "tests/test_page1_i18n_and_hover_notes_lock.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B9,B29,B35",
       "title_and_logic_fa_en": "Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup | تجمیع‌گر زنده پیشرفت امواج اصلاحی و وضعیت تکمیل بک‌لاگ جامع در صفحه اول — Synthesizes merged/staged, open, and ready wave counts directly from Remediation_Waves!A$3:O$200.",
-      "canonical_formula": "=IFERROR((COUNTIF(Remediation_Waves!O$3:O$200,\"MERGED\")+COUNTIF(Remediation_Waves!O$3:O$200,\"STAGED_ON_STAGING\"))&\"/\"&COUNTA(Remediation_Waves!A$3:A$200)&\" Merged/Staged (\"&COUNTIF(Remediation_Waves!O$3:O$200,\"<>MERGED\")&\" Open, \"&COUNTIF(Remediation_Waves!O$3:O$200,\"READY_TO_MERGE\")&\" Ready)\",0)",
+      "canonical_formula": "=IFERROR((COUNTIFS(Remediation_Waves!A$3:A$200,\"<>\",Remediation_Waves!O$3:O$200,\"MERGED\")+COUNTIFS(Remediation_Waves!A$3:A$200,\"<>\",Remediation_Waves!O$3:O$200,\"STAGED_ON_STAGING\"))&\"/\"&COUNTA(Remediation_Waves!A$3:A$200)&\" Merged/Staged (\"&COUNTIFS(Remediation_Waves!A$3:A$200,\"<>\",Remediation_Waves!O$3:O$200,\"<>MERGED\")&\" Open, \"&COUNTIFS(Remediation_Waves!A$3:A$200,\"<>\",Remediation_Waves!O$3:O$200,\"READY_TO_MERGE\")&\" Ready)\",0)",
       "live_formulatext_ref": "Dashboard_Summary!B29",
       "composition_dag": "Remediation_Waves!A$3:O$200 + Master_Task_Backlog!B2,E2,H2 + Issues_Queue!E$3:E$1000 -> Dashboard_Summary!B9,B29,B35",
       "active_instances_count": 3,
       "daily_exec_estimate": 576,
-      "sha256_fingerprint": "663bc3eb8c68e314971bf793408abbb7e8a27bb69eb3c9cf3bbc66614d531e60"
+      "sha256_fingerprint": "f3eea1a81ed23f3ddf4bfd9cefa941be5e2d5991d640dc144ddc3432d319095d"
     },
     {
       "algo_id": "ALG-SH-25",
@@ -3476,7 +3479,7 @@
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
         "tests/test_remediation_waves_and_inquiry.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Inquiry_Prompt_Bench",
       "symbol_or_cell_range": "Inquiry_Prompt_Bench!B1,D1,F1,B4:B15",
@@ -3514,7 +3517,7 @@
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
         "tests/test_remediation_waves_and_inquiry.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Inquiry_Prompt_Bench",
       "symbol_or_cell_range": "Inquiry_Prompt_Bench!F4:F15",
@@ -3551,7 +3554,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "DAO_Prompt_Votes",
       "symbol_or_cell_range": "DAO_Prompt_Votes!K2,D3:D200",
@@ -3588,7 +3591,7 @@
         "tests/test_bot1002_and_top_monitors.py",
         "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Discussions_Queue",
       "symbol_or_cell_range": "Discussions_Queue!D2",
@@ -3625,7 +3628,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Repo_Registry",
       "symbol_or_cell_range": "Repo_Registry!H2,H3:H200",
@@ -3662,7 +3665,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Repo_Registry",
       "symbol_or_cell_range": "Repo_Registry!I2,I3:I200",
@@ -3699,7 +3702,7 @@
         "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
         "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "verified_at_utc": "2026-12-30T11:10:13Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Repo_Registry",
       "symbol_or_cell_range": "Repo_Registry!J2,J3:J200",
@@ -3710,6 +3713,524 @@
       "active_instances_count": 41,
       "daily_exec_estimate": 1968,
       "sha256_fingerprint": "593a8e521c580839d63dd167f10367637a140a143b2d19ab88cc3e09393c0386"
+    },
+    {
+      "algo_id": "ALG-SH-32",
+      "category": "sheet-cellular-governance",
+      "title_en": "Issues_Queue Epic & Multi-Repo Fanout Completion Progress Ratio (Col W)",
+      "title_fa": "نسبت پیشرفت تکمیل اپیک‌ها و تسک‌های چندمخزنی در صف ایشوها (ستون W)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
+      "symbol_name": "iq_progress_formula",
+      "start_line": 39,
+      "end_line": 42,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L39-L42",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Resolves ALL-N-REPOS, comma-delimited multi-repo fanout, and EP-* child-task completion counts dynamically.",
+        "Normalizes WORLD-OF-METARANG/ prefix on target_repo so self-inclusion is never double-counted."
+      ],
+      "time_complexity": "O(I + R)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "0606b1e3a06e64549da09f07acc04a5167a92c068b5102153e7fe092b667dc57",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py",
+        "tests/test_tabs7_to_17_m12.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Issues_Queue",
+      "symbol_or_cell_range": "Issues_Queue!W3:W1000",
+      "title_and_logic_fa_en": "Issues_Queue Epic & Multi-Repo Fanout Completion Progress Ratio (Col W) | نسبت پیشرفت تکمیل اپیک‌ها و تسک‌های چندمخزنی در صف ایشوها (ستون W) — Resolves ALL-N-REPOS, comma-delimited multi-repo fanout, and EP-* child-task completion counts dynamically.",
+      "canonical_formula": "=IF(LEN(A3)=0,\"\",(IF(E3=\"COMPLETED\",IF(ISNUMBER(SEARCH(\"ALL-\",I3)),COUNTA(Repo_Registry!C$3:C$200),IF(LEN(TRIM(I3))=0,1,IF(ISNUMBER(SEARCH(SUBSTITUTE(TRIM(H3),\"WORLD-OF-METARANG/\",\"\"),I3)),0,1)+LEN(I3)-LEN(SUBSTITUTE(I3,\",\",\"\"))+1)),IF(LEFT(A3,3)=\"EP-\",COUNTIFS(B$3:B$1000,A3,E$3:E$1000,\"COMPLETED\"),0)))&\"/\"&(IF(ISNUMBER(SEARCH(\"ALL-\",I3)),COUNTA(Repo_Registry!C$3:C$200),IF(LEN(TRIM(I3))=0,1,IF(ISNUMBER(SEARCH(SUBSTITUTE(TRIM(H3),\"WORLD-OF-METARANG/\",\"\"),I3)),0,1)+LEN(I3)-LEN(SUBSTITUTE(I3,\",\",\"\"))+1))))",
+      "live_formulatext_ref": "Issues_Queue!W3",
+      "composition_dag": "Issues_Queue(A,B,E,H,I) + Repo_Registry(C) -> Issues_Queue!W3:W1000",
+      "active_instances_count": 149,
+      "daily_exec_estimate": 14304,
+      "sha256_fingerprint": "0606b1e3a06e64549da09f07acc04a5167a92c068b5102153e7fe092b667dc57"
+    },
+    {
+      "algo_id": "ALG-SH-33",
+      "category": "sheet-cellular-governance",
+      "title_en": "Issues_Queue ISO-8601 UTC SLA Deadline Synthesizer (Col AA)",
+      "title_fa": "محاسبه‌گر خودکار سررسید SLA استاندارد ISO-8601 از زمان اعزام و تخمین روز (ستون AA)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "iq_sla_due_formula",
+      "start_line": 47,
+      "end_line": 48,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L47-L48",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Derives deterministic YYYY-MM-DDT23:59:59Z SLA deadlines from populated Col G dispatch_at timestamps plus Col Z estimated_days (>= 1 day).",
+        "Degrades cleanly to SLA_UNSET without #VALUE! when dispatch_at is shorter than 10 chars."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "b22f85b77161545b47a045dc3478bf240216b8432723d9819ffdc51177c008bf",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Issues_Queue",
+      "symbol_or_cell_range": "Issues_Queue!AA3:AA1000",
+      "title_and_logic_fa_en": "Issues_Queue ISO-8601 UTC SLA Deadline Synthesizer (Col AA) | محاسبه‌گر خودکار سررسید SLA استاندارد ISO-8601 از زمان اعزام و تخمین روز (ستون AA) — Derives deterministic YYYY-MM-DDT23:59:59Z SLA deadlines from populated Col G dispatch_at timestamps plus Col Z estimated_days (>= 1 day).",
+      "canonical_formula": "=IF(A3=\"\",\"\",IF(LEN(G3)>=10,TEXT(DATEVALUE(LEFT(G3,10))+MAX(1,IF(ISNUMBER(Z3),Z3,3)),\"yyyy-mm-dd\")&\"T23:59:59Z\",\"SLA_UNSET\"))",
+      "live_formulatext_ref": "Issues_Queue!AA3",
+      "composition_dag": "Issues_Queue(G:dispatch_at, Z:estimated_days) -> Issues_Queue!AA3:AA1000",
+      "active_instances_count": 149,
+      "daily_exec_estimate": 14304,
+      "sha256_fingerprint": "b22f85b77161545b47a045dc3478bf240216b8432723d9819ffdc51177c008bf"
+    },
+    {
+      "algo_id": "ALG-SH-34",
+      "category": "sheet-cellular-governance",
+      "title_en": "Issues_Queue Hybrid Citizen-ID Roster XLOOKUP & Repo-Join Parity Guard (Col AC & H2)",
+      "title_fa": "جستجوی ترکیبی شناسه شهروندی از جدول مشارکت‌کنندگان با پشتیبان امن و پایشگر تطابق مخزن (ستون AC و H2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "iq_citizen_id_formula",
+      "start_line": 50,
+      "end_line": 54,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L50-L54",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Resolves claimed HM-* Citizen-IDs live via XLOOKUP on Contributors_Master!D->B while preserving verified stored HM-* fallbacks for pending-claim roster specialists.",
+        "Couples with Issues_Queue!H2 normalized slug join monitor against Repo_Registry!C."
+      ],
+      "time_complexity": "O(C)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "c4c754d9e71a66ac2f0c6ad4ff7a20e8663ae40f29f6f88cb5d6855215f19b01",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Issues_Queue",
+      "symbol_or_cell_range": "Issues_Queue!AC3:AC1000,H2",
+      "title_and_logic_fa_en": "Issues_Queue Hybrid Citizen-ID Roster XLOOKUP & Repo-Join Parity Guard (Col AC & H2) | جستجوی ترکیبی شناسه شهروندی از جدول مشارکت‌کنندگان با پشتیبان امن و پایشگر تطابق مخزن (ستون AC و H2) — Resolves claimed HM-* Citizen-IDs live via XLOOKUP on Contributors_Master!D->B while preserving verified stored HM-* fallbacks for pending-claim roster specialists.",
+      "canonical_formula": "=IF(A3=\"\",\"\",LET(cid,IFERROR(XLOOKUP(SUBSTITUTE(TRIM(AB3),\"@\",\"\"),Contributors_Master!D$3:D$200,Contributors_Master!B$3:B$200,\"\"),\"\"),IF(LEFT(cid,3)=\"HM-\",cid,\"HM-2000001\")))",
+      "live_formulatext_ref": "Issues_Queue!AC3",
+      "composition_dag": "Issues_Queue(AB:assignee_github) + Contributors_Master(D->B) -> Issues_Queue!AC3:AC1000 & H2",
+      "active_instances_count": 150,
+      "daily_exec_estimate": 14400,
+      "sha256_fingerprint": "c4c754d9e71a66ac2f0c6ad4ff7a20e8663ae40f29f6f88cb5d6855215f19b01"
+    },
+    {
+      "algo_id": "ALG-SH-35",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Readmes_Master Hybrid Forensic Dossier Findings Counter (Col I)",
+      "title_fa": "شمارنده ترکیبی وضعیت پرونده کالبدشکافی و یافته‌های ثبت‌شده هر مخزن (ستون I)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "rrm_dossier_status_formula",
+      "start_line": 56,
+      "end_line": 57,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L56-L57",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Emits STAGED (n findings) dynamically from Forensic_Bugs_Tracker!E while preserving STAGED* prefix compatibility for Org_Audit_Snapshots!I and DCR Z-score.",
+        "Maintains 14-column Repo_Readmes_Master schema with zero shadow columns."
+      ],
+      "time_complexity": "O(F)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "f2f11a95552a4a071f8be0798d356b6560144f8150fe95bd5c3b508b2e779967",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Readmes_Master",
+      "symbol_or_cell_range": "Repo_Readmes_Master!I3:I200",
+      "title_and_logic_fa_en": "Repo_Readmes_Master Hybrid Forensic Dossier Findings Counter (Col I) | شمارنده ترکیبی وضعیت پرونده کالبدشکافی و یافته‌های ثبت‌شده هر مخزن (ستون I) — Emits STAGED (n findings) dynamically from Forensic_Bugs_Tracker!E while preserving STAGED* prefix compatibility for Org_Audit_Snapshots!I and DCR Z-score.",
+      "canonical_formula": "=IF(B3=\"\",\"\",LET(fc,COUNTIF(Forensic_Bugs_Tracker!E$3:E$600,B3),\"STAGED (\"&fc&\" findings)\"))",
+      "live_formulatext_ref": "Repo_Readmes_Master!I3",
+      "composition_dag": "Repo_Readmes_Master(B:repo_slug) + Forensic_Bugs_Tracker(E:target_repo) -> Repo_Readmes_Master!I3:I200 -> Org_Audit_Snapshots!I & Page-1 DCR",
+      "active_instances_count": 41,
+      "daily_exec_estimate": 3936,
+      "sha256_fingerprint": "f2f11a95552a4a071f8be0798d356b6560144f8150fe95bd5c3b508b2e779967"
+    },
+    {
+      "algo_id": "ALG-SH-36",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Readmes_Master Row-2 Fleet Readiness Mean Monitor (Cell G2)",
+      "title_fa": "پایشگر ردیف ۲ میانگین درصد آمادگی مستندات و پایداری کل مخازن (سلول G2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "RRM_G2_MONITOR",
+      "start_line": 17,
+      "end_line": 43,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L17-L43",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Separates F2 audit_version monitor from G2 numeric percentage readiness mean across all active repositories.",
+        "Matches Org_Audit_Snapshots!F latest readiness rollup to 0.1% precision."
+      ],
+      "time_complexity": "O(R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "0d0014ffe2de93f151f741b5eb484563d2fb664ac1f1bc26184c14b4d904d02a",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Readmes_Master",
+      "symbol_or_cell_range": "Repo_Readmes_Master!G2",
+      "title_and_logic_fa_en": "Repo_Readmes_Master Row-2 Fleet Readiness Mean Monitor (Cell G2) | پایشگر ردیف ۲ میانگین درصد آمادگی مستندات و پایداری کل مخازن (سلول G2) — Separates F2 audit_version monitor from G2 numeric percentage readiness mean across all active repositories.",
+      "canonical_formula": "=IFERROR(ROUND(AVERAGE(ARRAYFORMULA(VALUE(SUBSTITUTE(FILTER(G3:G200,LEN(G3:G200)>0),\"%\",\"\")))),1)&\"%\",\"95.0%\")",
+      "live_formulatext_ref": "Repo_Readmes_Master!G2",
+      "composition_dag": "Repo_Readmes_Master!G3:G200 -> Repo_Readmes_Master!G2 & Org_Audit_Snapshots!F",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 192,
+      "sha256_fingerprint": "0d0014ffe2de93f151f741b5eb484563d2fb664ac1f1bc26184c14b4d904d02a"
+    },
+    {
+      "algo_id": "ALG-SH-37",
+      "category": "sheet-cellular-governance",
+      "title_en": "Org_Audit_Snapshots Historical Value-Freeze & Latest Health Pointer (Cell H2 & Newest Row)",
+      "title_fa": "قفل انجماد مقادیر تاریخی اسنپ‌شات‌ها و اشاره‌گر سلامت آخرین ممیزی زنده (سلول H2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "OAS_H2_MONITOR",
+      "start_line": 18,
+      "end_line": 43,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L18-L43",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Freezes all historical rows (idx < newest) to immutable static snapshot values while keeping live cross-tab formulas exclusively on the newest snapshot row.",
+        "Anchors FORMULATEXT on frozen Row-2 monitor cell H2 so multi-snapshot history expansion never invalidates Tab 13 parity."
+      ],
+      "time_complexity": "O(S)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "182da50d5cb62af8dbc10acd3944d73c912cfe1ff4177e2368fcbc9c4f3fcd6c",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Org_Audit_Snapshots",
+      "symbol_or_cell_range": "Org_Audit_Snapshots!H2,D3:L100",
+      "title_and_logic_fa_en": "Org_Audit_Snapshots Historical Value-Freeze & Latest Health Pointer (Cell H2 & Newest Row) | قفل انجماد مقادیر تاریخی اسنپ‌شات‌ها و اشاره‌گر سلامت آخرین ممیزی زنده (سلول H2) — Freezes all historical rows (idx < newest) to immutable static snapshot values while keeping live cross-tab formulas exclusively on the newest snapshot row.",
+      "canonical_formula": "=\"Latest=\"&IFERROR(INDEX(B3:B100,COUNTA(A3:A100)),\"LIVE\")&\" | Health=\"&IFERROR(INDEX(H3:H100,COUNTA(A3:A100)),\"94.1%\")",
+      "live_formulatext_ref": "Org_Audit_Snapshots!H2",
+      "composition_dag": "Org_Audit_Snapshots(A3:A100,B3:B100,H3:H100) -> Org_Audit_Snapshots!H2",
+      "active_instances_count": 9,
+      "daily_exec_estimate": 864,
+      "sha256_fingerprint": "182da50d5cb62af8dbc10acd3944d73c912cfe1ff4177e2368fcbc9c4f3fcd6c"
+    },
+    {
+      "algo_id": "ALG-SH-38",
+      "category": "sheet-cellular-governance",
+      "title_en": "Contributors_Master 200-Row Dynamic Rank & Split-Credit Reconciliation (Col A & Cell J2)",
+      "title_fa": "رتبه‌بندی پویای ۲۰۰ ردیفه مشارکت‌کنندگان بدون سقف ۲۸تایی و تطبیق تسهیم امتیاز تاریخی (ستون A و J2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "cm_rank_formula",
+      "start_line": 59,
+      "end_line": 60,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L59-L60",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Eliminates the legacy Q$3:Q$28 rank ceiling via =IF(Q{r}=\"\",\"\",RANK(Q{r},Q$3:Q$200,0)) while keeping Col L live_xp locked to verified-completions.json.",
+        "Reconciles 1,688 contributor task credits vs 1,676 unique historical tasks (Δ=+12 multi-author split-credit tasks, 530,075.0 XP exact parity) in J2."
+      ],
+      "time_complexity": "O(C)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "abe4d9088f8a09e83a6bccb0324d09bfdc200b1cb81f990e3bf7a9a0b76e1dd1",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Contributors_Master",
+      "symbol_or_cell_range": "Contributors_Master!A3:A200,J2",
+      "title_and_logic_fa_en": "Contributors_Master 200-Row Dynamic Rank & Split-Credit Reconciliation (Col A & Cell J2) | رتبه‌بندی پویای ۲۰۰ ردیفه مشارکت‌کنندگان بدون سقف ۲۸تایی و تطبیق تسهیم امتیاز تاریخی (ستون A و J2) — Eliminates the legacy Q$3:Q$28 rank ceiling via =IF(Q{r}=\"\",\"\",RANK(Q{r},Q$3:Q$200,0)) while keeping Col L live_xp locked to verified-completions.json.",
+      "canonical_formula": "=IF(Q3=\"\",\"\",RANK(Q3,Q$3:Q$200,0))",
+      "live_formulatext_ref": "Contributors_Master!A3",
+      "composition_dag": "Contributors_Master(Q3:Q200,I2,M2) + Historical_Tasks_Catalog(B2,K2) -> Contributors_Master!A3:A200 & J2",
+      "active_instances_count": 27,
+      "daily_exec_estimate": 3888,
+      "sha256_fingerprint": "abe4d9088f8a09e83a6bccb0324d09bfdc200b1cb81f990e3bf7a9a0b76e1dd1"
+    },
+    {
+      "algo_id": "ALG-SH-39",
+      "category": "sheet-cellular-governance",
+      "title_en": "Forensic_Bugs_Tracker Pure XLOOKUP Hub-Issue Linker & Pre-Dispatch Monitor (Col L & L2)",
+      "title_fa": "پیونددهنده خالص XLOOKUP ایشوی مرکزی یافته‌های کالبدشکافی و پایشگر پیشا-اعزام (ستون L و L2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "fbt_hub_link_formula",
+      "start_line": 62,
+      "end_line": 63,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L62-L63",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Enforces 100% pure formulaic XLOOKUP across Col L (0 mixed static/formula cells) and drops per-row header MATCH overhead.",
+        "Tracks InHub vs PreDispatch task_uid counts live in L2 while preserving numeric B2 for Page-1 open/closed subtraction."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "c3949f26219bec51f64a511462ab30458a60bb7a41b089a4e83bb5ff6f4f53fa",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Forensic_Bugs_Tracker",
+      "symbol_or_cell_range": "Forensic_Bugs_Tracker!L3:L600,L2",
+      "title_and_logic_fa_en": "Forensic_Bugs_Tracker Pure XLOOKUP Hub-Issue Linker & Pre-Dispatch Monitor (Col L & L2) | پیونددهنده خالص XLOOKUP ایشوی مرکزی یافته‌های کالبدشکافی و پایشگر پیشا-اعزام (ستون L و L2) — Enforces 100% pure formulaic XLOOKUP across Col L (0 mixed static/formula cells) and drops per-row header MATCH overhead.",
+      "canonical_formula": "=IFERROR(IF(B3=\"\",\"\",XLOOKUP(B3,Issues_Queue!A$3:A$1000,Issues_Queue!AD$3:AD$1000,\"\")),\"\")",
+      "live_formulatext_ref": "Forensic_Bugs_Tracker!L3",
+      "composition_dag": "Forensic_Bugs_Tracker(B:task_uid) + Issues_Queue(A->AD:hub_issue_url) -> Forensic_Bugs_Tracker!L3:L600 & L2",
+      "active_instances_count": 288,
+      "daily_exec_estimate": 27648,
+      "sha256_fingerprint": "c3949f26219bec51f64a511462ab30458a60bb7a41b089a4e83bb5ff6f4f53fa"
+    },
+    {
+      "algo_id": "ALG-SH-40",
+      "category": "sheet-cellular-governance",
+      "title_en": "Historical_Tasks_Catalog Prefix-Stripped Lineage Verifier & Pool-XP Monitor (Cells L2 & J2)",
+      "title_fa": "راستی‌آزمای زنجیره تبارنامه تسک‌های تاریخی با حذف پیشوند Evolves-From و تطبیق ۵۳۰٬۰۷۵ XP (سلول L2 و J2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "HTC_L2_MONITOR",
+      "start_line": 22,
+      "end_line": 43,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L22-L43",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Strips 'Evolves-From: ' via SUBSTITUTE before matching parent anchors against Col A while keeping all 1,676 historical rows and 530,075 XP strictly immutable.",
+        "Surfaces 1,676 unique tasks vs 1,688 contributor credits split-credit reconciliation in J2."
+      ],
+      "time_complexity": "O(H)",
+      "space_complexity": "O(H)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "e35cc7236feaeb7217904db31c03e936565acbc9452355322a0408707ac91fda",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Historical_Tasks_Catalog",
+      "symbol_or_cell_range": "Historical_Tasks_Catalog!L2,J2",
+      "title_and_logic_fa_en": "Historical_Tasks_Catalog Prefix-Stripped Lineage Verifier & Pool-XP Monitor (Cells L2 & J2) | راستی‌آزمای زنجیره تبارنامه تسک‌های تاریخی با حذف پیشوند Evolves-From و تطبیق ۵۳۰٬۰۷۵ XP (سلول L2 و J2) — Strips 'Evolves-From: ' via SUBSTITUTE before matching parent anchors against Col A while keeping all 1,676 historical rows and 530,075 XP strictly immutable.",
+      "canonical_formula": "=\"Roots=\"&COUNTIF(L3:L3000,\"GENESIS_ROOT\")&\" | Linked=\"&SUMPRODUCT(ARRAYFORMULA((L3:L3000<>\"GENESIS_ROOT\")*(LEN(L3:L3000)>0)*(COUNTIF(A3:A3000,SUBSTITUTE(L3:L3000,\"Evolves-From: \",\"\"))>0)))&\" | Orphans=\"&SUMPRODUCT(ARRAYFORMULA((L3:L3000<>\"GENESIS_ROOT\")*(LEN(L3:L3000)>0)*(COUNTIF(A3:A3000,SUBSTITUTE(L3:L3000,\"Evolves-From: \",\"\"))=0)))",
+      "live_formulatext_ref": "Historical_Tasks_Catalog!L2",
+      "composition_dag": "Historical_Tasks_Catalog(A3:A3000,K3:K3000,L3:L3000) + Contributors_Master(I2) -> Historical_Tasks_Catalog!L2 & J2",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 384,
+      "sha256_fingerprint": "e35cc7236feaeb7217904db31c03e936565acbc9452355322a0408707ac91fda"
+    },
+    {
+      "algo_id": "ALG-SH-41",
+      "category": "sheet-cellular-governance",
+      "title_en": "Master_Task_Backlog Live DONE Critical-Path & Done+Open=Total Reconciler (Col H & E2/H2)",
+      "title_fa": "تطبیق‌گر زنده مسیر بحرانی و تساوی Done+Open=Total در بک‌لاگ جامع تسک‌ها (ستون H و E2/H2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "mtb_crit_path_formula",
+      "start_line": 65,
+      "end_line": 66,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L65-L66",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Reconciles lifecycle_status_tag (Col E) with live Issues_Queue!E COMPLETED state via XLOOKUP without header MATCH.",
+        "Scopes E2 and H2 Row-2 monitors with COUNTIFS(B3:B500,\"<>\",...) so blank trailing rows never inflate Open and Done + Open == Total holds strictly."
+      ],
+      "time_complexity": "O(I)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "863b4195c207ee71a8688220833127206b327b3066e62acfbb9523b7772c71d2",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Master_Task_Backlog",
+      "symbol_or_cell_range": "Master_Task_Backlog!H3:H500,E2,H2",
+      "title_and_logic_fa_en": "Master_Task_Backlog Live DONE Critical-Path & Done+Open=Total Reconciler (Col H & E2/H2) | تطبیق‌گر زنده مسیر بحرانی و تساوی Done+Open=Total در بک‌لاگ جامع تسک‌ها (ستون H و E2/H2) — Reconciles lifecycle_status_tag (Col E) with live Issues_Queue!E COMPLETED state via XLOOKUP without header MATCH.",
+      "canonical_formula": "=IF(OR(ISNUMBER(SEARCH(\"DONE\",E3)),IFERROR(XLOOKUP(B3,Issues_Queue!A$3:A$1000,Issues_Queue!E$3:E$1000,\"\"),\"\")=\"COMPLETED\"),\"DONE\",\"QUEUED\")",
+      "live_formulatext_ref": "Master_Task_Backlog!H3",
+      "composition_dag": "Master_Task_Backlog(B,E) + Issues_Queue(A->E:hub_status) -> Master_Task_Backlog!H3:H500 -> E2,H2 & Page-1 B32",
+      "active_instances_count": 200,
+      "daily_exec_estimate": 19200,
+      "sha256_fingerprint": "863b4195c207ee71a8688220833127206b327b3066e62acfbb9523b7772c71d2"
+    },
+    {
+      "algo_id": "ALG-SH-42",
+      "category": "sheet-cellular-governance",
+      "title_en": "Master_Task_Backlog Transitive Unmet-Dependency Blocker Resolver (Col M)",
+      "title_fa": "رفع‌کننده خودکار وابستگی‌های باز پس از تکمیل تسک پیش‌نیاز در گراف بک‌لاگ (ستون M)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "mtb_unmet_deps_formula",
+      "start_line": 68,
+      "end_line": 69,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L68-L69",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Clears unmet_deps to NONE automatically whenever the task itself or its upstream dependency in Col B transitions to H=\"DONE\"."
+      ],
+      "time_complexity": "O(B)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "9aa87353fc9d6c9b5e5056f006830ad3bec21fc6e80abd9afdc730eea481eebf",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Master_Task_Backlog",
+      "symbol_or_cell_range": "Master_Task_Backlog!M3:M500",
+      "title_and_logic_fa_en": "Master_Task_Backlog Transitive Unmet-Dependency Blocker Resolver (Col M) | رفع‌کننده خودکار وابستگی‌های باز پس از تکمیل تسک پیش‌نیاز در گراف بک‌لاگ (ستون M) — Clears unmet_deps to NONE automatically whenever the task itself or its upstream dependency in Col B transitions to H=\"DONE\".",
+      "canonical_formula": "=IF(OR(L3=\"NONE\",LEN(TRIM(L3))=0,H3=\"DONE\",IFERROR(INDEX(H$3:H$300,MATCH(TRIM(L3),B$3:B$300,0)),\"\")=\"DONE\"),\"NONE\",L3)",
+      "live_formulatext_ref": "Master_Task_Backlog!M3",
+      "composition_dag": "Master_Task_Backlog(B,H,L:depends_on) -> Master_Task_Backlog!M3:M500",
+      "active_instances_count": 199,
+      "daily_exec_estimate": 19104,
+      "sha256_fingerprint": "9aa87353fc9d6c9b5e5056f006830ad3bec21fc6e80abd9afdc730eea481eebf"
+    },
+    {
+      "algo_id": "ALG-SH-43",
+      "category": "sheet-cellular-governance",
+      "title_en": "Master_Task_Backlog Cross-Tab Template_Schema & Remediation_Waves FK Guard (Cells Q2 & G2)",
+      "title_fa": "محافظ کلید خارجی قالب‌های Tab-14 و امواج اصلاحی Tab-2 در بک‌لاگ جامع (سلول‌های Q2 و G2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "MTB_Q2_MONITOR",
+      "start_line": 24,
+      "end_line": 43,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L24-L43",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Verifies TplFK_Orphans=0 across all 10 canonical Template_Schema IDs (including 02-backend-golang-task, 03-3d-asset-task, 05-devops-infra) and wave FK linkage to Tab 2."
+      ],
+      "time_complexity": "O(B * T)",
+      "space_complexity": "O(B)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "e4f75450f11bf4493d308669faf6da10819f66dd4c01158ca1954731d453797c",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Master_Task_Backlog",
+      "symbol_or_cell_range": "Master_Task_Backlog!Q2,G2",
+      "title_and_logic_fa_en": "Master_Task_Backlog Cross-Tab Template_Schema & Remediation_Waves FK Guard (Cells Q2 & G2) | محافظ کلید خارجی قالب‌های Tab-14 و امواج اصلاحی Tab-2 در بک‌لاگ جامع (سلول‌های Q2 و G2) — Verifies TplFK_Orphans=0 across all 10 canonical Template_Schema IDs (including 02-backend-golang-task, 03-3d-asset-task, 05-devops-infra) and wave FK linkage to Tab 2.",
+      "canonical_formula": "=\"TplFK_Orphans=\"&SUMPRODUCT(ARRAYFORMULA((LEN(Q3:Q500)>0)*(COUNTIF(Template_Schema!C$3:C$300,Q3:Q500)=0)))",
+      "live_formulatext_ref": "Master_Task_Backlog!Q2",
+      "composition_dag": "Master_Task_Backlog(G,Q) + Template_Schema(C) + Remediation_Waves(A) -> Master_Task_Backlog!Q2 & G2",
+      "active_instances_count": 2,
+      "daily_exec_estimate": 384,
+      "sha256_fingerprint": "e4f75450f11bf4493d308669faf6da10819f66dd4c01158ca1954731d453797c"
+    },
+    {
+      "algo_id": "ALG-SH-44",
+      "category": "sheet-cellular-governance",
+      "title_en": "Automations_Registry Live Health & Tab-17 Open Execution-Failure Classifier (Col B & Cell E2)",
+      "title_fa": "طبقه‌بند زنده سلامت اتوماسیون‌ها با اتصال مستقیم به شکست‌های باز اجرایی تب ۱۷ (ستون B و E2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tabs7_to_17_formulas.py",
+      "symbol_name": "ar_status_class_formula",
+      "start_line": 71,
+      "end_line": 72,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tabs7_to_17_formulas.py#L71-L72",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Automatically downgrades an automation's status_class to IMPLEMENTED_NEEDS_FIX whenever Execution_Failures_Ledger records an OPEN_ACTIVE failure on its host_repo or L flags drift/error.",
+        "Exposes fleet-wide matched failure-repo coverage and open failure counts in Automations_Registry!E2."
+      ],
+      "time_complexity": "O(E)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "8d7bf231560f8918b8b87266634c04269de22bbc22e5ec4d50ae972b6f8bc84b",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tabs7_to_17_m12.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Automations_Registry",
+      "symbol_or_cell_range": "Automations_Registry!B3:B200,E2",
+      "title_and_logic_fa_en": "Automations_Registry Live Health & Tab-17 Open Execution-Failure Classifier (Col B & Cell E2) | طبقه‌بند زنده سلامت اتوماسیون‌ها با اتصال مستقیم به شکست‌های باز اجرایی تب ۱۷ (ستون B و E2) — Automatically downgrades an automation's status_class to IMPLEMENTED_NEEDS_FIX whenever Execution_Failures_Ledger records an OPEN_ACTIVE failure on its host_repo or L flags drift/error.",
+      "canonical_formula": "=IF(OR(ISNUMBER(SEARCH(\"TO_BUILD\",L3)),ISNUMBER(SEARCH(\"QUEUED\",L3))),\"TO_BUILD\",IF(OR(COUNTIFS(Execution_Failures_Ledger!F$3:F$2000,D3,Execution_Failures_Ledger!P$3:P$2000,\"OPEN_ACTIVE\")>0,ISNUMBER(SEARCH(\"DRIFT\",L3)),ISNUMBER(SEARCH(\"FAIL\",L3)),ISNUMBER(SEARCH(\"ERROR\",L3)),ISNUMBER(SEARCH(\"NEEDS_FIX\",L3)),ISNUMBER(SEARCH(\"NEEDS_\",L3)),ISNUMBER(SEARCH(\"STALE\",L3)),ISNUMBER(SEARCH(\"DEGRADED\",L3))),\"IMPLEMENTED_NEEDS_FIX\",\"IMPLEMENTED_HEALTHY\"))",
+      "live_formulatext_ref": "Automations_Registry!B3",
+      "composition_dag": "Automations_Registry(D:host_repo, L:live_health_status) + Execution_Failures_Ledger(F, P:OPEN_ACTIVE) -> Automations_Registry!B3:B200 & E2 -> Page-1 GPI & SLA",
+      "active_instances_count": 86,
+      "daily_exec_estimate": 12384,
+      "sha256_fingerprint": "8d7bf231560f8918b8b87266634c04269de22bbc22e5ec4d50ae972b6f8bc84b"
+    },
+    {
+      "algo_id": "ALG-SH-45",
+      "category": "sheet-cellular-governance",
+      "title_en": "Execution_Failures_Ledger 41-Repo Gate-by-Repo Recurrence Streak Counter (Col M)",
+      "title_fa": "شمارنده تکرار خطای گیت به تفکیک مخزن در دفتر کل شکست‌های ۴۱ مخزنی (ستون M)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/execution_failures_tab.py",
+      "symbol_name": "failure_recurrence_formula",
+      "start_line": 21,
+      "end_line": 22,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/execution_failures_tab.py#L21-L22",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Computes exact per-(gate_or_rule_id, target_repo) recurrence streaks across 41 harvested repositories, triggering Col O 🚨 STRUCTURAL_REVIEW at M >= 3."
+      ],
+      "time_complexity": "O(E)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "363ef8b0ed2511fb0af9b3198c76cc421c0a95fe818a1b4841dd3d9fbacb9fd4",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_tab17_execution_failures_ledger.py",
+        "core-algorithms/tests/test_registry_freshness_and_coverage.py"
+      ],
+      "verified_at_utc": "2026-12-30T11:10:13Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Execution_Failures_Ledger",
+      "symbol_or_cell_range": "Execution_Failures_Ledger!M3:M2000",
+      "title_and_logic_fa_en": "Execution_Failures_Ledger 41-Repo Gate-by-Repo Recurrence Streak Counter (Col M) | شمارنده تکرار خطای گیت به تفکیک مخزن در دفتر کل شکست‌های ۴۱ مخزنی (ستون M) — Computes exact per-(gate_or_rule_id, target_repo) recurrence streaks across 41 harvested repositories, triggering Col O 🚨 STRUCTURAL_REVIEW at M >= 3.",
+      "canonical_formula": "=COUNTIFS($D$3:$D$2000,D3,$F$3:$F$2000,F3)",
+      "live_formulatext_ref": "Execution_Failures_Ledger!M3",
+      "composition_dag": "Execution_Failures_Ledger(D:gate_or_rule_id, F:target_repo) -> Execution_Failures_Ledger!M3:M2000 -> O3:O2000 Structural Escalation",
+      "active_instances_count": 315,
+      "daily_exec_estimate": 45360,
+      "sha256_fingerprint": "363ef8b0ed2511fb0af9b3198c76cc421c0a95fe818a1b4841dd3d9fbacb9fd4"
     }
   ]
 }
