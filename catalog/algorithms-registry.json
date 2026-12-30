@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "task_uid": "MR-FEAT-CA-CELLULAR-ALGOS-USAGE-01",
   "organization": "WORLD-OF-METARANG",
-  "generated_at_utc": "2026-12-29T20:47:18Z",
+  "generated_at_utc": "2026-12-30T06:31:30Z",
   "repo_registry_source": "WORLD-OF-METARANG/task-hub/schema/repo-registry.json",
   "active_repositories": [
     ".github",
@@ -93,9 +93,9 @@
   "summary": {
     "total_active_repositories": 41,
     "total_covered_repositories": 41,
-    "total_algorithms": 87,
+    "total_algorithms": 96,
     "invariant_locked_count": 45,
-    "covered_test_count": 87,
+    "covered_test_count": 96,
     "partial_test_count": 0,
     "uncovered_test_count": 0,
     "uncovered_algo_ids": [],
@@ -107,15 +107,15 @@
       "spatial-3d-and-gis": 9,
       "security-crypto-and-networking": 11,
       "ai-graph-and-observability": 10,
-      "sheet-cellular-governance": 22
+      "sheet-cellular-governance": 31
     },
     "by_execution_plane": {
       "CODE_AST": 63,
-      "SHEET_CELL_FORMULA": 22,
+      "SHEET_CELL_FORMULA": 31,
       "HYBRID_DUAL_LOCKED": 2
     },
-    "total_active_instances": 5319,
-    "total_daily_exec_estimate": 458794,
+    "total_active_instances": 5492,
+    "total_daily_exec_estimate": 474010,
     "code_graph_symbols_inspected": 9301
   },
   "categories": [
@@ -2555,9 +2555,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/dashboard_formulas.py",
       "symbol_name": "SIBLING_FORMULAS",
-      "start_line": 26,
-      "end_line": 63,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L26-L63",
+      "start_line": 24,
+      "end_line": 61,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Evaluates VERIFIED_FRESH (17/17) iff all 17 workbook tabs expose active Row-2 BOT-1002 monitor banners.",
@@ -2569,10 +2569,11 @@
       "sha256_ast_fingerprint": "a8c6ce952484644ce053dfeaea280232b1c5cfa3479eff5cf15866ee1635fea1",
       "test_coverage_status": "covered",
       "test_files": [
+        "tests/test_dynamic_dashboard_and_wave_solver.py",
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_page1_i18n_and_hover_notes_lock.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B4:B7",
@@ -2606,10 +2607,9 @@
       "sha256_ast_fingerprint": "a004ad23f88991e5cb3e41374998f6c76866c47e54ab68fe5b97a25c93661f58",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_page1_i18n_and_hover_notes_lock.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!C2:C40,B49:C58",
@@ -2643,10 +2643,9 @@
       "sha256_ast_fingerprint": "80802c8ee549453817cb68286b1db73a3a4ddb7e58957805ffa1103f25b77edd",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B41:H48",
@@ -2680,10 +2679,9 @@
       "sha256_ast_fingerprint": "d15b975beb35c64719797e81d77803cc3c4335af2fb1e9a83fd26ccda31c21d1",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B131:G137",
@@ -2717,10 +2715,9 @@
       "sha256_ast_fingerprint": "c1e34074576dcb57f0f99ea91f006093a471734399f49af63fb700454ba2c21e",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B83:G90,E50:E57",
@@ -2754,10 +2751,9 @@
       "sha256_ast_fingerprint": "3da6129f8c19af9214e66eb889475c3d83ecd1efec54aaac57f5e1ff7475080d",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B121:G128,F50:F57",
@@ -2791,10 +2787,9 @@
       "sha256_ast_fingerprint": "0a446d04b957e5f0f3f314858d49f40116b691f97c565bacb6cc294202ef36f2",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B93:G96",
@@ -2828,10 +2823,9 @@
       "sha256_ast_fingerprint": "ff456c1cc4b78900d5356fd0b6f848a623f96289acf71aecf05558b5761073e6",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!A99:G110",
@@ -2865,10 +2859,9 @@
       "sha256_ast_fingerprint": "ffa2e1323e35bf0d49fe1d919931b8115328dfb3bc59f5e589d54709ef836a7f",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Dashboard_Summary",
       "symbol_or_cell_range": "Dashboard_Summary!B113:G118",
@@ -2888,9 +2881,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "rw_formulas",
-      "start_line": 31,
-      "end_line": 37,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "start_line": 27,
+      "end_line": 33,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L27-L33",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Computes running ordinal k/N per WAVE_ID dynamically via prefix COUNTIF($A$3:A{r},A{r}) over total COUNTIF($A$3:$A$200,A{r}).",
@@ -2903,9 +2896,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!B3:B200",
@@ -2925,9 +2920,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "rw_formulas",
-      "start_line": 31,
-      "end_line": 37,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "start_line": 27,
+      "end_line": 33,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L27-L33",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Enforces INC-24 constitutional separation: GOV-WAVE-* active rows score in [88.01, 99.50] (88 floor on MERGED/0-signal); WAVE-* rows score in [0.01, 85.00].",
@@ -2940,9 +2935,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!C3:C200",
@@ -2962,9 +2959,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "rw_formulas",
-      "start_line": 31,
-      "end_line": 37,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L31-L37",
+      "start_line": 27,
+      "end_line": 33,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L27-L33",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Blocks wave approval on negative DAO net units (BLOCKED_BY_DAO_VETO) or active architect inquiry hold (HELD_ON_INQUIRY_BENCH).",
@@ -2977,9 +2974,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Remediation_Waves",
       "symbol_or_cell_range": "Remediation_Waves!I3:L200",
@@ -2999,9 +2998,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/inquiry_prompt_tab.py",
       "symbol_name": "build_inquiry_prompt_bench_rows",
-      "start_line": 92,
-      "end_line": 107,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L92-L107",
+      "start_line": 96,
+      "end_line": 111,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L96-L111",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Escalates H1 to HELD_BY_ARCHITECT if any Q-01..Q-12 decision equals HOLD_WAVE, else tracks APPROVED/DEFAULT quorum.",
@@ -3013,10 +3012,11 @@
       "sha256_ast_fingerprint": "33353818971030f5b1be31a37020b8576f3e9a747d645a4137e078591bf7530c",
       "test_coverage_status": "covered",
       "test_files": [
+        "tests/test_apps_script_ops.py",
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_remediation_waves_and_inquiry.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Inquiry_Prompt_Bench",
       "symbol_or_cell_range": "Inquiry_Prompt_Bench!D1:H1,A2,B16:C17",
@@ -3036,9 +3036,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "dao_vote_formula",
-      "start_line": 38,
-      "end_line": 39,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L38-L39",
+      "start_line": 34,
+      "end_line": 35,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L34-L35",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Maps APPROVE to +J, VETO to -J, and ABSTAIN/other states deterministically to 0.",
@@ -3051,9 +3051,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "DAO_Prompt_Votes",
       "symbol_or_cell_range": "DAO_Prompt_Votes!L3:L200",
@@ -3073,9 +3075,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "disc_words_formula",
-      "start_line": 40,
-      "end_line": 43,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L40-L43",
+      "start_line": 36,
+      "end_line": 37,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L36-L37",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Normalizes embedded newlines before token counting so empty bodies evaluate cleanly to 0 words.",
@@ -3084,23 +3086,25 @@
       "time_complexity": "O(L)",
       "space_complexity": "O(1)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "1e1af7fede3b3da48bfcdce24d7f9d9c937828afd05d76fc072d4a8d36ca887c",
+      "sha256_ast_fingerprint": "d84b343c37837da81c439a35bc9020724821f29652c63dad380ebac3fd630227",
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Discussions_Queue",
       "symbol_or_cell_range": "Discussions_Queue!J3:J1000",
       "title_and_logic_fa_en": "Discussions_Queue Bilingual Word-Count & Reading-Duration Telemetry Formula (Col J) | فرمول شمارش واژگان دوزبانه و تخمین زمان مطالعه گفتگوهای فنی (ستون J) — Normalizes embedded newlines before token counting so empty bodies evaluate cleanly to 0 words.",
-      "canonical_formula": "=\"EN \"&(IF(LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")),\" \",\"\"))+1))&\"w | FA \"&(IF(LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")),\" \",\"\"))+1))&\"w (~\"&MAX(1,ROUND(((IF(LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(M3,CHAR(10),\" \")),\" \",\"\"))+1))+(IF(LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))=0,0,LEN(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")))-LEN(SUBSTITUTE(TRIM(SUBSTITUTE(N3,CHAR(10),\" \")),\" \",\"\"))+1)))/200,0))&\" min)\"",
+      "canonical_formula": "=IFERROR(LET(em,TRIM(SUBSTITUTE(M3,CHAR(10),\" \")),fn,TRIM(SUBSTITUTE(N3,CHAR(10),\" \")),ew,IF(LEN(em)=0,0,LEN(em)-LEN(SUBSTITUTE(em,\" \",\"\"))+1),fw,IF(LEN(fn)=0,0,LEN(fn)-LEN(SUBSTITUTE(fn,\" \",\"\"))+1),\"EN \"&ew&\"w | FA \"&fw&\"w (~\"&MAX(1,ROUND((ew+fw)/200,0))&\" min)\"),\"EN 0w | FA 0w (~1 min)\")",
       "live_formulatext_ref": "Discussions_Queue!J3",
       "composition_dag": "Discussions_Queue(M:body_en, N:body_fa) -> Discussions_Queue!J3:J1000 (EN w | FA w | ~min)",
       "active_instances_count": 436,
       "daily_exec_estimate": 20928,
-      "sha256_fingerprint": "1e1af7fede3b3da48bfcdce24d7f9d9c937828afd05d76fc072d4a8d36ca887c"
+      "sha256_fingerprint": "d84b343c37837da81c439a35bc9020724821f29652c63dad380ebac3fd630227"
     },
     {
       "algo_id": "ALG-SH-16",
@@ -3110,9 +3114,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "iq_progress_formula",
-      "start_line": 44,
-      "end_line": 47,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L44-L47",
+      "start_line": 38,
+      "end_line": 41,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L38-L41",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Computes ROUND(M * (1 + N + O + P), 0) when tier base M > 0, falling back to canonical bucketed score otherwise.",
@@ -3125,9 +3129,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Issues_Queue",
       "symbol_or_cell_range": "Issues_Queue!Q3:R1000",
@@ -3147,9 +3153,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "apply_grid_formulas",
-      "start_line": 48,
-      "end_line": 100,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "start_line": 42,
+      "end_line": 94,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L42-L94",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Clamps per-repository stability strictly to [65%, 99%] after deducting 1.8% per open forensic bug and 2% per unmerged wave slice.",
@@ -3162,9 +3168,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Repo_Readmes_Master",
       "symbol_or_cell_range": "Repo_Readmes_Master!G3:G200",
@@ -3184,9 +3192,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "apply_grid_formulas",
-      "start_line": 48,
-      "end_line": 100,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "start_line": 42,
+      "end_line": 94,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L42-L94",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Sums verified task, review, bonus, and accountability penalty XP to 0.1 precision via ROUND(L+M+N+O, 1).",
@@ -3199,9 +3207,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Contributors_Master",
       "symbol_or_cell_range": "Contributors_Master!A3:A200,Q3:Q200",
@@ -3221,9 +3231,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "apply_grid_formulas",
-      "start_line": 48,
-      "end_line": 100,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "start_line": 42,
+      "end_line": 94,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L42-L94",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Distinguishes 75% Self-Remediated forgiveness from 0% Peer-Remediated and open Eligible findings deterministically.",
@@ -3236,9 +3246,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Forensic_Bugs_Tracker",
       "symbol_or_cell_range": "Forensic_Bugs_Tracker!I3:L600",
@@ -3258,9 +3270,9 @@
       "source_repo": "task-hub",
       "file_path": "scripts/sheets_compiler/workbook_tab_formulas.py",
       "symbol_name": "apply_grid_formulas",
-      "start_line": 48,
-      "end_line": 100,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L48-L100",
+      "start_line": 42,
+      "end_line": 94,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/workbook_tab_formulas.py#L42-L94",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Counts transitive downstream items waiting on item B{r} via wildcard COUNTIF(L$3:L$300, \"*\"&B{r}&\"*\").",
@@ -3273,9 +3285,11 @@
       "test_coverage_status": "covered",
       "test_files": [
         "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_gov_wave01_taskhub_remediations.py",
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Master_Task_Backlog",
       "symbol_or_cell_range": "Master_Task_Backlog!H3:N500",
@@ -3309,10 +3323,9 @@
       "sha256_ast_fingerprint": "a50efa2e7e59971ff7aaa249fd99715c48641a2f00c0f0d4f1d380fe5677aed4",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_tab17_execution_failures_ledger.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Execution_Failures_Ledger",
       "symbol_or_cell_range": "Execution_Failures_Ledger!M3:O2000",
@@ -3330,36 +3343,373 @@
       "title_en": "17-Tab Row-2 BOT-1002 Monitor Ribbon & Tab-13 Usage-Share / 🔥 P0_HOTSPOT Telemetry Classifier",
       "title_fa": "نوار پایش ردیف ۲ در ۱۷ تب و طبقه‌بند سهم مصرف و کانون بهینه‌سازی 🔥 P0_HOTSPOT در تب ۱۳",
       "source_repo": "task-hub",
-      "file_path": "scripts/sheets_compiler/tab_top_monitors.py",
-      "symbol_name": "TABULAR_MONITOR_SPECS",
-      "start_line": 10,
-      "end_line": 84,
-      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tab_top_monitors.py#L10-L84",
+      "file_path": "scripts/sheets_compiler/core_algorithms_stage1.py",
+      "symbol_name": "algo_optimization_focus_formula",
+      "start_line": 69,
+      "end_line": 76,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L69-L76",
       "language": "GoogleSheetsFormula",
       "invariants": [
         "Normalizes per-algorithm daily execution share L{r}/SUM($L$3:$L$500) to sum identically to 100% across active algorithms.",
-        "Classifies 🔥 P0_HOTSPOT, ⚡ P1_HIGH_USAGE, 🟢 P2_OPTIMAL, and ⚪ P3_DORMANT reactively from live load and asymptotic complexity."
+        "Calibrates 🔥 P0_HOTSPOT via comp_w >= 5 cross-tab complexity or w_load >= 50000 while routing O(1)/O(N) hot-paths to ⚡ P1_HIGH_USAGE."
       ],
       "time_complexity": "O(A)",
       "space_complexity": "O(1)",
       "invariant_locked": false,
-      "sha256_ast_fingerprint": "3dce6d9e37d303807d975925df5b021a2fba57210245d3915121561b6da44be8",
+      "sha256_ast_fingerprint": "a045f3fd6f9bea9aa90fdfd5371ea3cee5191b33c1d0cec40e016cc6bd989d79",
       "test_coverage_status": "covered",
       "test_files": [
-        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
-        "tests/test_bot1002_and_top_monitors.py"
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_workbook_16tab_complete_hardening.py"
       ],
-      "verified_at_utc": "2026-12-29T20:47:18Z",
+      "verified_at_utc": "2026-12-30T06:31:30Z",
       "execution_plane": "SHEET_CELL_FORMULA",
       "source_repo_or_tab": "Core_Algorithms_Registry",
       "symbol_or_cell_range": "Core_Algorithms_Registry!A2:R2,M3:N500",
       "title_and_logic_fa_en": "17-Tab Row-2 BOT-1002 Monitor Ribbon & Tab-13 Usage-Share / 🔥 P0_HOTSPOT Telemetry Classifier | نوار پایش ردیف ۲ در ۱۷ تب و طبقه‌بند سهم مصرف و کانون بهینه‌سازی 🔥 P0_HOTSPOT در تب ۱۳ — Normalizes per-algorithm daily execution share L{r}/SUM($L$3:$L$500) to sum identically to 100% across active algorithms.",
-      "canonical_formula": "=IF(A3=\"\",\"\",LET(inst,VALUE(K3),daily,VALUE(L3),heavy,OR(ISNUMBER(SEARCH(\"O(N^2)\",J3)),ISNUMBER(SEARCH(\"V + E\",J3)),ISNUMBER(SEARCH(\"R * L\",J3)),ISNUMBER(SEARCH(\"W *\",J3)),ISNUMBER(SEARCH(\"F + I\",J3)),ISNUMBER(SEARCH(\"SUMPRODUCT\",G3)),ISNUMBER(SEARCH(\"COUNTIFS\",G3))),IF(OR(inst<=0,daily<=0),\"⚪ P3_DORMANT\",IF(OR(daily>=2500,AND(daily>=600,heavy),AND(inst>=40,heavy)),\"🔥 P0_HOTSPOT\",IF(OR(daily>=400,inst>=15),\"⚡ P1_HIGH_USAGE\",\"🟢 P2_OPTIMAL\")))))",
+      "canonical_formula": "=IF(A3=\"\",\"\",LET(inst,VALUE(K3),daily,VALUE(L3),comp_w,IF(OR(ISNUMBER(SEARCH(\"O(N^2)\",J3)),ISNUMBER(SEARCH(\"V + E\",J3)),ISNUMBER(SEARCH(\"R * L\",J3)),ISNUMBER(SEARCH(\"W *\",J3)),ISNUMBER(SEARCH(\"F * C\",J3)),ISNUMBER(SEARCH(\"SUMPRODUCT\",G3))),6,IF(OR(ISNUMBER(SEARCH(\"F + I\",J3)),ISNUMBER(SEARCH(\"F + W\",J3)),ISNUMBER(SEARCH(\"W + V\",J3)),ISNUMBER(SEARCH(\"W + E\",J3)),ISNUMBER(SEARCH(\"B + A\",J3)),ISNUMBER(SEARCH(\"D + R\",J3)),ISNUMBER(SEARCH(\"K * L\",J3)),AND(ISNUMBER(SEARCH(\"COUNTIFS\",G3)),ISNUMBER(SEARCH(\"!\",G3)))),5,IF(ISNUMBER(SEARCH(\"T=O(1)\",J3)),1,2))),w_load,daily*comp_w,IF(OR(inst<=0,daily<=0),\"⚪ P3_DORMANT\",IF(OR(AND(comp_w>=5,daily>=1200),w_load>=50000),\"🔥 P0_HOTSPOT\",IF(OR(daily>=750,inst>=15,comp_w>=5),\"⚡ P1_HIGH_USAGE\",\"🟢 P2_OPTIMAL\")))))",
       "live_formulatext_ref": "Core_Algorithms_Registry!N3",
       "composition_dag": "Core_Algorithms_Registry(G:canonical_formula, J:complexity, K:instances, L:daily_exec) -> Col M (usage_share_pct) & Col N (🔥 P0..⚪ P3) -> Row-2 B2,N2 & Dashboard_Summary",
       "active_instances_count": 292,
       "daily_exec_estimate": 56064,
-      "sha256_fingerprint": "3dce6d9e37d303807d975925df5b021a2fba57210245d3915121561b6da44be8"
+      "sha256_fingerprint": "a045f3fd6f9bea9aa90fdfd5371ea3cee5191b33c1d0cec40e016cc6bd989d79"
+    },
+    {
+      "algo_id": "ALG-SH-23",
+      "category": "sheet-cellular-governance",
+      "title_en": "Page-1 Zone-A O(1) Row-2 Monitor Linker & 4-Plane Citizen Quorum Rollup",
+      "title_fa": "پیونددهنده O(1) نوارهای پایش ردیف ۲ و تجمیع‌گر نصاب ۴ صفحه کنترلی در صفحه اول",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_formulas.py",
+      "symbol_name": "SIBLING_FORMULAS",
+      "start_line": 24,
+      "end_line": 61,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Replaces redundant O(R) full-column COUNTA/SUM scans on Page 1 with O(1) links to frozen Row-2 BOT-1002 monitor cells.",
+        "Verifies 4/4 control planes online alongside live Contributors_Master!B2 citizen count while preserving ALG-SH-02 bilingual Col C notes."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "728ccff0301584f17fd596c35a73bd2a7f2a80734e39843680cd30f43d0565d0",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_dynamic_dashboard_and_wave_solver.py",
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_page1_i18n_and_hover_notes_lock.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B8,B10:B13,B18,B22,B24,B31,B34",
+      "title_and_logic_fa_en": "Page-1 Zone-A O(1) Row-2 Monitor Linker & 4-Plane Citizen Quorum Rollup | پیونددهنده O(1) نوارهای پایش ردیف ۲ و تجمیع‌گر نصاب ۴ صفحه کنترلی در صفحه اول — Replaces redundant O(R) full-column COUNTA/SUM scans on Page 1 with O(1) links to frozen Row-2 BOT-1002 monitor cells.",
+      "canonical_formula": "=IF(AND(Repo_Registry!B2>0,Automations_Registry!B2>0,DAO_Prompt_Votes!B2>0,Contributors_Master!B2>0),\"4/4_PLANES_ONLINE (\"&Contributors_Master!B2&\" Citizens)\",\"PLANE_DEGRADED\")",
+      "live_formulatext_ref": "Dashboard_Summary!B24",
+      "composition_dag": "Row-2 Monitors (Repo_Registry!B2, Automations_Registry!B2, DAO_Prompt_Votes!B2,L2, Contributors_Master!B2,L2,Q2) -> Dashboard_Summary Zone-A O(1) KPIs",
+      "active_instances_count": 11,
+      "daily_exec_estimate": 2112,
+      "sha256_fingerprint": "728ccff0301584f17fd596c35a73bd2a7f2a80734e39843680cd30f43d0565d0"
+    },
+    {
+      "algo_id": "ALG-SH-24",
+      "category": "sheet-cellular-governance",
+      "title_en": "Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup",
+      "title_fa": "تجمیع‌گر زنده پیشرفت امواج اصلاحی و وضعیت تکمیل بک‌لاگ جامع در صفحه اول",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/dashboard_formulas.py",
+      "symbol_name": "SIBLING_FORMULAS",
+      "start_line": 24,
+      "end_line": 61,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/dashboard_formulas.py#L24-L61",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Synthesizes merged/staged, open, and ready wave counts directly from Remediation_Waves!A$3:O$200.",
+        "Links Master_Task_Backlog!B2,E2,H2 Done/Open Row-2 monitors in O(1) without 2D full-grid INDEX scans."
+      ],
+      "time_complexity": "O(W)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "663bc3eb8c68e314971bf793408abbb7e8a27bb69eb3c9cf3bbc66614d531e60",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_dynamic_dashboard_and_wave_solver.py",
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_page1_i18n_and_hover_notes_lock.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Dashboard_Summary",
+      "symbol_or_cell_range": "Dashboard_Summary!B9,B29,B35",
+      "title_and_logic_fa_en": "Page-1 Zone-A Live Wave Solver & Master Backlog Completion Rollup | تجمیع‌گر زنده پیشرفت امواج اصلاحی و وضعیت تکمیل بک‌لاگ جامع در صفحه اول — Synthesizes merged/staged, open, and ready wave counts directly from Remediation_Waves!A$3:O$200.",
+      "canonical_formula": "=IFERROR((COUNTIF(Remediation_Waves!O$3:O$200,\"MERGED\")+COUNTIF(Remediation_Waves!O$3:O$200,\"STAGED_ON_STAGING\"))&\"/\"&COUNTA(Remediation_Waves!A$3:A$200)&\" Merged/Staged (\"&COUNTIF(Remediation_Waves!O$3:O$200,\"<>MERGED\")&\" Open, \"&COUNTIF(Remediation_Waves!O$3:O$200,\"READY_TO_MERGE\")&\" Ready)\",0)",
+      "live_formulatext_ref": "Dashboard_Summary!B29",
+      "composition_dag": "Remediation_Waves!A$3:O$200 + Master_Task_Backlog!B2,E2,H2 + Issues_Queue!E$3:E$1000 -> Dashboard_Summary!B9,B29,B35",
+      "active_instances_count": 3,
+      "daily_exec_estimate": 576,
+      "sha256_fingerprint": "663bc3eb8c68e314971bf793408abbb7e8a27bb69eb3c9cf3bbc66614d531e60"
+    },
+    {
+      "algo_id": "ALG-SH-25",
+      "category": "sheet-cellular-governance",
+      "title_en": "Inquiry_Prompt_Bench Dynamic Active-Wave Banner & Decision-Driven STEP_STAGE Classifier",
+      "title_fa": "بنر پویای موج فعال و طبقه‌بند مرحله گام (STEP_STAGE) مبتنی بر تصمیم معمار در میز پرسشگری",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/inquiry_prompt_tab.py",
+      "symbol_name": "inquiry_step_stage_formula",
+      "start_line": 38,
+      "end_line": 39,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L38-L39",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Links B1 active wave ID, D1 coupled repos, and F1 max priority score reactively via IFERROR to Remediation_Waves Row 3 and C2 monitor.",
+        "Derives B4:B15 STEP_STAGE prefixes (CONFIRMED, HELD, DEEP_AUDIT, REVIEW) deterministically from G4:G15 HUMAN_DECISION."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "6292aa7cd5cdbd874c762e44809cd12953f41360eae601484dfe683afa8c3a13",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_apps_script_ops.py",
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_remediation_waves_and_inquiry.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Inquiry_Prompt_Bench",
+      "symbol_or_cell_range": "Inquiry_Prompt_Bench!B1,D1,F1,B4:B15",
+      "title_and_logic_fa_en": "Inquiry_Prompt_Bench Dynamic Active-Wave Banner & Decision-Driven STEP_STAGE Classifier | بنر پویای موج فعال و طبقه‌بند مرحله گام (STEP_STAGE) مبتنی بر تصمیم معمار در میز پرسشگری — Links B1 active wave ID, D1 coupled repos, and F1 max priority score reactively via IFERROR to Remediation_Waves Row 3 and C2 monitor.",
+      "canonical_formula": "=IF(A4=\"\",\"\",IF(G4=\"CONFIRMED\",\"CONFIRMED · 01_WAVE_SCOPE\",IF(G4=\"HOLD_WAVE\",\"HELD · 01_WAVE_SCOPE\",IF(G4=\"DEEP_AUDIT_REQUIRED\",\"DEEP_AUDIT · 01_WAVE_SCOPE\",\"REVIEW · 01_WAVE_SCOPE\"))))",
+      "live_formulatext_ref": "Inquiry_Prompt_Bench!B4",
+      "composition_dag": "Remediation_Waves(Row 3, C2) + Inquiry_Prompt_Bench!G4:G15 (HUMAN_DECISION) -> Inquiry_Prompt_Bench(B1,D1,F1,B4:B15) -> Synthesized Prompt B16",
+      "active_instances_count": 15,
+      "daily_exec_estimate": 2880,
+      "sha256_fingerprint": "6292aa7cd5cdbd874c762e44809cd12953f41360eae601484dfe683afa8c3a13"
+    },
+    {
+      "algo_id": "ALG-SH-26",
+      "category": "sheet-cellular-governance",
+      "title_en": "Inquiry_Prompt_Bench Live Wave Context, DAO Net-Units & Failure-Ledger Overlay",
+      "title_fa": "سنتزگر بافت زنده موج، واحدهای خالص رأی DAO و شمارشگر خطاهای اجرایی در میز پرسشگری",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/inquiry_prompt_tab.py",
+      "symbol_name": "build_reactive_context_and_dao_formulas",
+      "start_line": 63,
+      "end_line": 81,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/inquiry_prompt_tab.py#L63-L81",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Appends live DAO_Prompt_Votes net units for active wave B$1 and exact comma-delimited Execution_Failures_Ledger counts across coupled wave repos D$1.",
+        "Degrades gracefully via IFERROR when no wave rows or failure records match."
+      ],
+      "time_complexity": "O(W + E)",
+      "space_complexity": "O(W)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "94337d6b3fca0f83231a70dc736267707c11d89e6f5371e75f946ff01b3bc802",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_apps_script_ops.py",
+        "tests/test_full_sheet_dynamic_formulas_and_charts.py",
+        "tests/test_remediation_waves_and_inquiry.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Inquiry_Prompt_Bench",
+      "symbol_or_cell_range": "Inquiry_Prompt_Bench!F4:F15",
+      "title_and_logic_fa_en": "Inquiry_Prompt_Bench Live Wave Context, DAO Net-Units & Failure-Ledger Overlay | سنتزگر بافت زنده موج، واحدهای خالص رأی DAO و شمارشگر خطاهای اجرایی در میز پرسشگری — Appends live DAO_Prompt_Votes net units for active wave B$1 and exact comma-delimited Execution_Failures_Ledger counts across coupled wave repos D$1.",
+      "canonical_formula": "=IFERROR(B$1&\" (\"&COUNTIF(Remediation_Waves!A$3:A$200,B$1)&\" repos): \"&TEXTJOIN(\" -> \",TRUE,FILTER(ARRAYFORMULA(IF(ISNUMBER(Remediation_Waves!B$3:B$200),TEXT(Remediation_Waves!B$3:B$200,\"m/d\"),Remediation_Waves!B$3:B$200))&\":\"&Remediation_Waves!E$3:E$200,Remediation_Waves!A$3:A$200=B$1))&\" | fleet=\"&Repo_Registry!B$2&\" | DAO_Net=\"&IFERROR(SUMIFS(DAO_Prompt_Votes!L$3:L$200,DAO_Prompt_Votes!C$3:C$200,B$1),0)&\" | EF_Fail=\"&IFERROR(SUMPRODUCT((LEN(Execution_Failures_Ledger!F$3:F$500)>0)*ISNUMBER(SEARCH(\", \"&Execution_Failures_Ledger!F$3:F$500&\",\",\", \"&D$1&\",\"))),0),\"NO_WAVE\")",
+      "live_formulatext_ref": "Inquiry_Prompt_Bench!F4",
+      "composition_dag": "Remediation_Waves + Repo_Registry!B2 + DAO_Prompt_Votes(C,L) + Execution_Failures_Ledger!F$3:F$500 -> Inquiry_Prompt_Bench!F4:F15",
+      "active_instances_count": 12,
+      "daily_exec_estimate": 2304,
+      "sha256_fingerprint": "94337d6b3fca0f83231a70dc736267707c11d89e6f5371e75f946ff01b3bc802"
+    },
+    {
+      "algo_id": "ALG-SH-27",
+      "category": "sheet-cellular-governance",
+      "title_en": "DAO_Prompt_Votes Row-2 Approve/Veto/Net Monitor & Live Discussion-URL Fallback Resolver",
+      "title_fa": "نوار پایش ردیف ۲ آرای موافق/وتو/خالص DAO و بازیاب زنده لینک گفتگوی گیت‌هاب با حفظ قفل وزن رأی",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/core_algorithms_stage1.py",
+      "symbol_name": "dao_disc_url_formula",
+      "start_line": 24,
+      "end_line": 28,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L24-L28",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Summarizes live APPROVE, VETO, and signed Net Had-e-Tasar units in K2 while resolving published Discussion URLs via IFERROR fallback in D3:D200.",
+        "Preserves H3:J200 point-in-time citizen scores and Had-e-Tasar capacities strictly static and immutable."
+      ],
+      "time_complexity": "O(V)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "152afd39c4628bdfe27621bb7f7d9dd881fcad3fce0c4602427cc164648e3e45",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_workbook_16tab_complete_hardening.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "DAO_Prompt_Votes",
+      "symbol_or_cell_range": "DAO_Prompt_Votes!K2,D3:D200",
+      "title_and_logic_fa_en": "DAO_Prompt_Votes Row-2 Approve/Veto/Net Monitor & Live Discussion-URL Fallback Resolver | نوار پایش ردیف ۲ آرای موافق/وتو/خالص DAO و بازیاب زنده لینک گفتگوی گیت‌هاب با حفظ قفل وزن رأی — Summarizes live APPROVE, VETO, and signed Net Had-e-Tasar units in K2 while resolving published Discussion URLs via IFERROR fallback in D3:D200.",
+      "canonical_formula": "=\"Approve=\"&COUNTIF(K3:K200,\"APPROVE\")&\" | Veto=\"&COUNTIF(K3:K200,\"VETO\")&\" | Net=\"&SUM(L3:L200)",
+      "live_formulatext_ref": "DAO_Prompt_Votes!K2",
+      "composition_dag": "DAO_Prompt_Votes(K3:L200) + Discussions_Queue(A,G) -> DAO_Prompt_Votes!K2 & D3:D200 (H3:J200 vote weights frozen)",
+      "active_instances_count": 6,
+      "daily_exec_estimate": 1152,
+      "sha256_fingerprint": "152afd39c4628bdfe27621bb7f7d9dd881fcad3fce0c4602427cc164648e3e45"
+    },
+    {
+      "algo_id": "ALG-SH-28",
+      "category": "sheet-cellular-governance",
+      "title_en": "Discussions_Queue Row-2 Target-Repo Unregistered/Archived Alias Drift Detector",
+      "title_fa": "آشکارساز انحراف نام مخازن ثبت‌نشده یا آرشیوشده در نوار پایش ردیف ۲ صف گفتگوها (D2)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/tab_top_monitors.py",
+      "symbol_name": "TABULAR_MONITOR_SPECS",
+      "start_line": 10,
+      "end_line": 86,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/tab_top_monitors.py#L10-L86",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Detects any target_repo slug in Discussions_Queue!D3:D1000 absent from Repo_Registry!C$3:C$200 with zero extra shadow columns.",
+        "Preserves Col F github_publish_status (TRIAGE_QUARANTINE_REVIEW) and 22-column schema untouched."
+      ],
+      "time_complexity": "O(D + R)",
+      "space_complexity": "O(R)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "35e8b897989a5f089df584c83577616eaab1d6504cc36c0e908dc8e4f6987979",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_bot1002_and_top_monitors.py",
+        "tests/test_tab17_execution_failures_ledger.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Discussions_Queue",
+      "symbol_or_cell_range": "Discussions_Queue!D2",
+      "title_and_logic_fa_en": "Discussions_Queue Row-2 Target-Repo Unregistered/Archived Alias Drift Detector | آشکارساز انحراف نام مخازن ثبت‌نشده یا آرشیوشده در نوار پایش ردیف ۲ صف گفتگوها (D2) — Detects any target_repo slug in Discussions_Queue!D3:D1000 absent from Repo_Registry!C$3:C$200 with zero extra shadow columns.",
+      "canonical_formula": "=IFERROR(LET(u,UNIQUE(FILTER(D3:D1000,LEN(D3:D1000)>0)),unreg,IFERROR(TEXTJOIN(\",\",TRUE,FILTER(u,ARRAYFORMULA(COUNTIF(Repo_Registry!C$3:C$200,u)=0))),\"\"),\"Repos=\"&COUNTA(u)&\"/\"&Repo_Registry!B2&IF(LEN(unreg)>0,\" (Unreg:\"&unreg&\")\",\" (Δ=0)\")),\"Repos=0\")",
+      "live_formulatext_ref": "Discussions_Queue!D2",
+      "composition_dag": "Discussions_Queue!D3:D1000 + Repo_Registry(B2, C$3:C$200) -> Discussions_Queue!D2 (Repos=42/41 Unreg:security-gate)",
+      "active_instances_count": 1,
+      "daily_exec_estimate": 192,
+      "sha256_fingerprint": "35e8b897989a5f089df584c83577616eaab1d6504cc36c0e908dc8e4f6987979"
+    },
+    {
+      "algo_id": "ALG-SH-29",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Registry O(1) Hoisted ci-actions@v2 Drift Anchor (H2 -> H3:H200)",
+      "title_fa": "لنگر تجمیعی O(1) نسخه ci-actions@v2 از ردیف پایش H2 به تمام مخازن (حذف ۴۰ جستجوی MATCH تکراری)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/core_algorithms_stage1.py",
+      "symbol_name": "rr_ci_hoisted_formula",
+      "start_line": 29,
+      "end_line": 30,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L29-L30",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Executes AUTO-001 drift lookup once in Repo_Registry!H2 and fans out to H3:H200 in O(1) time without circular references.",
+        "Eliminates 40 redundant per-repository MATCH scans across Automations_Registry."
+      ],
+      "time_complexity": "O(1)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "a359d671ab234acea531f67004d5f6afe9c64b34be6ee094c2da7f286fa44bb9",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_workbook_16tab_complete_hardening.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Registry",
+      "symbol_or_cell_range": "Repo_Registry!H2,H3:H200",
+      "title_and_logic_fa_en": "Repo_Registry O(1) Hoisted ci-actions@v2 Drift Anchor (H2 -> H3:H200) | لنگر تجمیعی O(1) نسخه ci-actions@v2 از ردیف پایش H2 به تمام مخازن (حذف ۴۰ جستجوی MATCH تکراری) — Executes AUTO-001 drift lookup once in Repo_Registry!H2 and fans out to H3:H200 in O(1) time without circular references.",
+      "canonical_formula": "=IF(C3=\"\",\"\",$H$2)",
+      "live_formulatext_ref": "Repo_Registry!H3",
+      "composition_dag": "Automations_Registry(A$3:A$200, L$3:L$200 AUTO-001) -> Repo_Registry!H2 -> Repo_Registry!H3:H200 ($H$2 O(1)) -> Dashboard_Summary CDR",
+      "active_instances_count": 42,
+      "daily_exec_estimate": 2016,
+      "sha256_fingerprint": "a359d671ab234acea531f67004d5f6afe9c64b34be6ee094c2da7f286fa44bb9"
+    },
+    {
+      "algo_id": "ALG-SH-30",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Registry Live Issue-Guard Error & Open Execution-Failure Overlay (Col I)",
+      "title_fa": "پایشگر زنده وضعیت محافظ ایشو با تلفیق خطاهای Issues_Queue!AF و شکست‌های باز اجرایی (ستون I)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/core_algorithms_stage1.py",
+      "symbol_name": "rr_issue_guard_formula",
+      "start_line": 31,
+      "end_line": 39,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L31-L39",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Overlays live Issues_Queue!AF error counts and OPEN_ACTIVE Execution_Failures_Ledger alerts onto each repo's base issue_guard mode in-place.",
+        "Preserves 11-column Repo_Registry width and idempotent fallback safety via IFERROR."
+      ],
+      "time_complexity": "O(I + E)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "ac5e21d1d8000852d1fc839c8ba57b60feac2b9d4ed0842a543bdebc5b061ba7",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_workbook_16tab_complete_hardening.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Registry",
+      "symbol_or_cell_range": "Repo_Registry!I2,I3:I200",
+      "title_and_logic_fa_en": "Repo_Registry Live Issue-Guard Error & Open Execution-Failure Overlay (Col I) | پایشگر زنده وضعیت محافظ ایشو با تلفیق خطاهای Issues_Queue!AF و شکست‌های باز اجرایی (ستون I) — Overlays live Issues_Queue!AF error counts and OPEN_ACTIVE Execution_Failures_Ledger alerts onto each repo's base issue_guard mode in-place.",
+      "canonical_formula": "=IF(C3=\"\",\"\",IFERROR(LET(iq_err,COUNTIFS(Issues_Queue!H$3:H$1000,C3,Issues_Queue!AF$3:AF$1000,\"<>\")+COUNTIFS(Issues_Queue!H$3:H$1000,D3,Issues_Queue!AF$3:AF$1000,\"<>\"),ef_open,COUNTIFS(Execution_Failures_Ledger!F$3:F$2000,C3,Execution_Failures_Ledger!P$3:P$2000,\"OPEN_ACTIVE\"),IF(iq_err+ef_open>0,\"bug-only-locked [⚠️ IQ_Err=\"&iq_err&\" | EF_Open=\"&ef_open&\"]\",\"bug-only-locked [CLEAN 0/0]\")),\"bug-only-locked\"))",
+      "live_formulatext_ref": "Repo_Registry!I3",
+      "composition_dag": "Repo_Registry(C,D) + Issues_Queue(H, AF:error_log) + Execution_Failures_Ledger(F, P:OPEN_ACTIVE) -> Repo_Registry!I3:I200 & I2",
+      "active_instances_count": 42,
+      "daily_exec_estimate": 2016,
+      "sha256_fingerprint": "ac5e21d1d8000852d1fc839c8ba57b60feac2b9d4ed0842a543bdebc5b061ba7"
+    },
+    {
+      "algo_id": "ALG-SH-31",
+      "category": "sheet-cellular-governance",
+      "title_en": "Repo_Registry Composite Wave-State, Readme Readiness % & Open Forensic-Bug Status (Col J)",
+      "title_fa": "وضعیت ترکیبی موج اصلاحی، درصد آمادگی مستندات و شمارش باگ‌های باز کالبدشکافی مخزن (ستون J)",
+      "source_repo": "task-hub",
+      "file_path": "scripts/sheets_compiler/core_algorithms_stage1.py",
+      "symbol_name": "rr_status_formula",
+      "start_line": 40,
+      "end_line": 46,
+      "permalink": "https://github.com/WORLD-OF-METARANG/task-hub/blob/main/scripts/sheets_compiler/core_algorithms_stage1.py#L40-L46",
+      "language": "GoogleSheetsFormula",
+      "invariants": [
+        "Composes WAVE_OPEN/CLEAN state, live Repo_Readmes_Master!G readiness percentage, and open Forensic_Bugs_Tracker count in-place in Col J.",
+        "Preserves [stage:staging] tags for GOV-STAGE-11 Dokploy repositories and downstream Page-1 exemption tallies."
+      ],
+      "time_complexity": "O(F + W)",
+      "space_complexity": "O(1)",
+      "invariant_locked": false,
+      "sha256_ast_fingerprint": "593a8e521c580839d63dd167f10367637a140a143b2d19ab88cc3e09393c0386",
+      "test_coverage_status": "covered",
+      "test_files": [
+        "tests/test_m09_tabs1to6_formulas_and_algo_sync.py",
+        "tests/test_workbook_16tab_complete_hardening.py"
+      ],
+      "verified_at_utc": "2026-12-30T06:31:30Z",
+      "execution_plane": "SHEET_CELL_FORMULA",
+      "source_repo_or_tab": "Repo_Registry",
+      "symbol_or_cell_range": "Repo_Registry!J2,J3:J200",
+      "title_and_logic_fa_en": "Repo_Registry Composite Wave-State, Readme Readiness % & Open Forensic-Bug Status (Col J) | وضعیت ترکیبی موج اصلاحی، درصد آمادگی مستندات و شمارش باگ‌های باز کالبدشکافی مخزن (ستون J) — Composes WAVE_OPEN/CLEAN state, live Repo_Readmes_Master!G readiness percentage, and open Forensic_Bugs_Tracker count in-place in Col J.",
+      "canonical_formula": "=IF(C3=\"\",\"\",LET(wv,IF(COUNTIFS(Remediation_Waves!E$3:E$200,C3,Remediation_Waves!O$3:O$200,\"<>MERGED\")>0,\"WAVE_OPEN\",\"CLEAN\"),rd,IFERROR(INDEX(Repo_Readmes_Master!G$3:G$200,MATCH(C3,Repo_Readmes_Master!B$3:B$200,0)),\"95%\"),bugs,COUNTIFS(Forensic_Bugs_Tracker!E$3:E$600,C3,Forensic_Bugs_Tracker!H$3:H$600,\"<>COMPLETED\",Forensic_Bugs_Tracker!H$3:H$600,\"<>SELF_REMEDIATED\",Forensic_Bugs_Tracker!H$3:H$600,\"<>REMEDIATED_BY_PEER\",Forensic_Bugs_Tracker!H$3:H$600,\"<>SKIPPED_ALREADY_CLOSED\",Forensic_Bugs_Tracker!H$3:H$600,\"<>CLOSED_ON_GITHUB\"),\"active [stage:staging] | \"&wv&\" | Ready=\"&rd&\" | OpenBugs=\"&bugs))",
+      "live_formulatext_ref": "Repo_Registry!J3",
+      "composition_dag": "Remediation_Waves(E,O) + Repo_Readmes_Master(B,G) + Forensic_Bugs_Tracker(E,H) -> Repo_Registry!J3:J200 -> Repo_Registry!J2 & Page-1 Exemptions",
+      "active_instances_count": 41,
+      "daily_exec_estimate": 1968,
+      "sha256_fingerprint": "593a8e521c580839d63dd167f10367637a140a143b2d19ab88cc3e09393c0386"
     }
   ]
 }
