@@ -1,10 +1,10 @@
-# 09 — Sheet Cellular & Composed Formula Governance (`ALG-SH-01` .. `ALG-SH-45`)
+# 09 — Sheet Cellular & Composed Formula Governance (`ALG-SH-01` .. `ALG-SH-52`)
 
 <div dir="rtl"><strong>حاکمیت فرمول‌های سلولی و ترکیبی کاربرگ جامع سازمان (۱۷ تب زنده)</strong> — مشخصات ریاضی، گراف وابستگی (DAG)، پایش ردیف ۲ (<code>BOT-1002</code>) و تله‌متری نرخ اجرای روزانه الگوریتم‌های سلولی <code>WORLD-OF-METARANG</code>.</div>
 
 ## 1. Cellular Execution Plane & Dual-Locked Architecture
 The 17-tab Master Governance Workbook operates as a reactive cellular compute plane synchronized online with `WORLD-OF-METARANG/core-algorithms` and `WORLD-OF-METARANG/task-hub`:
-- **`SHEET_CELL_FORMULA` (`ALG-SH-01..ALG-SH-45`):** Pure declarative Google Sheets `LET` / `COUNTIFS` / `SUMIFS` / `FORMULATEXT` / `ARRAYFORMULA` cellular algorithms verified against `SEALED_CONSTANT_FROZENSET` and audited every 30 minutes by `world-of-metarang-bot-1002[bot]`.
+- **`SHEET_CELL_FORMULA` (`ALG-SH-01..ALG-SH-52`):** Pure declarative Google Sheets `LET` / `COUNTIFS` / `SUMIFS` / `FORMULATEXT` / `ARRAYFORMULA` cellular algorithms verified against `SEALED_CONSTANT_FROZENSET` and audited every 30 minutes by `world-of-metarang-bot-1002[bot]`.
 - **`HYBRID_DUAL_LOCKED` (`ALG-MFL-06`, `ALG-XP-04`):** Dual-locked algorithms coupling an AST-locked Python engine symbol with a live cross-tab Google Sheets formula (`Remediation_Waves!C3` and `Contributors_Master!Q3`).
 
 ## 2. Canonical Cellular Invariants & Complexity Bounds
@@ -21,3 +21,7 @@ The 17-tab Master Governance Workbook operates as a reactive cellular compute pl
    - `Issues_Queue` (`W3`, `AA3`, `AC3`, `H2`), `Repo_Readmes_Master` (`I3`, `G2`), `Org_Audit_Snapshots` (`H2` historical value-freeze), `Contributors_Master` (`A3` 200-row rank & `J2` `1,688 vs 1,676` split-credit monitor), `Forensic_Bugs_Tracker` (`L3` pure `XLOOKUP` & `L2` pre-dispatch monitor), `Historical_Tasks_Catalog` (`L2` `SUBSTITUTE` lineage verifier), `Master_Task_Backlog` (`H3`, `M3`, `Q2` zero-orphan Tab-14/Tab-2 FK guard), `Automations_Registry` (`B3` & `E2` Tab-17 failure-coupled health), and `Execution_Failures_Ledger` (`M3` 41-repo recurrence streak).
    - **Hybrid Usage Telemetry:** Combines `cron_schedule_utc` with event/webhook triggers (`pull_request`, `push`, `issues`, `repository_dispatch`, `cloudflare-worker`, `apps-script`) across all 41 repositories.
    - **Complexity:** Time `O(N)` per tabular scan · Space `O(1)` per evaluated cell.
+5. **All-Time (Historical + Live) Aggregations (`ALG-SH-46..ALG-SH-52`, `MR-FEAT-CA-ALLTIME-HISTORY-ALGOS-01`):**
+   - Page-1 `Dashboard_Summary!B40:B44` All-Time Registered / Completed Tasks (unique live `Issues_Queue` ∪ `Master_Task_Backlog` task_uids + `Historical_Tasks_Catalog!B2` = `1,676` unique historical tasks, never `1,688` split-author credits), All-Time Merged PRs, All-Time Verified Code Deliveries (incl. legacy `DIRECT_PUSH_MAIN`) and `L1..L4` tier rollup.
+   - Zone D `Dashboard_Summary!H88:H95` science-branch feeder (`Issues_Queue!AG` + `Historical_Tasks_Catalog!C`) driving Beta $\alpha$ and Shannon $H$ with full 5-year history; Tab 6 `Repo_Registry!J3` `HistTasks=` enrichment (`ALG-SH-31`) and Tab 10 `Contributors_Master!J3` `AllTimeTasks=G+I` label (`0` added columns). Governed-era control metrics (SLA, VETO, MTTR) remain live-scoped.
+   - **Complexity:** Time `O(I + B + H)` per recalculation · Space `O(1)` per evaluated cell.
