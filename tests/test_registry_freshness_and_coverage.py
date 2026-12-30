@@ -18,7 +18,7 @@ EXTENDED_VERIFIED_ALGOS = (
 
 
 class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
-    """Covers all 87 cataloged algorithms (65 code/hybrid + 22 ALG-SH-* cellular formulas)."""
+    """Covers all 96 cataloged algorithms (65 code/hybrid + 31 ALG-SH-* cellular formulas)."""
 
     def setUp(self):
         self.reg = json.loads((REPO_ROOT / "catalog" / "algorithms-registry.json").read_text(encoding="utf-8"))
@@ -26,17 +26,17 @@ class TestRegistryFreshnessPermalinksAndFullCoverage(unittest.TestCase):
 
     def test_fresh_timestamps_stage1_planes_and_87_of_87_full_coverage(self):
         self.assertGreater(self.reg["generated_at_utc"], "2026-12-22T21:35:10Z")
-        self.assertEqual(self.reg["summary"]["total_algorithms"], 87)
+        self.assertEqual(self.reg["summary"]["total_algorithms"], 96)
         self.assertEqual(self.reg["summary"]["invariant_locked_count"], 45)
-        self.assertEqual(self.reg["summary"]["covered_test_count"], 87)
+        self.assertEqual(self.reg["summary"]["covered_test_count"], 96)
         self.assertEqual(self.reg["summary"]["partial_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_test_count"], 0)
         self.assertEqual(self.reg["summary"]["uncovered_algo_ids"], [])
         self.assertEqual(
             self.reg["summary"]["by_execution_plane"],
-            {"CODE_AST": 63, "SHEET_CELL_FORMULA": 22, "HYBRID_DUAL_LOCKED": 2},
+            {"CODE_AST": 63, "SHEET_CELL_FORMULA": 31, "HYBRID_DUAL_LOCKED": 2},
         )
-        for i in range(1, 23):
+        for i in range(1, 32):
             aid = f"ALG-SH-{i:02d}"
             self.assertIn(aid, self.by_id)
             sh = self.by_id[aid]
